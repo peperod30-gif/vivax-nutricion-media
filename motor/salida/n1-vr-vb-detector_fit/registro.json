@@ -1,0 +1,4328 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 17.84,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.96,
+ "pixel": "yuv420p",
+ "tamano_mb": 3.22,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.6,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.567,
+ "n_cambios_visuales": 371,
+ "bucle_dif_ultimo_primero": 0.79,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Etiquetas por 100",
+   "contando": false,
+   "r": [
+    276,
+    1457,
+    435,
+    1486
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    435,
+    1457,
+    446,
+    1486
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "· Open Food Facts (20/10/2026)",
+   "contando": false,
+   "r": [
+    446,
+    1457,
+    734,
+    1486
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "\"SOY LIGHT\"",
+   "contando": false,
+   "r": [
+    403,
+    681,
+    605,
+    753
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "3",
+   "contando": false,
+   "r": [
+    202,
+    274,
+    273,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "MENTIRAS",
+   "contando": false,
+   "r": [
+    287,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "DEL PASILLO FIT",
+   "contando": false,
+   "r": [
+    303,
+    274,
+    808,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Tres",
+   "contando": false,
+   "r": [
+    284,
+    1323,
+    411,
+    1432
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "Etiquetas por 100",
+   "contando": false,
+   "r": [
+    276,
+    1457,
+    435,
+    1486
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    435,
+    1457,
+    446,
+    1486
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "· Open Food Facts (20/10/2026)",
+   "contando": false,
+   "r": [
+    446,
+    1457,
+    734,
+    1486
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "2,7",
+   "contando": false,
+   "r": [
+    209,
+    1127,
+    278,
+    1211
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "g sal",
+   "contando": false,
+   "r": [
+    278,
+    1127,
+    401,
+    1211
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "1",
+   "contando": false,
+   "r": [
+    664,
+    1127,
+    683,
+    1211
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "g sal",
+   "contando": false,
+   "r": [
+    683,
+    1127,
+    806,
+    1211
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "¡CASI EL TRIPLE DE SAL!",
+   "contando": false,
+   "r": [
+    308,
+    673,
+    704,
+    753
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "3",
+   "contando": false,
+   "r": [
+    202,
+    274,
+    273,
+    419
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "MENTIRAS",
+   "contando": false,
+   "r": [
+    287,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "DEL PASILLO FIT",
+   "contando": false,
+   "r": [
+    303,
+    274,
+    808,
+    550
+   ]
+  },
+  {
+   "t": 5.35,
+   "texto": "Mentira.",
+   "contando": false,
+   "r": [
+    384,
+    1326,
+    626,
+    1431
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "Etiquetas por 100",
+   "contando": false,
+   "r": [
+    276,
+    1457,
+    435,
+    1486
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    435,
+    1457,
+    446,
+    1486
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "· Open Food Facts (20/10/2026)",
+   "contando": false,
+   "r": [
+    446,
+    1457,
+    734,
+    1486
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "18",
+   "contando": false,
+   "r": [
+    342,
+    1123,
+    402,
+    1232
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "g azúcar",
+   "contando": false,
+   "r": [
+    402,
+    1123,
+    668,
+    1232
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "PURO POSTUREO CON AVENA",
+   "contando": false,
+   "r": [
+    271,
+    672,
+    740,
+    754
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "3",
+   "contando": false,
+   "r": [
+    202,
+    274,
+    273,
+    419
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "MENTIRAS",
+   "contando": false,
+   "r": [
+    287,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "DEL PASILLO FIT",
+   "contando": false,
+   "r": [
+    303,
+    274,
+    808,
+    550
+   ]
+  },
+  {
+   "t": 11.07,
+   "texto": "Dieciocho",
+   "contando": false,
+   "r": [
+    235,
+    1326,
+    499,
+    1431
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "Etiquetas por 100",
+   "contando": false,
+   "r": [
+    276,
+    1457,
+    435,
+    1486
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    435,
+    1457,
+    446,
+    1486
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "· Open Food Facts (20/10/2026)",
+   "contando": false,
+   "r": [
+    446,
+    1457,
+    734,
+    1486
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "11,6",
+   "contando": false,
+   "r": [
+    212,
+    1108,
+    314,
+    1217
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    314,
+    1108,
+    368,
+    1217
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "4,1",
+   "contando": false,
+   "r": [
+    655,
+    1108,
+    732,
+    1217
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    732,
+    1108,
+    786,
+    1217
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "MISMO AZÚCAR, OTRA ETIQUETA",
+   "contando": false,
+   "r": [
+    237,
+    673,
+    774,
+    754
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "3",
+   "contando": false,
+   "r": [
+    202,
+    274,
+    273,
+    419
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "MENTIRAS",
+   "contando": false,
+   "r": [
+    287,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "DEL PASILLO FIT",
+   "contando": false,
+   "r": [
+    303,
+    274,
+    808,
+    550
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "triplica",
+   "contando": false,
+   "r": [
+    336,
+    1326,
+    557,
+    1431
+   ]
+  },
+  {
+   "t": 15.68,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    612,
+    1325,
+    674,
+    1431
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "Etiquetas por 100",
+   "contando": false,
+   "r": [
+    276,
+    1457,
+    435,
+    1486
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    435,
+    1457,
+    446,
+    1486
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "· Open Food Facts (20/10/2026)",
+   "contando": false,
+   "r": [
+    446,
+    1457,
+    734,
+    1486
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "\"SOY LIGHT\"",
+   "contando": false,
+   "r": [
+    403,
+    681,
+    605,
+    753
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "3",
+   "contando": false,
+   "r": [
+    202,
+    274,
+    273,
+    419
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "MENTIRAS",
+   "contando": false,
+   "r": [
+    287,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 17.767,
+   "texto": "DEL PASILLO FIT",
+   "contando": false,
+   "r": [
+    303,
+    274,
+    808,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  5.35,
+  11.07,
+  15.68,
+  17.767
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -39.93,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 23.93,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -1.65,
+   "limitador_max_db": 0.06,
+   "efectos_por_tipo": {
+    "pop": 5,
+    "golpe": 2,
+    "whoosh": 2,
+    "ding": 1
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.496,
+   "tipo": "pop",
+   "intensidad": 0.55
+  },
+  {
+   "t": 4.841,
+   "tipo": "golpe",
+   "intensidad": 0.8
+  },
+  {
+   "t": 4.921,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 8.48,
+   "tipo": "whoosh",
+   "intensidad": 0.5
+  },
+  {
+   "t": 10.518,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 10.568,
+   "tipo": "golpe",
+   "intensidad": 0.78
+  },
+  {
+   "t": 13.969,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 15.082,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 15.282,
+   "tipo": "ding",
+   "intensidad": 0.7
+  },
+  {
+   "t": 17.7,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 534,
+ "tiempo_render_s": 50.8,
+ "tiempos_s": {
+  "preparar": 2.08,
+  "dibujar_y_codificar": 49.08
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 311,
+  "texto": "Tres mentiras del súper sentadas al polígrafo. Patatas lait: menos porquería, ¿verdad? Mentira. Llevan casi el triple de sal que unas Prínguels normales. ¿Y tú, galleta Digestive con avena? Dieciocho gramos de azúcar. De digestiva solo tiene la pinta. Y el yogur de caña casi triplica al normal. ¿En cuál caías?",
+  "inicio_s": 0.0387,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "Tres mentiras del súper sentadas al polígrafo.",
+    "t0": 0.0213,
+    "t1": 2.3623
+   },
+   {
+    "texto": "Patatas Light: menos porquería, ¿verdad?",
+    "t0": 2.4961,
+    "t1": 4.6097
+   },
+   {
+    "texto": "Mentira. Llevan casi el triple de sal que unas Pringles normales.",
+    "t0": 4.8015,
+    "t1": 8.2974
+   },
+   {
+    "texto": "¿Y tú, galleta Digestive con avena?",
+    "t0": 8.4802,
+    "t1": 10.2995
+   },
+   {
+    "texto": "Dieciocho gramos de azúcar. De digestiva solo tiene la pinta.",
+    "t0": 10.518,
+    "t1": 13.7286
+   },
+   {
+    "texto": "Y el yogur de caña casi triplica al normal. ¿En cuál caías?",
+    "t0": 13.9693,
+    "t1": 17.064
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Tres",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       284,
+       1323,
+       411,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      267,
+      1328,
+      428,
+      1426
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Tres",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       286,
+       1326,
+       409,
+       1431
+      ]
+     },
+     {
+      "texto": "mentiras",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       465,
+       1326,
+       724,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      269,
+      1330,
+      741,
+      1425
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "del",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       351,
+       1326,
+       442,
+       1431
+      ]
+     },
+     {
+      "texto": "súper",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       498,
+       1326,
+       659,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      334,
+      1330,
+      676,
+      1425
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "sentadas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       317,
+       1326,
+       575,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      300,
+      1330,
+      592,
+      1425
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "polígrafo.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       360,
+       1326,
+       650,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      343,
+      1330,
+      667,
+      1425
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Patatas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       281,
+       1321,
+       516,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      263,
+      1326,
+      534,
+      1428
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Patatas",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       289,
+       1326,
+       507,
+       1431
+      ]
+     },
+     {
+      "texto": "Light:",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       557,
+       1321,
+       727,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      272,
+      1326,
+      745,
+      1428
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "¿verdad?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       372,
+       1326,
+       638,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      355,
+      1330,
+      655,
+      1425
+     ]
+    ]
+   },
+   "5.350": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "2,7",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       209,
+       1127,
+       278,
+       1211
+      ]
+     },
+     {
+      "texto": "g sal",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       278,
+       1127,
+       401,
+       1211
+      ]
+     },
+     {
+      "texto": "1",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       664,
+       1127,
+       683,
+       1211
+      ]
+     },
+     {
+      "texto": "g sal",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       683,
+       1127,
+       806,
+       1211
+      ]
+     },
+     {
+      "texto": "¡CASI EL TRIPLE DE SAL!",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       673,
+       704,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Mentira.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       384,
+       1326,
+       626,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      367,
+      1330,
+      643,
+      1425
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "2,7",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       209,
+       1127,
+       278,
+       1211
+      ]
+     },
+     {
+      "texto": "g sal",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       278,
+       1127,
+       401,
+       1211
+      ]
+     },
+     {
+      "texto": "1",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       664,
+       1127,
+       683,
+       1211
+      ]
+     },
+     {
+      "texto": "g sal",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       683,
+       1127,
+       806,
+       1211
+      ]
+     },
+     {
+      "texto": "¡CASI EL TRIPLE DE SAL!",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       673,
+       704,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Llevan",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       271,
+       1326,
+       455,
+       1431
+      ]
+     },
+     {
+      "texto": "casi",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       509,
+       1323,
+       629,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      254,
+      1327,
+      647,
+      1427
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "2,7",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       209,
+       1127,
+       278,
+       1211
+      ]
+     },
+     {
+      "texto": "g sal",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       278,
+       1127,
+       401,
+       1211
+      ]
+     },
+     {
+      "texto": "1",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       664,
+       1127,
+       683,
+       1211
+      ]
+     },
+     {
+      "texto": "g sal",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       683,
+       1127,
+       806,
+       1211
+      ]
+     },
+     {
+      "texto": "¡CASI EL TRIPLE DE SAL!",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       673,
+       704,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Pringles",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       374,
+       1320,
+       636,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      355,
+      1325,
+      655,
+      1428
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"GALLETA DIGESTIVA\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       331,
+       674,
+       678,
+       750
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "¿Y",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       271,
+       1326,
+       337,
+       1431
+      ]
+     },
+     {
+      "texto": "tú,",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       393,
+       1326,
+       470,
+       1431
+      ]
+     },
+     {
+      "texto": "galleta",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       521,
+       1323,
+       744,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      254,
+      1327,
+      762,
+      1427
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"GALLETA DIGESTIVA\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       331,
+       674,
+       678,
+       750
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Dieciocho",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       229,
+       1323,
+       505,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      212,
+      1328,
+      523,
+      1426
+     ]
+    ]
+   },
+   "11.070": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "18",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       342,
+       1123,
+       402,
+       1232
+      ]
+     },
+     {
+      "texto": "g azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       402,
+       1123,
+       668,
+       1232
+      ]
+     },
+     {
+      "texto": "PURO POSTUREO CON AVENA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       271,
+       672,
+       740,
+       754
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "Dieciocho",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       235,
+       1326,
+       499,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      218,
+      1330,
+      516,
+      1425
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "18",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       342,
+       1123,
+       402,
+       1232
+      ]
+     },
+     {
+      "texto": "g azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       402,
+       1123,
+       668,
+       1232
+      ]
+     },
+     {
+      "texto": "PURO POSTUREO CON AVENA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       271,
+       672,
+       740,
+       754
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       339,
+       1326,
+       402,
+       1431
+      ]
+     },
+     {
+      "texto": "azúcar.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       458,
+       1326,
+       671,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      322,
+      1330,
+      688,
+      1425
+     ]
+    ]
+   },
+   "13.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "18",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       342,
+       1123,
+       402,
+       1232
+      ]
+     },
+     {
+      "texto": "g azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       402,
+       1123,
+       668,
+       1232
+      ]
+     },
+     {
+      "texto": "PURO POSTUREO CON AVENA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       271,
+       672,
+       740,
+       754
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "pinta.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       417,
+       1320,
+       593,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      398,
+      1325,
+      612,
+      1428
+     ]
+    ]
+   },
+   "15.000": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "11,6",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       212,
+       1108,
+       314,
+       1217
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       314,
+       1108,
+       368,
+       1217
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       292,
+       1326,
+       355,
+       1431
+      ]
+     },
+     {
+      "texto": "caña",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       411,
+       1326,
+       547,
+       1431
+      ]
+     },
+     {
+      "texto": "casi",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       603,
+       1326,
+       718,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      275,
+      1330,
+      735,
+      1425
+     ]
+    ]
+   },
+   "15.680": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "11,6",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       212,
+       1108,
+       314,
+       1217
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       314,
+       1108,
+       368,
+       1217
+      ]
+     },
+     {
+      "texto": "4,1",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       655,
+       1108,
+       732,
+       1217
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       732,
+       1108,
+       786,
+       1217
+      ]
+     },
+     {
+      "texto": "MISMO AZÚCAR, OTRA ETIQUETA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       237,
+       673,
+       774,
+       754
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "triplica",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1326,
+       557,
+       1431
+      ]
+     },
+     {
+      "texto": "al",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       612,
+       1325,
+       674,
+       1431
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      319,
+      1330,
+      692,
+      1425
+     ]
+    ]
+   },
+   "16.500": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "11,6",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       212,
+       1108,
+       314,
+       1217
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       314,
+       1108,
+       368,
+       1217
+      ]
+     },
+     {
+      "texto": "4,1",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       655,
+       1108,
+       732,
+       1217
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       732,
+       1108,
+       786,
+       1217
+      ]
+     },
+     {
+      "texto": "MISMO AZÚCAR, OTRA ETIQUETA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       237,
+       673,
+       774,
+       754
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     },
+     {
+      "texto": "¿En",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       243,
+       1325,
+       343,
+       1431
+      ]
+     },
+     {
+      "texto": "cuál",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       393,
+       1321,
+       531,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      226,
+      1326,
+      550,
+      1428
+     ]
+    ]
+   },
+   "17.700": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 0.614,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "17.767": {
+    "textos": [
+     {
+      "texto": "Etiquetas por 100",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1457,
+       435,
+       1486
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1457,
+       446,
+       1486
+      ]
+     },
+     {
+      "texto": "· Open Food Facts (20/10/2026)",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       446,
+       1457,
+       734,
+       1486
+      ]
+     },
+     {
+      "texto": "\"SOY LIGHT\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       403,
+       681,
+       605,
+       753
+      ]
+     },
+     {
+      "texto": "3",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       202,
+       274,
+       273,
+       419
+      ]
+     },
+     {
+      "texto": "MENTIRAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "DEL PASILLO FIT",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       274,
+       808,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "3 MENTIRAS DEL PASILLO FIT",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.5,
+    15.0,
+    16.5,
+    17.7
+   ],
+   "oliva": [
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.3,
+    0.5
+   ],
+   "media": 0.1,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 17.8,
+  "dur": 17.8,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   5.35,
+   11.07,
+   15.68,
+   17.767
+  ],
+  "tiempos_s": {
+   "voz": 10.6,
+   "espera_turno": 0.0,
+   "render": 50.8,
+   "inspeccion": 2.4,
+   "mezcla": 9.2,
+   "contacto": 13.3
+  },
+  "modo": "eleven"
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "n1-vr-va-escaner_azucar",
+  "cuenta": "n1",
+  "formato": "video",
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "formato",
+  "molde": "fmt-VA",
+  "pilar": "ensenar",
+  "hechos": [
+    "SUP-040",
+    "SUP-041",
+    "SUP-083",
+    "AZU-002"
+  ],
+  "titulo": "[VA] Escáner X-Ray: ¿cacao o bote de azúcar?",
+  "hojas": [
+    {
+      "plantilla": "v6_reel",
+      "titulo": [
+        "NO ES CACAO ES AZÚCAR"
+      ],
+      "texto": [
+        "Etiquetas por 100 g · Open Food Facts (20/10/2026)"
+      ],
+      "voz": "Esto no es cacao."
+    },
+    {
+      "plantilla": "v6_reel",
+      "voz": "Mira el escáner por dentro."
+    },
+    {
+      "plantilla": "v6_reel",
+      "items": [
+        "56,3 g",
+        "59 g"
+      ],
+      "texto": [
+        "NUTELLA / 100 G",
+        "NOCILLA / 100 G",
+        "MÁS DE MEDIO BOTE ES AZÚCAR"
+      ],
+      "voz": "Nutella y Nocilla tienen más de medio bote de puro azúcar."
+    },
+    {
+      "plantilla": "v6_reel",
+      "voz": "Pero espera a ver el cacao soluble."
+    },
+    {
+      "plantilla": "v6_reel",
+      "items": [
+        "77 g",
+        "1 g"
+      ],
+      "texto": [
+        "3/4 PARTES AZÚCAR",
+        "CACAO PURO · 77× MENOS"
+      ],
+      "voz": "Setenta y siete gramos frente a un solo gramo del cacao puro."
+    },
+    {
+      "plantilla": "v6_reel",
+      "texto": [
+        "LEE LA ETIQUETA ANTES DE PAGAR"
+      ],
+      "voz": "Te cobran cacao y te meten golosina. ¿Tú también caías?"
+    }
+  ],
+  "pie_instagram": "La gran estafa del desayuno español no está escondida: está delante de tus narices.\n\nMiras el bote creyendo que compras cacao para merendar o desayunar... pero si pasas la etiqueta por rayos X:\n\n• Nutella: 56,3 g de azúcar por 100 g\n• Nocilla ChocoMix: 59 g por 100 g\n• Cacao Instant Hacendado: 77 g de azúcar por 100 g\n• Cacao puro natural Valor: 1 g por 100 g\n\nSetenta y siete veces más azúcar en la bolsa infantil que en el cacao de verdad.\n\n¿Qué otro producto 'de desayuno' quieres que meta en el escáner? Déjalo en comentarios y se lo mandas al que sigue comprándolo.\n\n#supermercado #azucar #etiquetas #mercadona #nutricion",
+  "alt": [
+    "Escáner rojo de rayos X llenando de azúcar real botes de Nocilla (59 g), Nutella (56,3 g) y Cacao soluble (77 g) frente a Cacao puro (1 g)."
+  ],
+  "ia": true,
+  "produccion": {
+    "formato": "VA",
+    "serie": "vr",
+    "lote": "viral-2d-2026-12",
+    "mecanica": "Metafora visual X-Ray con llenado físico de terrones sobre envase real",
+    "tema": "Azúcares reales en cremas y cacaos solubles frente a cacao puro",
+    "viral_libre": true,
+    "paleta_libre": true,
+    "muestra": false,
+    "revision_jose": false,
+    "autoaprobar": true,
+    "voz_de_prueba": false,
+    "personajes": [],
+    "fecha": "2026-12-08"
+  },
+  "comentario": "Datos por 100 g de etiqueta en Open Food Facts (SUP-040, SUP-041, SUP-083) y OMS (AZU-002). Sin relación con las marcas."
+}
