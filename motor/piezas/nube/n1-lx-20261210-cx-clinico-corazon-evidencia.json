@@ -1,0 +1,73 @@
+{
+  "id": "n1-lx-20261210-cx-clinico-corazon-evidencia",
+  "cuenta": "n1",
+  "formato": "carrusel",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "formato",
+  "molde": "cx-editorial-limpio",
+  "pilar": "clinica",
+  "hechos": [
+    "GAN-003",
+    "ENF-001",
+    "ENF-007",
+    "DEB-001"
+  ],
+  "titulo": "[G] Patrón mediterráneo, DASH y huevo",
+  "hojas": [
+    {
+      "plantilla": "portada",
+      "kicker": "Evidencia clínica",
+      "titulo": "Qué muestran los grandes datos sobre corazón",
+      "dato": "Tres claves reales"
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Patrón mediterráneo",
+      "titulo": "Menos 31 % de eventos",
+      "fuente": "PREDIMED corregido (NEJM 2018)",
+      "texto": "Con aceite de oliva virgen extra redujo eventos en alto riesgo.",
+      "dato": "Con frutos secos, cociente de riesgo de 0,72."
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Tensión arterial",
+      "titulo": "Patrón DASH en 8 semanas",
+      "fuente": "Resultados DASH (8 semanas)",
+      "texto": "En 459 adultos bajó la sistólica 5,5 mmHg frente al control.",
+      "dato": "Y la diastólica bajó 3,0 mmHg adicionales."
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Mitos comunes",
+      "titulo": "Huevo y cohortes largas",
+      "fuente": "Tres cohortes EE. UU. (hasta 32 años)",
+      "texto": "Hasta 32 años de datos: un huevo diario no subió eventos.",
+      "dato": "Manda el patrón global más que un alimento suelto."
+    },
+    {
+      "plantilla": "g_cierre",
+      "titulo": "¿Cuidas tu patrón diario o temes a un ingrediente suelto?",
+      "sigue": "Mándaselo a quien aún duda del aceite o huevo",
+      "aviso": "Contenido divulgativo. No es consejo personal ni sustituye a tu médico o dietista-nutricionista."
+    }
+  ],
+  "pie_instagram": "Tres hallazgos de seguimiento largo sobre corazón y alimentación diaria 🫒\n\nSegún PREDIMED (NEJM 2018), la dieta mediterránea con aceite de oliva virgen extra redujo un 31 % los eventos cardiovasculares (cociente 0,69 y 0,72 con frutos secos) en personas de alto riesgo.\nCon el patrón DASH (459 adultos, 8 semanas), la presión sistólica bajó 5,5 mmHg frente al control y tres cohortes de hasta 32 años no hallaron asociación de riesgo extra con un huevo al día.\nY para qué sirve: mirar el conjunto de tu alimentación semanal tiene más peso clínico que perseguir alimentos aislados.\n\nBasado en PREDIMED (NEJM 2018), seguimiento DASH y metaanálisis de cohortes hasta 32 años.\n\n¿Qué alimento te da más respeto todavía sin motivo claro?\nMándaselo a quien cuida su tensión o colesterol ❤️\n\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#cardiologia #dietamediterranea #nutricionclinica #aceitedeoliva #evidencia",
+  "alt": [
+    "Portada con Oli y gota de aceite: Qué muestran los grandes datos sobre corazón.",
+    "Hoja 2 trabajo PREDIMED con aceite de oliva virgen extra y frutos secos.",
+    "Hoja 3 en oliva resultados DASH en tensión arterial.",
+    "Hoja 4 cohortes de hasta 32 años sobre consumo diario de huevo.",
+    "Hoja 5 cierre clínico de debate."
+  ],
+  "produccion": {
+    "autoaprobar": true,
+    "formato": "CARRUSEL",
+    "lote": "estudio-2026-10-23",
+    "nota": "muestra de formato del estudio del 23-oct: sin fecha ni hueco; la aprueba José",
+    "fecha": "2026-12-10",
+    "hora": "19:15",
+    "serie": "editorial-2d"
+  },
+  "comentario": "Fuentes: Estruch R et al. NEJM 2018; DASH Collaborative Research Group. NEJM 1997; Drouin-Chartier JP et al. BMJ 2020."
+}

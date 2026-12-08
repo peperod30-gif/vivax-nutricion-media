@@ -1,0 +1,72 @@
+{
+  "id": "n1-lx-20261210-cx-orden-plato-raciones",
+  "cuenta": "n1",
+  "formato": "carrusel",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "formato",
+  "molde": "cx-editorial-limpio",
+  "pilar": "clinica",
+  "hechos": [
+    "CUR-1223",
+    "CUR-1231",
+    "CUR-1236"
+  ],
+  "titulo": "[G] Orden del plato y tamaño de ración",
+  "hojas": [
+    {
+      "plantilla": "portada",
+      "kicker": "En tu plato",
+      "titulo": "Dos detalles que cambian lo que comes sin contar nada",
+      "dato": "Datos medidos"
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Orden de comida",
+      "titulo": "Proteína antes que arroz",
+      "fuente": "Kuwata 2016 (voluntarios sanos)",
+      "texto": "Comer pescado o carne delante dobló el tiempo de vaciado.",
+      "dato": "Con carne delante pasó de 32,4 a 74,4 minutos."
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Tamaño de plato",
+      "titulo": "Fuente grande, bocado grande",
+      "fuente": "Rolls et al., 2002",
+      "texto": "Con 1000 g frente a 500 g, 51 adultos comieron un 30 % más.",
+      "dato": "Incluso cuando se servían ellos mismos."
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Revisión Cochrane",
+      "titulo": "Vajilla y envases",
+      "fuente": "Hollands et al., Cochrane 2015",
+      "texto": "Raciones, envases o platos grandes llevan a comer más sin notarlo.",
+      "dato": "Reducir plato es un cambio simple de entorno."
+    },
+    {
+      "plantilla": "g_cierre",
+      "titulo": "¿Empiezas por la proteína o vas directo al pan y arroz?",
+      "sigue": "Mándaselo a quien usa siempre el plato más hondo",
+      "aviso": "Contenido divulgativo. No es consejo personal ni sustituye a tu médico o dietista-nutricionista."
+    }
+  ],
+  "pie_instagram": "El orden del plato y el tamaño de la ración cambian tu saciedad más de lo que parece 🍽️\n\nEn Kuwata (2016), empezar por pescado o carne antes que el arroz retrasó el vaciado gástrico de 32,4 a 74,4 minutos.\nY en la revisión Cochrane de Hollands et al. (2015), raciones o platos mayores aumentan de forma constante lo que se ingiere (en Rolls 2002, +30 % con 1000 g frente a 500 g).\nY para qué sirve: ajustar orden y tamaño del plato ayuda en consulta a regular hambre sin vivir con calculadora.\n\nBasado en Kuwata 2016, Rolls et al. 2002 y revisión Cochrane Hollands 2015.\n\n¿Por qué parte del plato sueles empezar tú?\nMándaselo a quien siempre llena la fuente hasta arriba 🍲\n\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#saciedad #habitos #nutricion #plato #evidencia",
+  "alt": [
+    "Portada con Oli y pescado: Dos detalles de tu plato que cambian lo que comes.",
+    "Hoja 2 orden del plato: proteína delante duplica tiempo de vaciado.",
+    "Hoja 3 en oliva sobre raciones grandes y +30 % de energía.",
+    "Hoja 4 revisión Cochrane sobre tamaño de vajilla y envases.",
+    "Hoja 5 cierre y llamada para compartir."
+  ],
+  "produccion": {
+    "autoaprobar": true,
+    "formato": "CARRUSEL",
+    "lote": "estudio-2026-10-23",
+    "nota": "muestra de formato del estudio del 23-oct: sin fecha ni hueco; la aprueba José",
+    "fecha": "2026-12-10",
+    "hora": "10:30",
+    "serie": "editorial-2d"
+  },
+  "comentario": "Fuentes: Kuwata H, Iwasaki M, Shimizu S, et al. Meal sequence and glucose excursion, gastric…; Rolls BJ, Morris EL, Roe LS. Portion size of food affects energy intake in normal-weight…; Hollands GJ, Shemilt I, Marteau TM, et al. Portion, package or tableware size for…."
+}

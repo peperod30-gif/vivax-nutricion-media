@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20261209-cx-ranking-fibra-super",
+  "cuenta": "n1",
+  "formato": "carrusel",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "formato",
+  "molde": "cx-editorial-limpio",
+  "pilar": "supermercado",
+  "hechos": [
+    "ALI-006",
+    "ALI-007",
+    "GAN-007"
+  ],
+  "titulo": "[G] Ranking de fibra por 100 g",
+  "hojas": [
+    {
+      "plantilla": "portada",
+      "kicker": "Lista práctica",
+      "titulo": "Alimentos reales con más fibra por 100 g",
+      "dato": "Sin suplementos"
+    },
+    {
+      "plantilla": "g_pictograma",
+      "kicker": "Semillas y frutos",
+      "titulo": "En tu despensa (por 100 g)",
+      "fuente": "USDA FoodData Central",
+      "items": [
+        "Semillas de chía: 34,4 g",
+        "Almendras: 12,5 g",
+        "Pistachos: 10,6 g",
+        "Cacahuetes: 8,5 g",
+        "Nueces: 6,7 g"
+      ]
+    },
+    {
+      "plantilla": "g_pictograma",
+      "kicker": "Legumbres y fruta",
+      "titulo": "En platos diarios (por 100 g)",
+      "fuente": "USDA FoodData Central",
+      "items": [
+        "Lentejas cocidas: 7,9 g",
+        "Garbanzos cocidos: 7,6 g",
+        "Aguacate: 6,7 g",
+        "Alubias cocidas: 6,3 g",
+        "Kiwi: 3,0 g"
+      ]
+    },
+    {
+      "plantilla": "g_afirmacion",
+      "kicker": "Objetivo EFSA",
+      "titulo": "25 g de fibra al día",
+      "fuente": "EFSA (2010)",
+      "texto": "Es la ingesta suficiente en adultos que fija la EFSA.",
+      "dato": "Un plato de legumbres con fruta te acerca mucho."
+    },
+    {
+      "plantilla": "g_cierre",
+      "titulo": "¿Cuánta fibra crees que sumas en un día normal?",
+      "sigue": "Mándaselo a quien quiere subir fibra sin polvos",
+      "aviso": "Contenido divulgativo. No es consejo personal ni sustituye a tu médico o dietista-nutricionista."
+    }
+  ],
+  "pie_instagram": "Diez alimentos reales para sumar fibra por cada 100 g sin suplementos 🥣\n\nSegún USDA por 100 g: chía 34,4 g, almendras 12,5 g, pistachos 10,6 g, lentejas cocidas 7,9 g, garbanzos 7,6 g, aguacate 6,7 g y kiwi 3,0 g.\nLa EFSA fija 25 g al día como referencia suficiente en adultos para el tránsito intestinal normal.\nY para qué sirve: combinar frutos secos, semillas, legumbres y fruta entera cubre esa referencia desde la compra diaria.\n\nComposición por 100 g según USDA FoodData Central y referencia EFSA (2010).\n\n¿Cuál de estos diez tomas casi todos los días?\nMándaselo a quien hace la compra semanal contigo 📝\n\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#fibra #legumbres #supermercado #compra #nutricion",
+  "alt": [
+    "Portada con Oli y lenteja: Alimentos reales con más fibra por 100 g.",
+    "Hoja 2 ranking de semillas y frutos secos con chía 34,4 g.",
+    "Hoja 3 en oliva con legumbres cocidas, aguacate y kiwi.",
+    "Hoja 4 meta europea de 25 g diarios de fibra.",
+    "Hoja 5 cierre de interacción."
+  ],
+  "produccion": {
+    "autoaprobar": true,
+    "formato": "CARRUSEL",
+    "lote": "estudio-2026-10-23",
+    "nota": "muestra de formato del estudio del 23-oct: sin fecha ni hueco; la aprueba José",
+    "fecha": "2026-12-09",
+    "hora": "19:15",
+    "serie": "editorial-2d"
+  },
+  "comentario": "Fuentes: USDA FoodData Central, SR Legacy (2019); EFSA Journal 2010."
+}
