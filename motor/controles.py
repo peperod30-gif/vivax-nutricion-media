@@ -1068,8 +1068,75 @@ def _c_historia_video(pieza: dict, mp4: Path, salida: list) -> None:
         salida.append((nivel, quien, re.sub(r"^(\d\d)\.jpg:", lambda m: f"video.mp4, fotograma {int(m.group(1))}:", msg)))
 
 
+LINEAS_ROJAS_LIBRE = [
+    LINEAS_ROJAS[0],   # L1 pauta/menú personalizado
+    LINEAS_ROJAS[3],   # L4 cura de enfermedades graves
+    LINEAS_ROJAS[8],   # L13 titulación médica/nutricionista falsa
+    LINEAS_ROJAS[9],   # L14 revisión atribuida
+    LINEAS_ROJAS[10],  # L15 nombre de la casa (José)
+    ("L_TCA hashtags prohibidos", FALLO, r"#?\b(?:thinspo|thinspiration|proana|promia|bonespo)\b"),
+]
+
+
+def es_viral_libre(pieza: dict) -> bool:
+    """Piezas con tono directo/disruptivo: quita censura de copy/paleta/densidad y conserva solo límites de seguridad reales."""
+    prod = pieza.get("produccion") or {}
+    return bool(prod.get("viral_libre") or pieza.get("estilo") == "viral_libre")
+
+
+def _controlar_viral_libre(pieza: dict, imagenes: Path | None, banco: dict) -> list[tuple[str, str, str]]:
+    """Control mínimo para piezas `viral_libre`: técnica del archivo + cero límites rígidos de tono, palabras o paleta."""
+    salida: list[tuple[str, str, str]] = []
+    pie = pieza.get("pie_instagram", "")
+    etiquetas = re.findall(r"#\w+", pie)
+    if len(etiquetas) > 5:
+        salida.append((FALLO, "estructura", f"{len(etiquetas)} etiquetas: como mucho 5 (límite de Instagram)"))
+    if pieza.get("formato") == "unica" and len(pieza.get("hojas") or []) != 1:
+        salida.append((FALLO, "estructura", "imagen única debe tener 1 hoja"))
+    for i in pieza.get("hechos", []):
+        if i in banco and banco[i].get("no_usar"):
+            salida.append((FALLO, "hechos", f"{i}: marcado como «no usar»"))
+    # Solo líneas de seguridad real (no curar enfermedades, no dejar medicación, no suplantar médico)
+    alts = pieza.get("alt") or []
+    alts = [alts] if isinstance(alts, str) else [a for a in alts if isinstance(a, str)]
+    for donde, campo, t in textos_visibles(pieza) + [("alt", "texto alternativo", a) for a in alts]:
+        for nombre, grav, rx in LINEAS_ROJAS_LIBRE:
+            m = re.search(rx, t, re.I)
+            if m:
+                salida.append((grav, "línea roja", f"{donde}, {campo}: {nombre}: «{t[max(0, m.start() - 15):m.end() + 15]}»"))
+        for trozo in re.split(r"[.!?;:,\n]", t):
+            if not trozo.strip() or PROTECCION_DE_FRASE.search(trozo):
+                continue
+            nombre, grav, rx = PROMESAS_DE_FRASE[0]   # dejar/quitar medicación
+            if re.search(rx, trozo, re.I):
+                salida.append((grav, "línea roja", f"{donde}, {campo}: {nombre}: «{trozo.strip()[:80]}»"))
+    c_ia_declarada(pieza, salida)
+    if pieza.get("formato") == "video" and pieza.get("esquema") == "slides-1":
+        reg = imagenes / "registro.json" if imagenes else None
+        if not reg or not reg.is_file():
+            salida.append((FALLO, "vídeo", "falta registro.json del reel"))
+        else:
+            r = json.loads(reg.read_text(encoding="utf-8"))
+            if not 5 <= r.get("duracion_s", 0) <= 60:
+                salida.append((AVISO, "vídeo", f"dura {r.get('duracion_s')} s"))
+            if (r.get("ancho"), r.get("alto")) != (1080, 1920) or r.get("codec") != "h264":
+                salida.append((FALLO, "vídeo", f"formato {r.get('ancho')}x{r.get('alto')} {r.get('codec')}: tiene que ser 1080x1920 h264"))
+            if r.get("tamano_mb", 0) > 18:
+                salida.append((FALLO, "vídeo", f"pesa {r.get('tamano_mb')} MB (el tope es 18)"))
+            if not r.get("tiene_audio"):
+                salida.append((FALLO, "vídeo", "el vídeo no lleva pista de audio"))
+    return salida
+
+
 def controlar(pieza: dict, imagenes: Path | None = None, cuenta: str | None = None) -> list[tuple[str, str, str]]:
     original = pieza
+    if es_viral_libre(pieza):
+        try:
+            banco_v = cargar_banco(cuenta or cuenta_de(pieza))
+        except V.ErrorValidaciones as exc:
+            return [(FALLO, "validación", str(exc))]
+        pz_v = dict(pieza, _citas=citas_de(pieza, banco_v))
+        return _controlar_viral_libre(pz_v, imagenes, banco_v)
     if pieza.get("formato") == "video" and pieza.get("esquema") == "foto-1":      # reel de fotos reales (reel_foto.py): lleva sus propios controles de vídeo
         import reel_foto as RF
         registro = None
