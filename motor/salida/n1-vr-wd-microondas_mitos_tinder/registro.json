@@ -1,0 +1,2377 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 13.24,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.95,
+ "pixel": "yuv420p",
+ "tamano_mb": 1.11,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.7,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.6,
+ "n_cambios_visuales": 137,
+ "bucle_dif_ultimo_primero": 0.5,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "\"ES RADIACTIVO\"",
+   "contando": false,
+   "r": [
+    336,
+    1012,
+    674,
+    1094
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "MIT-183 · MIT-184 · MIT-185",
+   "contando": false,
+   "r": [
+    390,
+    1459,
+    620,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿EL MICROONDAS",
+   "contando": false,
+   "r": [
+    187,
+    274,
+    804,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "MATA VITAMINAS?",
+   "contando": false,
+   "r": [
+    176,
+    405,
+    834,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Tu",
+   "contando": false,
+   "r": [
+    285,
+    1328,
+    346,
+    1434
+   ]
+  },
+  {
+   "t": 5.63,
+   "texto": "CONSERVA VITAMINAS",
+   "contando": false,
+   "r": [
+    288,
+    1012,
+    722,
+    1094
+   ]
+  },
+  {
+   "t": 5.63,
+   "texto": "MIT-183 · MIT-184 · MIT-185",
+   "contando": false,
+   "r": [
+    390,
+    1459,
+    620,
+    1488
+   ]
+  },
+  {
+   "t": 5.63,
+   "texto": "ÚSALO!",
+   "contando": false,
+   "r": [
+    432,
+    623,
+    574,
+    713
+   ]
+  },
+  {
+   "t": 5.63,
+   "texto": "¿EL MICROONDAS",
+   "contando": false,
+   "r": [
+    187,
+    274,
+    804,
+    419
+   ]
+  },
+  {
+   "t": 5.63,
+   "texto": "MATA VITAMINAS?",
+   "contando": false,
+   "r": [
+    176,
+    405,
+    834,
+    550
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "CONSERVA VITAMINAS",
+   "contando": false,
+   "r": [
+    288,
+    1012,
+    722,
+    1094
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "MIT-183 · MIT-184 · MIT-185",
+   "contando": false,
+   "r": [
+    390,
+    1459,
+    620,
+    1488
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "ÚSALO!",
+   "contando": false,
+   "r": [
+    432,
+    623,
+    574,
+    713
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "COCINA RÁPIDO Y NO PIERDE NUTRIENTES",
+   "contando": false,
+   "r": [
+    210,
+    1134,
+    800,
+    1194
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "¿EL MICROONDAS",
+   "contando": false,
+   "r": [
+    187,
+    274,
+    804,
+    419
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "MATA VITAMINAS?",
+   "contando": false,
+   "r": [
+    176,
+    405,
+    834,
+    550
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "Úsalo",
+   "contando": false,
+   "r": [
+    277,
+    1330,
+    433,
+    1432
+   ]
+  },
+  {
+   "t": 9.55,
+   "texto": "junto",
+   "contando": false,
+   "r": [
+    482,
+    1326,
+    651,
+    1435
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "\"ES RADIACTIVO\"",
+   "contando": false,
+   "r": [
+    336,
+    1012,
+    674,
+    1094
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "MIT-183 · MIT-184 · MIT-185",
+   "contando": false,
+   "r": [
+    390,
+    1459,
+    620,
+    1488
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "¿EL MICROONDAS",
+   "contando": false,
+   "r": [
+    187,
+    274,
+    804,
+    419
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "MATA VITAMINAS?",
+   "contando": false,
+   "r": [
+    176,
+    405,
+    834,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  5.63,
+  9.55,
+  13.167
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -40.05,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 24.05,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -1.65,
+   "limitador_max_db": 0.43,
+   "efectos_por_tipo": {
+    "pop": 3,
+    "whoosh": 3
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.313,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 3.034,
+   "tipo": "whoosh",
+   "intensidad": 0.65
+  },
+  {
+   "t": 4.976,
+   "tipo": "whoosh",
+   "intensidad": 0.5
+  },
+  {
+   "t": 5.376,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.15,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 13.1,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 396,
+ "tiempo_render_s": 27.7,
+ "tiempos_s": {
+  "preparar": 0.91,
+  "dibujar_y_codificar": 26.55
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 256,
+  "texto": "Tu tía juraba que radiaba la comida entera. Que el microondas destruye nutrientes es un bulo enorme. Al calentar rápido con poca agua conserva incluso mejor que hervir veinte minutos. Úsalo junto a verdura congelada para cenar rápido. ¿Aún le tenías miedo?",
+  "inicio_s": 0.0389,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "Tu tía juraba que radiaba la comida entera.",
+    "t0": 0.0213,
+    "t1": 2.1088
+   },
+   {
+    "texto": "Que el microondas destruye nutrientes es un bulo enorme.",
+    "t0": 2.3135,
+    "t1": 4.9484
+   },
+   {
+    "texto": "Al calentar rápido con poca agua conserva incluso mejor que hervir veinte minutos.",
+    "t0": 5.1264,
+    "t1": 8.9497
+   },
+   {
+    "texto": "Úsalo junto a verdura congelada para cenar rápido. ¿Aún le tenías miedo?",
+    "t0": 9.15,
+    "t1": 12.4882
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "Tu",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1328,
+       346,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      268,
+      1333,
+      363,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "Tu",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       286,
+       1330,
+       345,
+       1432
+      ]
+     },
+     {
+      "texto": "tía",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       399,
+       1330,
+       475,
+       1432
+      ]
+     },
+     {
+      "texto": "juraba",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       526,
+       1328,
+       728,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      269,
+      1333,
+      745,
+      1429
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "que",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       267,
+       1330,
+       361,
+       1432
+      ]
+     },
+     {
+      "texto": "radiaba",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       405,
+       1325,
+       639,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      250,
+      1330,
+      657,
+      1431
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "comida",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       280,
+       1330,
+       478,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      263,
+      1335,
+      495,
+      1427
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "comida",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       280,
+       1330,
+       478,
+       1432
+      ]
+     },
+     {
+      "texto": "entera.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       530,
+       1329,
+       733,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      263,
+      1333,
+      750,
+      1428
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¡MITO!",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       437,
+       620,
+       581,
+       721
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "microondas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       324,
+       1324,
+       686,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      306,
+      1329,
+      704,
+      1431
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¡MITO!",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       437,
+       620,
+       581,
+       721
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "destruye",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       372,
+       1324,
+       638,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      353,
+      1330,
+      657,
+      1431
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "bulo",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       304,
+       1330,
+       429,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      288,
+      1335,
+      446,
+      1427
+     ]
+    ]
+   },
+   "5.630": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "rápido",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       246,
+       1330,
+       425,
+       1432
+      ]
+     },
+     {
+      "texto": "con",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       479,
+       1329,
+       580,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      229,
+      1334,
+      597,
+      1428
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "incluso",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       1330,
+       492,
+       1432
+      ]
+     },
+     {
+      "texto": "mejor",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       544,
+       1329,
+       725,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      271,
+      1333,
+      742,
+      1428
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "veinte",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       276,
+       1330,
+       440,
+       1432
+      ]
+     },
+     {
+      "texto": "minutos.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       495,
+       1330,
+       734,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      260,
+      1335,
+      750,
+      1427
+     ]
+    ]
+   },
+   "9.550": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "COCINA RÁPIDO Y NO PIERDE NUTRIENTES",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       210,
+       1134,
+       800,
+       1194
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "Úsalo",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1330,
+       433,
+       1432
+      ]
+     },
+     {
+      "texto": "junto",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       482,
+       1326,
+       651,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      260,
+      1331,
+      669,
+      1430
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "COCINA RÁPIDO Y NO PIERDE NUTRIENTES",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       210,
+       1134,
+       800,
+       1194
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "congelada",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       270,
+       1330,
+       556,
+       1432
+      ]
+     },
+     {
+      "texto": "para",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       611,
+       1330,
+       741,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      253,
+      1335,
+      757,
+      1427
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "CONSERVA VITAMINAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       288,
+       1012,
+       722,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "ÚSALO!",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       623,
+       574,
+       713
+      ]
+     },
+     {
+      "texto": "COCINA RÁPIDO Y NO PIERDE NUTRIENTES",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       210,
+       1134,
+       800,
+       1194
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     },
+     {
+      "texto": "¿Aún",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       272,
+       1330,
+       405,
+       1432
+      ]
+     },
+     {
+      "texto": "le",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       460,
+       1330,
+       515,
+       1432
+      ]
+     },
+     {
+      "texto": "tenías",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       563,
+       1326,
+       743,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      256,
+      1331,
+      761,
+      1430
+     ]
+    ]
+   },
+   "13.100": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 0.598,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "13.167": {
+    "textos": [
+     {
+      "texto": "\"ES RADIACTIVO\"",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1012,
+       674,
+       1094
+      ]
+     },
+     {
+      "texto": "MIT-183 · MIT-184 · MIT-185",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1459,
+       620,
+       1488
+      ]
+     },
+     {
+      "texto": "¿EL MICROONDAS",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       274,
+       804,
+       419
+      ]
+     },
+     {
+      "texto": "MATA VITAMINAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       176,
+       405,
+       834,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿EL MICROONDAS MATA VITAMINAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.1
+   ],
+   "oliva": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.7
+   ],
+   "media": 0.2,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 13.2,
+  "dur": 13.2,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   5.63,
+   9.55,
+   13.167
+  ],
+  "tiempos_s": {
+   "voz": 4.7,
+   "espera_turno": 0.0,
+   "render": 27.7,
+   "inspeccion": 1.0,
+   "mezcla": 5.4,
+   "contacto": 9.6
+  },
+  "modo": "eleven"
+ }
+}

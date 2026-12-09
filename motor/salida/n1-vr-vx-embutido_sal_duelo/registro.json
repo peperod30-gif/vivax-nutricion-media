@@ -1,0 +1,3880 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 14.28,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.96,
+ "pixel": "yuv420p",
+ "tamano_mb": 1.25,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.8,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.7,
+ "n_cambios_visuales": 130,
+ "bucle_dif_ultimo_primero": 0.49,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "ESPETEC (ENVASE 180 G)",
+   "contando": false,
+   "r": [
+    127,
+    992,
+    423,
+    1030
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "LOMO EMBUCHADO / 100 G",
+   "contando": false,
+   "r": [
+    583,
+    992,
+    887,
+    1030
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Open Food Facts · SUP-075 y SUP-090",
+   "contando": false,
+   "r": [
+    340,
+    1459,
+    670,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "SAL OCULTA EN",
+   "contando": false,
+   "r": [
+    177,
+    274,
+    722,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "TU BOCADILLO",
+   "contando": false,
+   "r": [
+    315,
+    274,
+    820,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Te",
+   "contando": false,
+   "r": [
+    310,
+    1328,
+    367,
+    1434
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "ESPETEC (ENVASE 180 G)",
+   "contando": false,
+   "r": [
+    127,
+    992,
+    423,
+    1030
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "LOMO EMBUCHADO / 100 G",
+   "contando": false,
+   "r": [
+    583,
+    992,
+    887,
+    1030
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "Open Food Facts · SUP-075 y SUP-090",
+   "contando": false,
+   "r": [
+    340,
+    1459,
+    670,
+    1488
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "6,8",
+   "contando": false,
+   "r": [
+    178,
+    1092,
+    258,
+    1174
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    258,
+    1092,
+    285,
+    1174
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    285,
+    1092,
+    372,
+    1174
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "3,0",
+   "contando": false,
+   "r": [
+    638,
+    1092,
+    718,
+    1174
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    718,
+    1092,
+    745,
+    1174
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    745,
+    1092,
+    832,
+    1174
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "SAL OCULTA EN",
+   "contando": false,
+   "r": [
+    177,
+    274,
+    722,
+    419
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "TU BOCADILLO",
+   "contando": false,
+   "r": [
+    315,
+    274,
+    820,
+    550
+   ]
+  },
+  {
+   "t": 7.13,
+   "texto": "embuchado",
+   "contando": false,
+   "r": [
+    213,
+    1330,
+    525,
+    1433
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "ESPETEC (ENVASE 180 G)",
+   "contando": false,
+   "r": [
+    127,
+    992,
+    423,
+    1030
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "LOMO EMBUCHADO / 100 G",
+   "contando": false,
+   "r": [
+    583,
+    992,
+    887,
+    1030
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "Open Food Facts · SUP-075 y SUP-090",
+   "contando": false,
+   "r": [
+    340,
+    1459,
+    670,
+    1488
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "6,8",
+   "contando": false,
+   "r": [
+    178,
+    1092,
+    258,
+    1174
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    258,
+    1092,
+    285,
+    1174
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    285,
+    1092,
+    372,
+    1174
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "3,0",
+   "contando": false,
+   "r": [
+    638,
+    1092,
+    718,
+    1174
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    718,
+    1092,
+    745,
+    1174
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    745,
+    1092,
+    832,
+    1174
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "EL ESPETEC ENTERO PASA EL TOPE DIARIO OMS",
+   "contando": false,
+   "r": [
+    146,
+    542,
+    865,
+    680
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "SAL OCULTA EN",
+   "contando": false,
+   "r": [
+    177,
+    274,
+    722,
+    419
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "TU BOCADILLO",
+   "contando": false,
+   "r": [
+    315,
+    274,
+    820,
+    550
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "Si",
+   "contando": false,
+   "r": [
+    296,
+    1330,
+    343,
+    1432
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "te",
+   "contando": false,
+   "r": [
+    397,
+    1330,
+    452,
+    1432
+   ]
+  },
+  {
+   "t": 10.93,
+   "texto": "zampas",
+   "contando": false,
+   "r": [
+    507,
+    1330,
+    714,
+    1432
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "ESPETEC (ENVASE 180 G)",
+   "contando": false,
+   "r": [
+    127,
+    992,
+    423,
+    1030
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "LOMO EMBUCHADO / 100 G",
+   "contando": false,
+   "r": [
+    583,
+    992,
+    887,
+    1030
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "Open Food Facts · SUP-075 y SUP-090",
+   "contando": false,
+   "r": [
+    340,
+    1459,
+    670,
+    1488
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "SAL OCULTA EN",
+   "contando": false,
+   "r": [
+    177,
+    274,
+    722,
+    419
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "TU BOCADILLO",
+   "contando": false,
+   "r": [
+    315,
+    274,
+    820,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  7.13,
+  10.93,
+  14.2
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -40.15,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 24.15,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -1.65,
+   "limitador_max_db": 0.6,
+   "efectos_por_tipo": {
+    "pop": 3,
+    "whoosh": 1
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.593,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 6.729,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 10.533,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 14.133,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 427,
+ "tiempo_render_s": 31.9,
+ "tiempos_s": {
+  "preparar": 1.24,
+  "dibujar_y_codificar": 30.57
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 260,
+  "texto": "Te haces un bocadillo pensando solo en la grasa. Un espetec entero lleva seis coma ocho gramos de sal: más de un día entero. El lomo embuchado baja a tres gramos frente a cinco del jamón curado clásico. Si te zampas medio espetec viendo la tele, tu riñón suda.",
+  "inicio_s": 0.0355,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "Te haces un bocadillo pensando solo en la grasa.",
+    "t0": 0.0213,
+    "t1": 2.2928
+   },
+   {
+    "texto": "Un espetec entero lleva seis coma ocho gramos de sal: más de un día entero.",
+    "t0": 2.4932,
+    "t1": 6.5062
+   },
+   {
+    "texto": "El lomo embuchado baja a tres gramos frente a cinco del jamón curado clásico.",
+    "t0": 6.7289,
+    "t1": 10.3277
+   },
+   {
+    "texto": "Si te zampas medio espetec viendo la tele, tu riñón suda.",
+    "t0": 10.5326,
+    "t1": 13.5257
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "Te",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       1328,
+       367,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      292,
+      1333,
+      384,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "bocadillo",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       359,
+       1325,
+       651,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      341,
+      1330,
+      669,
+      1431
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "pensando",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       228,
+       1330,
+       487,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      211,
+      1335,
+      503,
+      1427
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "pensando",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       228,
+       1330,
+       487,
+       1432
+      ]
+     },
+     {
+      "texto": "solo",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       536,
+       1325,
+       671,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      211,
+      1330,
+      690,
+      1431
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "la",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       359,
+       1330,
+       419,
+       1432
+      ]
+     },
+     {
+      "texto": "grasa.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       465,
+       1325,
+       659,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      342,
+      1330,
+      678,
+      1431
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "Un",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       339,
+       1326,
+       410,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      321,
+      1331,
+      428,
+      1430
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "entero",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       305,
+       1324,
+       505,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      286,
+      1329,
+      523,
+      1431
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "gramos",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       248,
+       1324,
+       483,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      230,
+      1330,
+      501,
+      1431
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "día",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       335,
+       1327,
+       422,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      318,
+      1332,
+      440,
+      1430
+     ]
+    ]
+   },
+   "7.130": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "embuchado",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       213,
+       1330,
+       525,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      196,
+      1335,
+      541,
+      1428
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "embuchado",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       214,
+       1330,
+       523,
+       1432
+      ]
+     },
+     {
+      "texto": "baja",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       572,
+       1325,
+       714,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      198,
+      1330,
+      733,
+      1431
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "frente",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       272,
+       1330,
+       449,
+       1432
+      ]
+     },
+     {
+      "texto": "a",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       503,
+       1330,
+       536,
+       1432
+      ]
+     },
+     {
+      "texto": "cinco",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       584,
+       1325,
+       745,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      256,
+      1330,
+      763,
+      1431
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "Si",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       296,
+       1330,
+       343,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      279,
+      1334,
+      360,
+      1428
+     ]
+    ]
+   },
+   "10.930": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "EL ESPETEC ENTERO PASA EL TOPE DIARIO OMS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       146,
+       542,
+       865,
+       680
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "Si",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       296,
+       1330,
+       343,
+       1432
+      ]
+     },
+     {
+      "texto": "te",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       397,
+       1330,
+       452,
+       1432
+      ]
+     },
+     {
+      "texto": "zampas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       507,
+       1330,
+       714,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      279,
+      1335,
+      731,
+      1427
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "EL ESPETEC ENTERO PASA EL TOPE DIARIO OMS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       146,
+       542,
+       865,
+       680
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "viendo",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       270,
+       1330,
+       445,
+       1432
+      ]
+     },
+     {
+      "texto": "la",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       499,
+       1329,
+       561,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      253,
+      1334,
+      577,
+      1428
+     ]
+    ]
+   },
+   "13.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "6,8",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "3,0",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       638,
+       1092,
+       718,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       718,
+       1092,
+       745,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       745,
+       1092,
+       832,
+       1174
+      ]
+     },
+     {
+      "texto": "EL ESPETEC ENTERO PASA EL TOPE DIARIO OMS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       146,
+       542,
+       865,
+       680
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     },
+     {
+      "texto": "tu",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       274,
+       1330,
+       333,
+       1432
+      ]
+     },
+     {
+      "texto": "riñón",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1330,
+       536,
+       1432
+      ]
+     },
+     {
+      "texto": "suda.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       591,
+       1330,
+       736,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      257,
+      1335,
+      753,
+      1427
+     ]
+    ]
+   },
+   "14.130": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "14.200": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "ESPETEC (ENVASE 180 G)",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       127,
+       992,
+       423,
+       1030
+      ]
+     },
+     {
+      "texto": "LOMO EMBUCHADO / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       583,
+       992,
+       887,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-075 y SUP-090",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       340,
+       1459,
+       670,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL OCULTA EN",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       177,
+       274,
+       722,
+       419
+      ]
+     },
+     {
+      "texto": "TU BOCADILLO",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       274,
+       820,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL OCULTA EN TU BOCADILLO",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.5,
+    14.13
+   ],
+   "oliva": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.1,
+    0.0
+   ],
+   "media": 0.0,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 14.2333,
+  "dur": 14.2333,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   7.13,
+   10.93,
+   14.2
+  ],
+  "tiempos_s": {
+   "voz": 5.2,
+   "espera_turno": 0.0,
+   "render": 31.9,
+   "inspeccion": 1.4,
+   "mezcla": 6.3,
+   "contacto": 10.2
+  },
+  "modo": "eleven"
+ }
+}
