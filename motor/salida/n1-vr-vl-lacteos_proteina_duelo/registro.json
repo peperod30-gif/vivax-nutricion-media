@@ -1,0 +1,3660 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 14.28,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.96,
+ "pixel": "yuv420p",
+ "tamano_mb": 1.23,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.6,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.733,
+ "n_cambios_visuales": 127,
+ "bucle_dif_ultimo_primero": 1.09,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "LECHE ENTERA",
+   "contando": false,
+   "r": [
+    187,
+    992,
+    363,
+    1030
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "PARMESANO DURO",
+   "contando": false,
+   "r": [
+    628,
+    992,
+    842,
+    1030
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+   "contando": false,
+   "r": [
+    315,
+    1459,
+    695,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "EL REY DE LA",
+   "contando": false,
+   "r": [
+    99,
+    274,
+    572,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "PROTEÍNA REAL",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    920,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿Crees",
+   "contando": false,
+   "r": [
+    280,
+    1328,
+    472,
+    1434
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "LECHE ENTERA",
+   "contando": false,
+   "r": [
+    187,
+    992,
+    363,
+    1030
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "PARMESANO DURO",
+   "contando": false,
+   "r": [
+    628,
+    992,
+    842,
+    1030
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+   "contando": false,
+   "r": [
+    315,
+    1459,
+    695,
+    1488
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "3,2",
+   "contando": false,
+   "r": [
+    221,
+    1092,
+    301,
+    1174
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    301,
+    1092,
+    329,
+    1174
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "35,8",
+   "contando": false,
+   "r": [
+    668,
+    1092,
+    775,
+    1174
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    775,
+    1092,
+    802,
+    1174
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "EL REY DE LA",
+   "contando": false,
+   "r": [
+    99,
+    274,
+    572,
+    419
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "PROTEÍNA REAL",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    920,
+    550
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "Yogur",
+   "contando": false,
+   "r": [
+    310,
+    1330,
+    471,
+    1432
+   ]
+  },
+  {
+   "t": 5.24,
+   "texto": "griego",
+   "contando": false,
+   "r": [
+    520,
+    1326,
+    706,
+    1435
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "LECHE ENTERA",
+   "contando": false,
+   "r": [
+    187,
+    992,
+    363,
+    1030
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "PARMESANO DURO",
+   "contando": false,
+   "r": [
+    628,
+    992,
+    842,
+    1030
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+   "contando": false,
+   "r": [
+    315,
+    1459,
+    695,
+    1488
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "3,2",
+   "contando": false,
+   "r": [
+    221,
+    1092,
+    301,
+    1174
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    301,
+    1092,
+    329,
+    1174
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "35,8",
+   "contando": false,
+   "r": [
+    668,
+    1092,
+    775,
+    1174
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    775,
+    1092,
+    802,
+    1174
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "11× MÁS PROTEÍNA POR CADA 100 GRAMOS",
+   "contando": false,
+   "r": [
+    132,
+    541,
+    879,
+    626
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "EL REY DE LA",
+   "contando": false,
+   "r": [
+    99,
+    274,
+    572,
+    419
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "PROTEÍNA REAL",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    920,
+    550
+   ]
+  },
+  {
+   "t": 10.67,
+   "texto": "concentrar",
+   "contando": false,
+   "r": [
+    334,
+    1326,
+    676,
+    1436
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "LECHE ENTERA",
+   "contando": false,
+   "r": [
+    187,
+    992,
+    363,
+    1030
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "PARMESANO DURO",
+   "contando": false,
+   "r": [
+    628,
+    992,
+    842,
+    1030
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+   "contando": false,
+   "r": [
+    315,
+    1459,
+    695,
+    1488
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "EL REY DE LA",
+   "contando": false,
+   "r": [
+    99,
+    274,
+    572,
+    419
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "PROTEÍNA REAL",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    920,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  5.24,
+  10.67,
+  14.2
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -40.08,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 24.08,
+   "mezcla_lufs": -16.01,
+   "mezcla_pico_dbtp": -1.65,
+   "limitador_max_db": 1.4,
+   "efectos_por_tipo": {
+    "pop": 3,
+    "whoosh": 1
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.573,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 4.835,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 10.274,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 14.133,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 427,
+ "tiempo_render_s": 32.5,
+ "tiempos_s": {
+  "preparar": 0.81,
+  "dibujar_y_codificar": 31.18
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 260,
+  "texto": "¿Crees que el vaso de leche ya va sobrado de proteína? Leche entera: tres coma dos gramos por cien. Yogur griego sube a diez coma dos, y el queso parmesano revienta con treinta y cinco coma ocho. Aprende a concentrar proteína con comida normal sin botes raros.",
+  "inicio_s": 0.035,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "¿Crees que el vaso de leche ya va sobrado de proteína?",
+    "t0": 0.0213,
+    "t1": 2.3214
+   },
+   {
+    "texto": "Leche entera: tres coma dos gramos por cien.",
+    "t0": 2.473,
+    "t1": 4.5993
+   },
+   {
+    "texto": "Yogur griego sube a diez coma dos, y el queso parmesano revienta con treinta y cinco coma ocho.",
+    "t0": 4.8355,
+    "t1": 10.0064
+   },
+   {
+    "texto": "Aprende a concentrar proteína con comida normal sin botes raros.",
+    "t0": 10.2738,
+    "t1": 13.519
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "¿Crees",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       280,
+       1328,
+       472,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      263,
+      1333,
+      489,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "vaso",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1326,
+       413,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      259,
+      1331,
+      431,
+      1430
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "vaso",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       281,
+       1330,
+       409,
+       1432
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       464,
+       1330,
+       525,
+       1432
+      ]
+     },
+     {
+      "texto": "leche",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       580,
+       1330,
+       729,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      265,
+      1335,
+      746,
+      1427
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "ya",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       273,
+       1330,
+       335,
+       1432
+      ]
+     },
+     {
+      "texto": "va",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       390,
+       1330,
+       453,
+       1432
+      ]
+     },
+     {
+      "texto": "sobrado",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       498,
+       1325,
+       746,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      257,
+      1330,
+      764,
+      1430
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       313,
+       1330,
+       374,
+       1432
+      ]
+     },
+     {
+      "texto": "proteína?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       425,
+       1329,
+       701,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      296,
+      1334,
+      718,
+      1428
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "Leche",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       297,
+       1325,
+       460,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      278,
+      1330,
+      478,
+      1431
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "Leche",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       304,
+       1330,
+       453,
+       1432
+      ]
+     },
+     {
+      "texto": "entera:",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       506,
+       1329,
+       708,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      287,
+      1334,
+      725,
+      1428
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "gramos",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       232,
+       1330,
+       446,
+       1432
+      ]
+     },
+     {
+      "texto": "por",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       500,
+       1330,
+       598,
+       1432
+      ]
+     },
+     {
+      "texto": "cien.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       646,
+       1324,
+       784,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      216,
+      1329,
+      802,
+      1431
+     ]
+    ]
+   },
+   "5.240": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "Yogur",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       1330,
+       471,
+       1432
+      ]
+     },
+     {
+      "texto": "griego",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       520,
+       1326,
+       706,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      293,
+      1331,
+      724,
+      1430
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "sube",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1330,
+       444,
+       1432
+      ]
+     },
+     {
+      "texto": "a",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       498,
+       1330,
+       531,
+       1432
+      ]
+     },
+     {
+      "texto": "diez",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       581,
+       1325,
+       695,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      303,
+      1330,
+      714,
+      1431
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "parmesano",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       352,
+       1330,
+       658,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      335,
+      1335,
+      675,
+      1427
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "treinta",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       1330,
+       460,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      247,
+      1335,
+      476,
+      1427
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "11× MÁS PROTEÍNA POR CADA 100 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       132,
+       541,
+       879,
+       626
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "Aprende",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       351,
+       1330,
+       572,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      334,
+      1335,
+      588,
+      1427
+     ]
+    ]
+   },
+   "10.670": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "11× MÁS PROTEÍNA POR CADA 100 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       132,
+       541,
+       879,
+       626
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "concentrar",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       334,
+       1326,
+       676,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      316,
+      1331,
+      694,
+      1430
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "11× MÁS PROTEÍNA POR CADA 100 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       132,
+       541,
+       879,
+       626
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "comida",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       274,
+       1330,
+       472,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      257,
+      1335,
+      488,
+      1427
+     ]
+    ]
+   },
+   "13.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "3,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       221,
+       1092,
+       301,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1092,
+       329,
+       1174
+      ]
+     },
+     {
+      "texto": "35,8",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1092,
+       775,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       775,
+       1092,
+       802,
+       1174
+      ]
+     },
+     {
+      "texto": "11× MÁS PROTEÍNA POR CADA 100 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       132,
+       541,
+       879,
+       626
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     },
+     {
+      "texto": "sin",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       245,
+       1330,
+       326,
+       1432
+      ]
+     },
+     {
+      "texto": "botes",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       380,
+       1330,
+       532,
+       1432
+      ]
+     },
+     {
+      "texto": "raros.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       587,
+       1330,
+       765,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      229,
+      1335,
+      781,
+      1427
+     ]
+    ]
+   },
+   "14.130": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "14.200": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "LECHE ENTERA",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       992,
+       363,
+       1030
+      ]
+     },
+     {
+      "texto": "PARMESANO DURO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       628,
+       992,
+       842,
+       1030
+      ]
+     },
+     {
+      "texto": "USDA FoodData Central · ALI-004 y ALI-028",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       315,
+       1459,
+       695,
+       1488
+      ]
+     },
+     {
+      "texto": "EL REY DE LA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       99,
+       274,
+       572,
+       419
+      ]
+     },
+     {
+      "texto": "PROTEÍNA REAL",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       920,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "EL REY DE LA PROTEÍNA REAL",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.5,
+    14.13
+   ],
+   "oliva": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.0
+   ],
+   "media": 0.0,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 14.2333,
+  "dur": 14.2333,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   5.24,
+   10.67,
+   14.2
+  ],
+  "tiempos_s": {
+   "voz": 5.7,
+   "espera_turno": 0.0,
+   "render": 32.5,
+   "inspeccion": 1.1,
+   "mezcla": 6.3,
+   "contacto": 10.4
+  },
+  "modo": "eleven"
+ }
+}

@@ -1,0 +1,3420 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 14.08,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.95,
+ "pixel": "yuv420p",
+ "tamano_mb": 1.48,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.8,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.467,
+ "n_cambios_visuales": 321,
+ "bucle_dif_ultimo_primero": 4.45,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "FRESA",
+   "contando": false,
+   "r": [
+    435,
+    795,
+    493,
+    835
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Open Food Facts · SUP-032",
+   "contando": false,
+   "r": [
+    387,
+    1459,
+    623,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "ESTO NO ES",
+   "contando": false,
+   "r": [
+    119,
+    274,
+    538,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "FRUTA EN BOTE",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    877,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Pone",
+   "contando": false,
+   "r": [
+    336,
+    1328,
+    468,
+    1434
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "FRESA",
+   "contando": false,
+   "r": [
+    225,
+    800,
+    283,
+    840
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "Open Food Facts · SUP-032",
+   "contando": false,
+   "r": [
+    387,
+    1459,
+    623,
+    1488
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "63",
+   "contando": false,
+   "r": [
+    175,
+    1098,
+    236,
+    1173
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    236,
+    1098,
+    262,
+    1173
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "azúcar",
+   "contando": false,
+   "r": [
+    262,
+    1098,
+    415,
+    1173
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "CONFITURA FRESA / 100 G",
+   "contando": false,
+   "r": [
+    160,
+    1207,
+    430,
+    1241
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "Fresa real",
+   "contando": false,
+   "r": [
+    618,
+    1098,
+    832,
+    1173
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "FRUTA SIN ALMÍBAR",
+   "contando": false,
+   "r": [
+    622,
+    1207,
+    828,
+    1241
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "ESTO NO ES",
+   "contando": false,
+   "r": [
+    119,
+    274,
+    538,
+    419
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "FRUTA EN BOTE",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    877,
+    550
+   ]
+  },
+  {
+   "t": 6.37,
+   "texto": "tarro",
+   "contando": false,
+   "r": [
+    303,
+    1326,
+    471,
+    1435
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "FRESA",
+   "contando": false,
+   "r": [
+    225,
+    800,
+    283,
+    840
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "Open Food Facts · SUP-032",
+   "contando": false,
+   "r": [
+    387,
+    1459,
+    623,
+    1488
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "63",
+   "contando": false,
+   "r": [
+    175,
+    1098,
+    236,
+    1173
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    236,
+    1098,
+    262,
+    1173
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "azúcar",
+   "contando": false,
+   "r": [
+    262,
+    1098,
+    415,
+    1173
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "CONFITURA FRESA / 100 G",
+   "contando": false,
+   "r": [
+    160,
+    1207,
+    430,
+    1241
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "Fresa real",
+   "contando": false,
+   "r": [
+    618,
+    1098,
+    832,
+    1173
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "FRUTA SIN ALMÍBAR",
+   "contando": false,
+   "r": [
+    622,
+    1207,
+    828,
+    1241
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "EL 63 % DEL TARRO ES PURO AZÚCAR",
+   "contando": false,
+   "r": [
+    187,
+    547,
+    824,
+    630
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "ESTO NO ES",
+   "contando": false,
+   "r": [
+    119,
+    274,
+    538,
+    419
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "FRUTA EN BOTE",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    877,
+    550
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "Compra",
+   "contando": false,
+   "r": [
+    296,
+    1330,
+    509,
+    1432
+   ]
+  },
+  {
+   "t": 10.21,
+   "texto": "fruta",
+   "contando": false,
+   "r": [
+    564,
+    1330,
+    714,
+    1432
+   ]
+  },
+  {
+   "t": 14.0,
+   "texto": "FRESA",
+   "contando": false,
+   "r": [
+    225,
+    800,
+    283,
+    840
+   ]
+  },
+  {
+   "t": 14.0,
+   "texto": "FRESA",
+   "contando": false,
+   "r": [
+    435,
+    795,
+    493,
+    835
+   ]
+  },
+  {
+   "t": 14.0,
+   "texto": "Open Food Facts · SUP-032",
+   "contando": false,
+   "r": [
+    387,
+    1459,
+    623,
+    1488
+   ]
+  },
+  {
+   "t": 14.0,
+   "texto": "ESTO NO ES",
+   "contando": false,
+   "r": [
+    119,
+    274,
+    538,
+    419
+   ]
+  },
+  {
+   "t": 14.0,
+   "texto": "FRUTA EN BOTE",
+   "contando": false,
+   "r": [
+    419,
+    274,
+    877,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  6.37,
+  10.21,
+  14.0
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -40.19,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 24.19,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -1.75,
+   "limitador_max_db": 0.0,
+   "efectos_por_tipo": {
+    "subida": 1,
+    "pop": 4,
+    "whoosh": 1
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.235,
+   "tipo": "subida",
+   "intensidad": 0.6
+  },
+  {
+   "t": 2.385,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 5.77,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 5.97,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.709,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 13.933,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 421,
+ "tiempo_render_s": 30.9,
+ "tiempos_s": {
+  "preparar": 0.76,
+  "dibujar_y_codificar": 29.72
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 265,
+  "texto": "Pone fresa enorme en el tarro de cristal. La confitura de fresa declara sesenta y tres gramos de azúcar por cada cien. Más de medio tarro no es fruta: es almíbar sólido pegado a la tostada. Compra fruta entera o lee los gramos reales detrás. ¿Lo miraste alguna vez?",
+  "inicio_s": 0.0329,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "Pone fresa enorme en el tarro de cristal.",
+    "t0": 0.0213,
+    "t1": 2.0035
+   },
+   {
+    "texto": "La confitura de fresa declara sesenta y tres gramos de azúcar por cada cien.",
+    "t0": 2.2351,
+    "t1": 5.656
+   },
+   {
+    "texto": "Más de medio tarro no es fruta: es almíbar sólido pegado a la tostada.",
+    "t0": 5.8698,
+    "t1": 9.5133
+   },
+   {
+    "texto": "Compra fruta entera o lee los gramos reales detrás. ¿Lo miraste alguna vez?",
+    "t0": 9.7093,
+    "t1": 13.3396
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "Pone",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       336,
+       1328,
+       468,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      319,
+      1333,
+      485,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "enorme",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       283,
+       1327,
+       501,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      265,
+      1332,
+      519,
+      1430
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "enorme",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       289,
+       1330,
+       495,
+       1432
+      ]
+     },
+     {
+      "texto": "en",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       548,
+       1327,
+       613,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      272,
+      1332,
+      631,
+      1430
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "tarro",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       368,
+       1330,
+       525,
+       1432
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       578,
+       1327,
+       643,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      352,
+      1331,
+      661,
+      1430
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "cristal.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       398,
+       1330,
+       612,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      382,
+      1335,
+      628,
+      1427
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       221,
+       800,
+       279,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       166,
+       1098,
+       232,
+       1178
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       232,
+       1098,
+       260,
+       1178
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       1098,
+       424,
+       1178
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 0.083,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "La",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       257,
+       1330,
+       317,
+       1432
+      ]
+     },
+     {
+      "texto": "confitura",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       363,
+       1327,
+       645,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      240,
+      1332,
+      663,
+      1430
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "fresa",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       292,
+       1330,
+       444,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      276,
+      1335,
+      461,
+      1427
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "gramos",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       218,
+       1330,
+       431,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      201,
+      1335,
+      448,
+      1427
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       650,
+       1100,
+       800,
+       1153
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "Más",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       282,
+       1330,
+       397,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      265,
+      1335,
+      413,
+      1427
+     ]
+    ]
+   },
+   "6.370": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "tarro",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       303,
+       1326,
+       471,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      285,
+      1331,
+      489,
+      1430
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "fruta:",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       364,
+       1330,
+       532,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      348,
+      1335,
+      548,
+      1427
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "pegado",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       1330,
+       500,
+       1432
+      ]
+     },
+     {
+      "texto": "a",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       553,
+       1325,
+       589,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      291,
+      1330,
+      608,
+      1431
+     ]
+    ]
+   },
+   "10.210": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "EL 63 % DEL TARRO ES PURO AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       547,
+       824,
+       630
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "Compra",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       296,
+       1330,
+       509,
+       1432
+      ]
+     },
+     {
+      "texto": "fruta",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       564,
+       1330,
+       714,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      279,
+      1335,
+      731,
+      1427
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "EL 63 % DEL TARRO ES PURO AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       547,
+       824,
+       630
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "entera",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       1330,
+       483,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      285,
+      1335,
+      500,
+      1427
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "EL 63 % DEL TARRO ES PURO AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       547,
+       824,
+       630
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "reales",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       287,
+       1330,
+       467,
+       1432
+      ]
+     },
+     {
+      "texto": "detrás.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       522,
+       1330,
+       723,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      271,
+      1335,
+      739,
+      1427
+     ]
+    ]
+   },
+   "13.500": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "63",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       175,
+       1098,
+       236,
+       1173
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1098,
+       262,
+       1173
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(255, 46, 67)",
+      "relleno": "rgb(255, 46, 67)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       262,
+       1098,
+       415,
+       1173
+      ]
+     },
+     {
+      "texto": "CONFITURA FRESA / 100 G",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       1207,
+       430,
+       1241
+      ]
+     },
+     {
+      "texto": "Fresa real",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       618,
+       1098,
+       832,
+       1173
+      ]
+     },
+     {
+      "texto": "FRUTA SIN ALMÍBAR",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       622,
+       1207,
+       828,
+       1241
+      ]
+     },
+     {
+      "texto": "EL 63 % DEL TARRO ES PURO AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       187,
+       547,
+       824,
+       630
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "alguna",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       1330,
+       513,
+       1432
+      ]
+     },
+     {
+      "texto": "vez?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       568,
+       1330,
+       689,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      304,
+      1335,
+      706,
+      1427
+     ]
+    ]
+   },
+   "13.930": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 0.587,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     },
+     {
+      "texto": "alguna",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       1330,
+       513,
+       1432
+      ]
+     },
+     {
+      "texto": "vez?",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       568,
+       1330,
+       689,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      304,
+      1335,
+      706,
+      1427
+     ]
+    ]
+   },
+   "14.000": {
+    "textos": [
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       225,
+       800,
+       283,
+       840
+      ]
+     },
+     {
+      "texto": "FRESA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       435,
+       795,
+       493,
+       835
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-032",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       387,
+       1459,
+       623,
+       1488
+      ]
+     },
+     {
+      "texto": "ESTO NO ES",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       119,
+       274,
+       538,
+       419
+      ]
+     },
+     {
+      "texto": "FRUTA EN BOTE",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       419,
+       274,
+       877,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "ESTO NO ES FRUTA EN BOTE",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.5,
+    13.93
+   ],
+   "oliva": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.0
+   ],
+   "media": 0.0,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 14.0333,
+  "dur": 14.0333,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   6.37,
+   10.21,
+   14.0
+  ],
+  "tiempos_s": {
+   "voz": 5.2,
+   "espera_turno": 0.0,
+   "render": 30.9,
+   "inspeccion": 1.0,
+   "mezcla": 5.7,
+   "contacto": 11.4
+  },
+  "modo": "eleven"
+ }
+}

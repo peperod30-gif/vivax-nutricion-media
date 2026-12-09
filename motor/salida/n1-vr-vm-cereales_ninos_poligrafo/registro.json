@@ -1,0 +1,2158 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 13.24,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.95,
+ "pixel": "yuv420p",
+ "tamano_mb": 2.07,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.7,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.5,
+ "n_cambios_visuales": 275,
+ "bucle_dif_ultimo_primero": 0.51,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Open Food Facts · SUP-050, SUP-051",
+   "contando": false,
+   "r": [
+    346,
+    1459,
+    664,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "\"CEREAL DE DESAYUNO\"",
+   "contando": false,
+   "r": [
+    321,
+    685,
+    688,
+    756
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿CEREAL SANOTE",
+   "contando": false,
+   "r": [
+    160,
+    274,
+    776,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "O CHUCHERÍAS?",
+   "contando": false,
+   "r": [
+    264,
+    274,
+    837,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    305,
+    1328,
+    367,
+    1434
+   ]
+  },
+  {
+   "t": 3.52,
+   "texto": "Open Food Facts · SUP-050, SUP-051",
+   "contando": false,
+   "r": [
+    346,
+    1459,
+    664,
+    1488
+   ]
+  },
+  {
+   "t": 3.52,
+   "texto": "34 G DE AZÚCAR / 100 G",
+   "contando": false,
+   "r": [
+    301,
+    684,
+    711,
+    763
+   ]
+  },
+  {
+   "t": 3.52,
+   "texto": "1/3 DEL PAQUETE ES AZÚCAR",
+   "contando": false,
+   "r": [
+    277,
+    1179,
+    733,
+    1245
+   ]
+  },
+  {
+   "t": 3.52,
+   "texto": "¿CEREAL SANOTE",
+   "contando": false,
+   "r": [
+    160,
+    274,
+    776,
+    419
+   ]
+  },
+  {
+   "t": 3.52,
+   "texto": "O CHUCHERÍAS?",
+   "contando": false,
+   "r": [
+    264,
+    274,
+    837,
+    550
+   ]
+  },
+  {
+   "t": 3.52,
+   "texto": "desayuno",
+   "contando": false,
+   "r": [
+    219,
+    1325,
+    497,
+    1436
+   ]
+  },
+  {
+   "t": 9.67,
+   "texto": "Open Food Facts · SUP-050, SUP-051",
+   "contando": false,
+   "r": [
+    346,
+    1459,
+    664,
+    1488
+   ]
+  },
+  {
+   "t": 9.67,
+   "texto": "OREO O'S: 27 G AZÚCAR",
+   "contando": false,
+   "r": [
+    308,
+    686,
+    703,
+    761
+   ]
+  },
+  {
+   "t": 9.67,
+   "texto": "GOLOSINA DISFRAZADA DE DESAYUNO",
+   "contando": false,
+   "r": [
+    210,
+    1179,
+    800,
+    1245
+   ]
+  },
+  {
+   "t": 9.67,
+   "texto": "¿CEREAL SANOTE",
+   "contando": false,
+   "r": [
+    160,
+    274,
+    776,
+    419
+   ]
+  },
+  {
+   "t": 9.67,
+   "texto": "O CHUCHERÍAS?",
+   "contando": false,
+   "r": [
+    264,
+    274,
+    837,
+    550
+   ]
+  },
+  {
+   "t": 9.67,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    325,
+    1329,
+    386,
+    1433
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "Open Food Facts · SUP-050, SUP-051",
+   "contando": false,
+   "r": [
+    346,
+    1459,
+    664,
+    1488
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "\"CEREAL DE DESAYUNO\"",
+   "contando": false,
+   "r": [
+    321,
+    685,
+    688,
+    756
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "¿CEREAL SANOTE",
+   "contando": false,
+   "r": [
+    160,
+    274,
+    776,
+    419
+   ]
+  },
+  {
+   "t": 13.167,
+   "texto": "O CHUCHERÍAS?",
+   "contando": false,
+   "r": [
+    264,
+    274,
+    837,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  3.52,
+  9.67,
+  13.167
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -40.04,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 24.04,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -1.65,
+   "limitador_max_db": 0.06,
+   "efectos_por_tipo": {
+    "pop": 3,
+    "whoosh": 2
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 3.073,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 4.595,
+   "tipo": "whoosh",
+   "intensidad": 0.5
+  },
+  {
+   "t": 4.845,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.272,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 13.1,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 396,
+ "tiempo_render_s": 35.0,
+ "tiempos_s": {
+  "preparar": 1.46,
+  "dibujar_y_codificar": 33.98
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 235,
+  "texto": "La caja con dibujos dice vitaminas y energía. Soy cereal de desayuno para el cole. Mentira: Esmacs mete treinta y cuatro gramos de azúcar y Óreo ventisiete por cien. Un tercio de la caja es azúcar suelta en el tazón. ¿Desayunabas esto?",
+  "inicio_s": 0.0455,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "La caja con dibujos dice vitaminas y energía.",
+    "t0": 0.0213,
+    "t1": 2.5867
+   },
+   {
+    "texto": "Soy cereal de desayuno para el cole.",
+    "t0": 2.8228,
+    "t1": 4.3905
+   },
+   {
+    "texto": "Mentira: Smacks mete treinta y cuatro gramos de azúcar y Oreo ventisiete por cien.",
+    "t0": 4.5954,
+    "t1": 9.0804
+   },
+   {
+    "texto": "Un tercio de la caja es azúcar suelta en el tazón. ¿Desayunabas esto?",
+    "t0": 9.272,
+    "t1": 12.501
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "La",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       305,
+       1328,
+       367,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      288,
+      1333,
+      384,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "dibujos",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       318,
+       1330,
+       528,
+       1432
+      ]
+     },
+     {
+      "texto": "dice",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       580,
+       1328,
+       694,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      302,
+      1333,
+      711,
+      1429
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "vitaminas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       314,
+       1325,
+       611,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      296,
+      1330,
+      629,
+      1431
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "vitaminas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       327,
+       1330,
+       598,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      311,
+      1335,
+      615,
+      1427
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "energía.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       395,
+       1330,
+       615,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      379,
+      1335,
+      631,
+      1427
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       323,
+       685,
+       686,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "Soy",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       282,
+       1330,
+       377,
+       1432
+      ]
+     },
+     {
+      "texto": "cereal",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       431,
+       1330,
+       613,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      265,
+      1335,
+      629,
+      1428
+     ]
+    ]
+   },
+   "3.520": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "34 G DE AZÚCAR / 100 G",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       684,
+       711,
+       763
+      ]
+     },
+     {
+      "texto": "1/3 DEL PAQUETE ES AZÚCAR",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1179,
+       733,
+       1245
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "desayuno",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       219,
+       1325,
+       497,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      201,
+      1330,
+      515,
+      1431
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "34 G DE AZÚCAR / 100 G",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       301,
+       684,
+       711,
+       763
+      ]
+     },
+     {
+      "texto": "1/3 DEL PAQUETE ES AZÚCAR",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1179,
+       733,
+       1245
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "cole.",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       437,
+       1330,
+       573,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      420,
+      1335,
+      590,
+      1427
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "OREO O'S: 27 G AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       686,
+       703,
+       761
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "mete",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       271,
+       1330,
+       404,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      254,
+      1335,
+      421,
+      1427
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "OREO O'S: 27 G AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       686,
+       703,
+       761
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1330,
+       467,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      260,
+      1335,
+      484,
+      1427
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "OREO O'S: 27 G AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       686,
+       703,
+       761
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "cien.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       437,
+       1325,
+       573,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      419,
+      1330,
+      591,
+      1431
+     ]
+    ]
+   },
+   "9.670": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "OREO O'S: 27 G AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       686,
+       703,
+       761
+      ]
+     },
+     {
+      "texto": "GOLOSINA DISFRAZADA DE DESAYUNO",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       210,
+       1179,
+       800,
+       1245
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "la",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       325,
+       1329,
+       386,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      308,
+      1334,
+      403,
+      1428
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "OREO O'S: 27 G AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       686,
+       703,
+       761
+      ]
+     },
+     {
+      "texto": "GOLOSINA DISFRAZADA DE DESAYUNO",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       210,
+       1179,
+       800,
+       1245
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "azúcar",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       236,
+       1330,
+       427,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      220,
+      1335,
+      444,
+      1427
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "OREO O'S: 27 G AZÚCAR",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       308,
+       686,
+       703,
+       761
+      ]
+     },
+     {
+      "texto": "GOLOSINA DISFRAZADA DE DESAYUNO",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       210,
+       1179,
+       800,
+       1245
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "¿Desayunabas",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       313,
+       1330,
+       697,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      296,
+      1335,
+      714,
+      1427
+     ]
+    ]
+   },
+   "13.100": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 0.492,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     },
+     {
+      "texto": "esto?",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       429,
+       1330,
+       581,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      412,
+      1335,
+      598,
+      1427
+     ]
+    ]
+   },
+   "13.167": {
+    "textos": [
+     {
+      "texto": "Open Food Facts · SUP-050, SUP-051",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       346,
+       1459,
+       664,
+       1488
+      ]
+     },
+     {
+      "texto": "\"CEREAL DE DESAYUNO\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       321,
+       685,
+       688,
+       756
+      ]
+     },
+     {
+      "texto": "¿CEREAL SANOTE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       160,
+       274,
+       776,
+       419
+      ]
+     },
+     {
+      "texto": "O CHUCHERÍAS?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       264,
+       274,
+       837,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "¿CEREAL SANOTE O CHUCHERÍAS?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.1
+   ],
+   "oliva": [
+    0.1,
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.2,
+    0.7
+   ],
+   "media": 0.1,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 13.2,
+  "dur": 13.2,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   3.52,
+   9.67,
+   13.167
+  ],
+  "tiempos_s": {
+   "voz": 5.0,
+   "espera_turno": 0.0,
+   "render": 35.0,
+   "inspeccion": 1.5,
+   "mezcla": 5.8,
+   "contacto": 10.6
+  },
+  "modo": "eleven"
+ }
+}

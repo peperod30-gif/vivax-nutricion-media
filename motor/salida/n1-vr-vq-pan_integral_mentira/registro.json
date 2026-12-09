@@ -1,0 +1,2308 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 13.41,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.95,
+ "pixel": "yuv420p",
+ "tamano_mb": 1.89,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -2.3,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.433,
+ "n_cambios_visuales": 292,
+ "bucle_dif_ultimo_primero": 0.48,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+   "contando": false,
+   "r": [
+    269,
+    1459,
+    741,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "\"SOY PAN INTEGRAL\"",
+   "contando": false,
+   "r": [
+    344,
+    685,
+    665,
+    756
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "PAN DE MOLDE",
+   "contando": false,
+   "r": [
+    104,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿SANO O SALADO?",
+   "contando": false,
+   "r": [
+    310,
+    274,
+    893,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Te",
+   "contando": false,
+   "r": [
+    324,
+    1328,
+    381,
+    1434
+   ]
+  },
+  {
+   "t": 2.78,
+   "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+   "contando": false,
+   "r": [
+    269,
+    1459,
+    741,
+    1488
+   ]
+  },
+  {
+   "t": 2.78,
+   "texto": "LÍDER EN SAL DE SU PASILLO",
+   "contando": false,
+   "r": [
+    268,
+    683,
+    743,
+    764
+   ]
+  },
+  {
+   "t": 2.78,
+   "texto": "MIRA HARINA 100% INTEGRAL",
+   "contando": false,
+   "r": [
+    259,
+    1179,
+    751,
+    1245
+   ]
+  },
+  {
+   "t": 2.78,
+   "texto": "PAN DE MOLDE",
+   "contando": false,
+   "r": [
+    104,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 2.78,
+   "texto": "¿SANO O SALADO?",
+   "contando": false,
+   "r": [
+    310,
+    274,
+    893,
+    550
+   ]
+  },
+  {
+   "t": 2.78,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    247,
+    1327,
+    312,
+    1435
+   ]
+  },
+  {
+   "t": 9.46,
+   "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+   "contando": false,
+   "r": [
+    269,
+    1459,
+    741,
+    1488
+   ]
+  },
+  {
+   "t": 9.46,
+   "texto": "PRIMERA LÍNEA MANDATORIA",
+   "contando": false,
+   "r": [
+    260,
+    685,
+    751,
+    762
+   ]
+  },
+  {
+   "t": 9.46,
+   "texto": "SIN HARINAS REFINADAS",
+   "contando": false,
+   "r": [
+    311,
+    1179,
+    699,
+    1245
+   ]
+  },
+  {
+   "t": 9.46,
+   "texto": "PAN DE MOLDE",
+   "contando": false,
+   "r": [
+    104,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 9.46,
+   "texto": "¿SANO O SALADO?",
+   "contando": false,
+   "r": [
+    310,
+    274,
+    893,
+    550
+   ]
+  },
+  {
+   "t": 9.46,
+   "texto": "primer",
+   "contando": false,
+   "r": [
+    402,
+    1326,
+    608,
+    1436
+   ]
+  },
+  {
+   "t": 13.333,
+   "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+   "contando": false,
+   "r": [
+    269,
+    1459,
+    741,
+    1488
+   ]
+  },
+  {
+   "t": 13.333,
+   "texto": "\"SOY PAN INTEGRAL\"",
+   "contando": false,
+   "r": [
+    344,
+    685,
+    665,
+    756
+   ]
+  },
+  {
+   "t": 13.333,
+   "texto": "PAN DE MOLDE",
+   "contando": false,
+   "r": [
+    104,
+    274,
+    645,
+    419
+   ]
+  },
+  {
+   "t": 13.333,
+   "texto": "¿SANO O SALADO?",
+   "contando": false,
+   "r": [
+    310,
+    274,
+    893,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  2.78,
+  9.46,
+  13.333
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -39.92,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 23.92,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -2.11,
+   "limitador_max_db": 0.0,
+   "efectos_por_tipo": {
+    "pop": 3,
+    "whoosh": 2
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.325,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 4.316,
+   "tipo": "whoosh",
+   "intensidad": 0.5
+  },
+  {
+   "t": 4.566,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.061,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 13.267,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 401,
+ "tiempo_render_s": 34.9,
+ "tiempos_s": {
+  "preparar": 0.86,
+  "dibujar_y_codificar": 33.75
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 253,
+  "texto": "Te fías del color marrón del pan de molde. Soy pan integral de paquete para comer limpio. Mentira: el pan de molde integral lidera la sal de su categoría y suele mezclar harinas. Mira que el primer ingrediente diga grano entero cien por cien. ¿Lo miras?",
+  "inicio_s": 0.0415,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "Te fías del color marrón del pan de molde.",
+    "t0": 0.0213,
+    "t1": 1.8612
+   },
+   {
+    "texto": "Soy pan integral de paquete para comer limpio.",
+    "t0": 2.0751,
+    "t1": 4.1066
+   },
+   {
+    "texto": "Mentira: el pan de molde integral lidera la sal de su categoría y suele mezclar harinas.",
+    "t0": 4.316,
+    "t1": 8.829
+   },
+   {
+    "texto": "Mira que el primer ingrediente diga grano entero cien por cien. ¿Lo miras?",
+    "t0": 9.0606,
+    "t1": 12.6693
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "Te",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       324,
+       1328,
+       381,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      307,
+      1333,
+      398,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "Te",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       325,
+       1330,
+       380,
+       1432
+      ]
+     },
+     {
+      "texto": "fías",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       435,
+       1330,
+       542,
+       1432
+      ]
+     },
+     {
+      "texto": "del",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       592,
+       1325,
+       689,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      309,
+      1330,
+      707,
+      1431
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "color",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       219,
+       1330,
+       377,
+       1432
+      ]
+     },
+     {
+      "texto": "marrón",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       432,
+       1330,
+       647,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      203,
+      1335,
+      664,
+      1427
+     ]
+    ]
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "pan",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1330,
+       375,
+       1432
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       426,
+       1325,
+       494,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      260,
+      1330,
+      512,
+      1431
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "pan",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1330,
+       375,
+       1432
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       429,
+       1330,
+       491,
+       1432
+      ]
+     },
+     {
+      "texto": "molde.",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       545,
+       1330,
+       733,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      260,
+      1335,
+      750,
+      1427
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "LÍDER EN SAL DE SU PASILLO",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       265,
+       683,
+       747,
+       765
+      ]
+     },
+     {
+      "texto": "MIRA HARINA 100% INTEGRAL",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       259,
+       1179,
+       751,
+       1245
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "Soy",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       239,
+       1330,
+       334,
+       1432
+      ]
+     },
+     {
+      "texto": "pan",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       389,
+       1330,
+       487,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      223,
+      1335,
+      503,
+      1427
+     ]
+    ]
+   },
+   "2.780": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "LÍDER EN SAL DE SU PASILLO",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       268,
+       683,
+       743,
+       764
+      ]
+     },
+     {
+      "texto": "MIRA HARINA 100% INTEGRAL",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       259,
+       1179,
+       751,
+       1245
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       247,
+       1327,
+       312,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      229,
+      1332,
+      329,
+      1430
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "LÍDER EN SAL DE SU PASILLO",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       268,
+       683,
+       743,
+       764
+      ]
+     },
+     {
+      "texto": "MIRA HARINA 100% INTEGRAL",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       259,
+       1179,
+       751,
+       1245
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "de",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       249,
+       1330,
+       310,
+       1432
+      ]
+     },
+     {
+      "texto": "paquete",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       362,
+       1329,
+       580,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      232,
+      1333,
+      598,
+      1428
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "Mentira:",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       256,
+       1330,
+       492,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      239,
+      1335,
+      509,
+      1427
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PRIMERA LÍNEA MANDATORIA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       685,
+       751,
+       762
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "integral",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       278,
+       1330,
+       508,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      262,
+      1335,
+      524,
+      1427
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PRIMERA LÍNEA MANDATORIA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       685,
+       751,
+       762
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "su",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       270,
+       1330,
+       334,
+       1432
+      ]
+     },
+     {
+      "texto": "categoría",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       389,
+       1330,
+       655,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      254,
+      1335,
+      671,
+      1427
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PRIMERA LÍNEA MANDATORIA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       685,
+       751,
+       762
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "harinas.",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       391,
+       1330,
+       619,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      374,
+      1335,
+      636,
+      1427
+     ]
+    ]
+   },
+   "9.460": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PRIMERA LÍNEA MANDATORIA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       685,
+       751,
+       762
+      ]
+     },
+     {
+      "texto": "SIN HARINAS REFINADAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       311,
+       1179,
+       699,
+       1245
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "primer",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       402,
+       1326,
+       608,
+       1436
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      384,
+      1331,
+      626,
+      1430
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PRIMERA LÍNEA MANDATORIA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       685,
+       751,
+       762
+      ]
+     },
+     {
+      "texto": "SIN HARINAS REFINADAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       311,
+       1179,
+       699,
+       1245
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "ingrediente",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       266,
+       1330,
+       574,
+       1432
+      ]
+     },
+     {
+      "texto": "diga",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1330,
+       744,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      250,
+      1335,
+      761,
+      1427
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "PRIMERA LÍNEA MANDATORIA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       260,
+       685,
+       751,
+       762
+      ]
+     },
+     {
+      "texto": "SIN HARINAS REFINADAS",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       311,
+       1179,
+       699,
+       1245
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     },
+     {
+      "texto": "cien",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       284,
+       1330,
+       394,
+       1432
+      ]
+     },
+     {
+      "texto": "por",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       448,
+       1330,
+       546,
+       1432
+      ]
+     },
+     {
+      "texto": "cien.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       601,
+       1330,
+       726,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      268,
+      1335,
+      742,
+      1427
+     ]
+    ]
+   },
+   "13.270": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 0.506,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "13.333": {
+    "textos": [
+     {
+      "texto": "Reglamento etiquetado MIT-121 · AESAN/OFF SUP-025",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       269,
+       1459,
+       741,
+       1488
+      ]
+     },
+     {
+      "texto": "\"SOY PAN INTEGRAL\"",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       344,
+       685,
+       665,
+       756
+      ]
+     },
+     {
+      "texto": "PAN DE MOLDE",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       104,
+       274,
+       645,
+       419
+      ]
+     },
+     {
+      "texto": "¿SANO O SALADO?",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       274,
+       893,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "PAN DE MOLDE ¿SANO O SALADO?",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.27
+   ],
+   "oliva": [
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.0,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.0,
+    0.0,
+    0.1,
+    0.2
+   ],
+   "media": 0.1,
+   "minimo": 0.0
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 13.3667,
+  "dur": 13.3667,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   2.78,
+   9.46,
+   13.333
+  ],
+  "tiempos_s": {
+   "voz": 4.8,
+   "espera_turno": 0.0,
+   "render": 34.9,
+   "inspeccion": 1.0,
+   "mezcla": 5.8,
+   "contacto": 11.3
+  },
+  "modo": "eleven"
+ }
+}

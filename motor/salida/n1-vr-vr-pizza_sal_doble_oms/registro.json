@@ -1,0 +1,3925 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 15.11,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.96,
+ "pixel": "yuv420p",
+ "tamano_mb": 1.5,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.7,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.666,
+ "n_cambios_visuales": 133,
+ "bucle_dif_ultimo_primero": 0.49,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "BARBACOA CAMPOFRÍO",
+   "contando": false,
+   "r": [
+    140,
+    992,
+    410,
+    1030
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "BARBACOA HACENDADO",
+   "contando": false,
+   "r": [
+    597,
+    992,
+    873,
+    1030
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+   "contando": false,
+   "r": [
+    319,
+    1459,
+    691,
+    1488
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "SAL EN UNA",
+   "contando": false,
+   "r": [
+    180,
+    274,
+    608,
+    419
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "PIZZA ENTERA",
+   "contando": false,
+   "r": [
+    375,
+    274,
+    816,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Te",
+   "contando": false,
+   "r": [
+    306,
+    1328,
+    363,
+    1434
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "BARBACOA CAMPOFRÍO",
+   "contando": false,
+   "r": [
+    140,
+    992,
+    410,
+    1030
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "BARBACOA HACENDADO",
+   "contando": false,
+   "r": [
+    597,
+    992,
+    873,
+    1030
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+   "contando": false,
+   "r": [
+    319,
+    1459,
+    691,
+    1488
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "8,2",
+   "contando": false,
+   "r": [
+    178,
+    1092,
+    258,
+    1174
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    258,
+    1092,
+    285,
+    1174
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    285,
+    1092,
+    372,
+    1174
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "10,2",
+   "contando": false,
+   "r": [
+    629,
+    1092,
+    727,
+    1174
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    727,
+    1092,
+    755,
+    1174
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    755,
+    1092,
+    841,
+    1174
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "SAL EN UNA",
+   "contando": false,
+   "r": [
+    180,
+    274,
+    608,
+    419
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "PIZZA ENTERA",
+   "contando": false,
+   "r": [
+    375,
+    274,
+    816,
+    550
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "Y",
+   "contando": false,
+   "r": [
+    274,
+    1330,
+    305,
+    1432
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    359,
+    1330,
+    419,
+    1432
+   ]
+  },
+  {
+   "t": 6.82,
+   "texto": "barbacoa",
+   "contando": false,
+   "r": [
+    474,
+    1330,
+    736,
+    1432
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "BARBACOA CAMPOFRÍO",
+   "contando": false,
+   "r": [
+    140,
+    992,
+    410,
+    1030
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "BARBACOA HACENDADO",
+   "contando": false,
+   "r": [
+    597,
+    992,
+    873,
+    1030
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+   "contando": false,
+   "r": [
+    319,
+    1459,
+    691,
+    1488
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "8,2",
+   "contando": false,
+   "r": [
+    178,
+    1092,
+    258,
+    1174
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    258,
+    1092,
+    285,
+    1174
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    285,
+    1092,
+    372,
+    1174
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "10,2",
+   "contando": false,
+   "r": [
+    629,
+    1092,
+    727,
+    1174
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "g",
+   "contando": false,
+   "r": [
+    727,
+    1092,
+    755,
+    1174
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    755,
+    1092,
+    841,
+    1174
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "EL TOPE DIARIO DE LA OMS ES DE 5 GRAMOS",
+   "contando": false,
+   "r": [
+    200,
+    543,
+    812,
+    681
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "SAL EN UNA",
+   "contando": false,
+   "r": [
+    180,
+    274,
+    608,
+    419
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "PIZZA ENTERA",
+   "contando": false,
+   "r": [
+    375,
+    274,
+    816,
+    550
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "Al",
+   "contando": false,
+   "r": [
+    257,
+    1330,
+    317,
+    1432
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "día",
+   "contando": false,
+   "r": [
+    372,
+    1330,
+    454,
+    1432
+   ]
+  },
+  {
+   "t": 12.13,
+   "texto": "siguiente",
+   "contando": false,
+   "r": [
+    508,
+    1330,
+    753,
+    1433
+   ]
+  },
+  {
+   "t": 15.033,
+   "texto": "VS",
+   "contando": false,
+   "r": [
+    485,
+    864,
+    525,
+    930
+   ]
+  },
+  {
+   "t": 15.033,
+   "texto": "BARBACOA CAMPOFRÍO",
+   "contando": false,
+   "r": [
+    140,
+    992,
+    410,
+    1030
+   ]
+  },
+  {
+   "t": 15.033,
+   "texto": "BARBACOA HACENDADO",
+   "contando": false,
+   "r": [
+    597,
+    992,
+    873,
+    1030
+   ]
+  },
+  {
+   "t": 15.033,
+   "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+   "contando": false,
+   "r": [
+    319,
+    1459,
+    691,
+    1488
+   ]
+  },
+  {
+   "t": 15.033,
+   "texto": "SAL EN UNA",
+   "contando": false,
+   "r": [
+    180,
+    274,
+    608,
+    419
+   ]
+  },
+  {
+   "t": 15.033,
+   "texto": "PIZZA ENTERA",
+   "contando": false,
+   "r": [
+    375,
+    274,
+    816,
+    550
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  6.82,
+  12.13,
+  15.033
+ ],
+ "sonido": {
+  "efectos_por_tipo": {},
+  "silencio": true,
+  "mezcla": {
+   "voz_lufs": -16.0,
+   "efectos_lufs": -25.0,
+   "musica_lufs": -40.37,
+   "efectos_bajo_voz_db": 9.0,
+   "musica_bajo_voz_db": 24.37,
+   "mezcla_lufs": -16.0,
+   "mezcla_pico_dbtp": -1.68,
+   "limitador_max_db": 0.0,
+   "efectos_por_tipo": {
+    "pop": 3,
+    "whoosh": 1
+   },
+   "musica": true
+  }
+ },
+ "efectos": [
+  {
+   "t": 2.885,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 6.423,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 11.728,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 14.967,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  }
+ ],
+ "fotogramas": 452,
+ "tiempo_render_s": 36.3,
+ "tiempos_s": {
+  "preparar": 1.45,
+  "dibujar_y_codificar": 35.15
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "de_prueba": false,
+  "modo": "eleven",
+  "voz": "7QQzpAyzlKTVrRzQJmTE",
+  "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+  "modelo": "eleven_v4",
+  "caracteres": 273,
+  "texto": "Te sientas a cenarte una pizza entera sin mirar atrás. Campofrío barbacoa mete ocho coma dos gramos de sal en toda la pieza. Y la barbacoa Hacendado llega a diez coma dos: el doble de todo el día según la o eme ese. Al día siguiente te levantas hinchado y no sabes por qué.",
+  "inicio_s": 0.0389,
+  "primera_palabra_s": 0.0213,
+  "lineas": [
+   {
+    "texto": "Te sientas a cenarte una pizza entera sin mirar atrás.",
+    "t0": 0.0213,
+    "t1": 2.4866
+   },
+   {
+    "texto": "Campofrío barbacoa mete ocho coma dos gramos de sal en toda la pieza.",
+    "t0": 2.7853,
+    "t1": 6.2449
+   },
+   {
+    "texto": "Y la barbacoa Hacendado llega a diez coma dos: el doble de todo el día según la OMS.",
+    "t0": 6.4232,
+    "t1": 11.5233
+   },
+   {
+    "texto": "Al día siguiente te levantas hinchado y no sabes por qué.",
+    "t0": 11.7284,
+    "t1": 14.3676
+   }
+  ]
+ },
+ "voz_de_prueba": false,
+ "v6": {
+  "inspeccion": {
+   "0.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Te",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       306,
+       1328,
+       363,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      289,
+      1333,
+      380,
+      1429
+     ]
+    ]
+   },
+   "0.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Te",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       307,
+       1330,
+       362,
+       1432
+      ]
+     },
+     {
+      "texto": "sientas",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       416,
+       1330,
+       615,
+       1432
+      ]
+     },
+     {
+      "texto": "a",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       668,
+       1324,
+       705,
+       1437
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      290,
+      1330,
+      723,
+      1431
+     ]
+    ]
+   },
+   "1.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "1.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "pizza",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       251,
+       1330,
+       387,
+       1432
+      ]
+     },
+     {
+      "texto": "entera",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       436,
+       1326,
+       630,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      234,
+      1331,
+      648,
+      1430
+     ]
+    ]
+   },
+   "2.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "mirar",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       305,
+       1326,
+       479,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      287,
+      1331,
+      497,
+      1430
+     ]
+    ]
+   },
+   "2.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "mirar",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       310,
+       1330,
+       474,
+       1432
+      ]
+     },
+     {
+      "texto": "atrás.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       529,
+       1330,
+       700,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      293,
+      1335,
+      717,
+      1427
+     ]
+    ]
+   },
+   "3.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       172,
+       1091,
+       257,
+       1179
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       257,
+       1091,
+       286,
+       1179
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       286,
+       1091,
+       378,
+       1179
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Campofrío",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       360,
+       1330,
+       650,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      344,
+      1335,
+      666,
+      1427
+     ]
+    ]
+   },
+   "4.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "ocho",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       261,
+       1330,
+       393,
+       1432
+      ]
+     },
+     {
+      "texto": "coma",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       448,
+       1330,
+       597,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      244,
+      1335,
+      613,
+      1427
+     ]
+    ]
+   },
+   "6.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "pieza.",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       428,
+       1329,
+       582,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      411,
+      1334,
+      599,
+      1428
+     ]
+    ]
+   },
+   "6.820": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Y",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       274,
+       1330,
+       305,
+       1432
+      ]
+     },
+     {
+      "texto": "la",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       359,
+       1330,
+       419,
+       1432
+      ]
+     },
+     {
+      "texto": "barbacoa",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       474,
+       1330,
+       736,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      258,
+      1335,
+      752,
+      1427
+     ]
+    ]
+   },
+   "7.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Hacendado",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       257,
+       1330,
+       551,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      240,
+      1335,
+      567,
+      1427
+     ]
+    ]
+   },
+   "9.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "dos:",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       289,
+       1330,
+       403,
+       1432
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      272,
+      1335,
+      420,
+      1427
+     ]
+    ]
+   },
+   "10.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "día",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       300,
+       1330,
+       382,
+       1432
+      ]
+     },
+     {
+      "texto": "según",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       434,
+       1329,
+       598,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      284,
+      1333,
+      615,
+      1428
+     ]
+    ]
+   },
+   "12.000": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "EL TOPE DIARIO DE LA OMS ES DE 5 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       200,
+       543,
+       812,
+       681
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Al",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       257,
+       1330,
+       317,
+       1432
+      ]
+     },
+     {
+      "texto": "día",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       372,
+       1330,
+       454,
+       1432
+      ]
+     },
+     {
+      "texto": "siguiente",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       503,
+       1327,
+       759,
+       1434
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      241,
+      1332,
+      776,
+      1429
+     ]
+    ]
+   },
+   "12.130": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "EL TOPE DIARIO DE LA OMS ES DE 5 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       200,
+       543,
+       812,
+       681
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "Al",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       257,
+       1330,
+       317,
+       1432
+      ]
+     },
+     {
+      "texto": "día",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       372,
+       1330,
+       454,
+       1432
+      ]
+     },
+     {
+      "texto": "siguiente",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       508,
+       1330,
+       753,
+       1433
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      241,
+      1335,
+      770,
+      1428
+     ]
+    ]
+   },
+   "13.500": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "8,2",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       178,
+       1092,
+       258,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       258,
+       1092,
+       285,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(255, 230, 0)",
+      "relleno": "rgb(255, 230, 0)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       285,
+       1092,
+       372,
+       1174
+      ]
+     },
+     {
+      "texto": "10,2",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       629,
+       1092,
+       727,
+       1174
+      ]
+     },
+     {
+      "texto": "g",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       727,
+       1092,
+       755,
+       1174
+      ]
+     },
+     {
+      "texto": "sal",
+      "color": "rgb(200, 241, 53)",
+      "relleno": "rgb(200, 241, 53)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       755,
+       1092,
+       841,
+       1174
+      ]
+     },
+     {
+      "texto": "EL TOPE DIARIO DE LA OMS ES DE 5 GRAMOS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       200,
+       543,
+       812,
+       681
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     },
+     {
+      "texto": "hinchado",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "rgb(0, 0, 0) 0px 3px 0px",
+      "fill": "",
+      "op": 1,
+      "r": [
+       277,
+       1330,
+       526,
+       1432
+      ]
+     },
+     {
+      "texto": "y",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       580,
+       1327,
+       612,
+       1435
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": [
+     [
+      261,
+      1332,
+      629,
+      1429
+     ]
+    ]
+   },
+   "14.970": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   },
+   "15.033": {
+    "textos": [
+     {
+      "texto": "VS",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "rgb(15, 15, 13)",
+      "op": 1,
+      "r": [
+       485,
+       864,
+       525,
+       930
+      ]
+     },
+     {
+      "texto": "BARBACOA CAMPOFRÍO",
+      "color": "rgb(0, 229, 255)",
+      "relleno": "rgb(0, 229, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       140,
+       992,
+       410,
+       1030
+      ]
+     },
+     {
+      "texto": "BARBACOA HACENDADO",
+      "color": "rgb(255, 247, 230)",
+      "relleno": "rgb(255, 247, 230)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       597,
+       992,
+       873,
+       1030
+      ]
+     },
+     {
+      "texto": "Open Food Facts · SUP-076, SUP-078 · OMS",
+      "color": "rgb(203, 213, 225)",
+      "relleno": "rgb(203, 213, 225)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       319,
+       1459,
+       691,
+       1488
+      ]
+     },
+     {
+      "texto": "SAL EN UNA",
+      "color": "rgb(255, 255, 255)",
+      "relleno": "rgb(255, 255, 255)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       180,
+       274,
+       608,
+       419
+      ]
+     },
+     {
+      "texto": "PIZZA ENTERA",
+      "color": "rgb(15, 15, 13)",
+      "relleno": "rgb(15, 15, 13)",
+      "trazo": "",
+      "sombra": "none",
+      "fill": "",
+      "op": 1,
+      "r": [
+       375,
+       274,
+       816,
+       550
+      ]
+     }
+    ],
+    "gancho": {
+     "texto": "SAL EN UNA PIZZA ENTERA",
+     "op": 1,
+     "r": [
+      80,
+      282,
+      930,
+      543
+     ],
+     "px": 96
+    },
+    "pjs": [],
+    "subs": []
+   }
+  },
+  "oliva": {
+   "tiempos": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.5,
+    14.97
+   ],
+   "oliva": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+   ],
+   "media": 0.3,
+   "minimo": 0.3
+  },
+  "personajes": [],
+  "gancho": "gancho6",
+  "bucle_t": 15.0667,
+  "dur": 15.0667,
+  "decl": null,
+  "cta": null,
+  "comprobar_s": [
+   0.0,
+   6.82,
+   12.13,
+   15.033
+  ],
+  "tiempos_s": {
+   "voz": 5.5,
+   "espera_turno": 0.0,
+   "render": 36.3,
+   "inspeccion": 1.8,
+   "mezcla": 5.5,
+   "contacto": 10.8
+  },
+  "modo": "eleven"
+ }
+}
