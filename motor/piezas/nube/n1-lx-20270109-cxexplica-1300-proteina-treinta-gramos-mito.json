@@ -1,0 +1,107 @@
+{
+  "id": "n1-lx-20270109-cxexplica-1300-proteina-treinta-gramos-mito",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-325",
+    "CUR-1831"
+  ],
+  "titulo": "[CXEXPLICA] ¿Solo caben 30 g de proteína?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Mitos del deporte",
+      "titulo": "¿Solo caben {30 g} de proteína?",
+      "dice": [
+        "¿EH?"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Idea antigua",
+      "dice": [
+        "¡TACHÁN!"
+      ],
+      "cifra": "20",
+      "texto": "-25 g llenaban la síntesis tras entrenar",
+      "voz": "Antes se vio que veinte o veinticinco bastaban para un pico rápido."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Con 100 g siguió",
+      "dice": [
+        "¡HALA!"
+      ],
+      "cifra": "100",
+      "unidad": "g",
+      "texto": "siguió",
+      "voz": "Pero con cien gramos en treinta y seis"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Total diario pesa",
+      "dice": [
+        "¡OJO!"
+      ],
+      "voz": "jóvenes la señal siguió más tiempo."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "La foto completa",
+      "resalte": "Proteína",
+      "frase": "El cuerpo no tira sin más lo que pasa de 30 g: importa el total diario y el contexto de entrenamiento.",
+      "fuente": "Datos en hombres jóvenes que entrenaban fuerza. No es consejo para enfermedad renal.",
+      "voz": "Importa mucho más el total diario."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien pesa treinta gramos exactos en cada táper.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "A las diez, quiz de huevos, pimiento y sandía."
+    }
+  ],
+  "pie_instagram": "¿Solo caben 30 g de proteína?\n\nI · Idea antigua: 20-25 g llenaban la síntesis tras entrenar.\nII · Con 100 g siguió: la respuesta siguió más tiempo en un grupo.\nIII · Total diario pesa: la proteína del día predice más que la hora.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nProteína: el cuerpo no tira sin más lo que pasa de 30 g: importa el total diario y el contexto de entrenamiento.\n\n¿Qué paso no conocías?\nMándaselo a quien pesa treinta gramos exactos en cada táper.\nA las diez, quiz de huevos, pimiento y sandía.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#proteina #gimnasio #mitos #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, sobre un fondo de rayos de tebeo, con los muñecos en una mesa; subtítulos grandes de la voz palabra a palabra. Portada: un huevo con cara se sorprende bajo el titular «¿Solo caben 30 g de proteína?», con Oli, la aceituna de Vivax, una naranja y una lenteja alrededor. Mitos del deporte. I. Idea antigua. Oli, la aceituna de Vivax, que presenta el dibujo del alimento en una pegatina, reacciona y los demás muñecos también. La cifra salta en una pegatina: 20 -25 g llenaban la síntesis tras entrenar. II. Con 100 g siguió. Una gota de aceite reacciona y los demás muñecos también. La cifra salta en una pegatina: 100 g siguió. III. Total diario pesa. Un huevo reacciona y los demás muñecos también. La foto completa. Proteína: el cuerpo no tira sin más lo que pasa de 30 g: importa el total diario y el contexto de entrenamiento. Una gota de aceite levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien pesa treinta gramos exactos en cada táper». Una ráfaga dice «¡Continuará!». A las diez, quiz de huevos, pimiento y sandía."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-09",
+    "serie": "Mitos del deporte",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «mesa», plató de rayos con mesa y público (el prototipo QB); piel de dibujos de la familia reel_explica) · spec n1-cx-20270109-1300-proteina-treinta-gramos-mito",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "mesa",
+    "formato_visual_nombre": "plató de rayos con mesa y público (el prototipo QB)",
+    "spec_id": "n1-cx-20270109-1300-proteina-treinta-gramos-mito",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Trommelen J et al. (2023); Schoenfeld BJ et al. (2013). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mitos del deporte",
+  "pilar_plan": "ensenar"
+}

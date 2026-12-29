@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270110-cxad-1830-adivina-pimiento-vs-naranja-vitc",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-101"
+  ],
+  "titulo": "[CXAD] Por 100 g crudos, ¿qué lleva más vitamina C?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Por 100 g crudos, ¿qué lleva {más vitamina C}?",
+      "opciones": [
+        "La naranja",
+        "Las fresas",
+        "Pimiento rojo"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Pimiento rojo",
+      "cifra": "128",
+      "texto": "frente a 53,2 mg la naranja",
+      "unidad": "mg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Fresas 59 mg, kiwi verde 93 mg y la naranja queda última con 53,2 mg.",
+      "fuente": "Composición por 100 g crudos según USDA. No es una lista para dejar la naranja.",
+      "titulo": "¿La naranja lidera en vitamina C?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo toma naranjas buscando vitamina C.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, por qué el pan se pone duro más rápido en la nevera."
+    }
+  ],
+  "pie_instagram": "Por 100 g crudos, ¿qué lleva más vitamina C?\n\nLas tres respuestas: A) La naranja, B) Las fresas, C) Pimiento rojo.\nLa respuesta es la C: pimiento rojo, 128 mg frente a 53,2 mg la naranja.\nVeredicto: ¡Realidad! Fresas 59 mg, kiwi verde 93 mg y la naranja queda última con 53,2 mg.\n\nY el dato final: En crudo por cien gramos, fresas, kiwi verde y pimiento rojo superan a la naranja. Composición por 100 g crudos según USDA. No es una lista para dejar la naranja.\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo toma naranjas buscando vitamina C.\nDespués, por qué el pan se pone duro más rápido en la nevera.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminac #pimiento #naranja #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. Por 100 g crudos, ¿qué lleva más vitamina C? Las tres respuestas: A, La naranja, B, Las fresas, C, Pimiento rojo. La mecánica descubre la respuesta: Pimiento rojo. La cifra: 128 mg frente a 53,2 mg la naranja. ¿La naranja lidera en vitamina C? Sello: ¡REALIDAD! Fresas 59 mg, kiwi verde 93 mg y la naranja queda última con 53,2 mg. Cierre: Oli saluda y dice «Mándaselo a quien solo toma naranjas buscando vitamina C». Una ráfaga dice «¡Continuará!». Después, por qué el pan se pone duro más rápido en la nevera."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-10",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20270110-1830-adivina-pimiento-vs-naranja-vitc",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270110-1830-adivina-pimiento-vs-naranja-vitc",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

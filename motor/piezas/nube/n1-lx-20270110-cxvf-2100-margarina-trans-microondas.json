@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270110-cxvf-2100-margarina-trans-microondas",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-384",
+    "MIT-385",
+    "MIT-184",
+    "VIT-013"
+  ],
+  "titulo": "[CXVF] Margarina y microondas: ¿qué es cierto?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Margarina y microondas: ¿qué es cierto?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La margarina europea siempre es 100 % vegetal.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "de origen vegetal y/o animal",
+      "dato": "Reglamento 1308/2013"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Hoy la margarina en la UE va llena de grasas trans.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no pueden pasar de 2 g",
+      "dato": "por 100 g de grasa"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El microondas vuelve radiactiva tu comida.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "se convierte en calor",
+      "dato": "2,45 GHz FDA"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La vitamina K contribuye al mantenimiento de los huesos en condiciones normales.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de vitamina K. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la vitamina K?",
+      "vit": "VIT-013"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien se aparta del microondas por miedo.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, naranja contra pimiento rojo en vitamina C."
+    }
+  ],
+  "pie_instagram": "Margarina y microondas: ¿qué es cierto?\n\nLa margarina europea siempre es 100 % vegetal. Falso: de origen vegetal y/o animal (Reglamento 1308/2013).\nHoy la margarina en la UE va llena de grasas trans. Falso: no pueden pasar de 2 g (por 100 g de grasa).\nEl microondas vuelve radiactiva tu comida. Falso: se convierte en calor (2,45 GHz FDA).\n\nY para qué sirve: La vitamina K contribuye al mantenimiento de los huesos en condiciones normales. Es una declaración autorizada en la UE para alimentos que son fuente de vitamina K; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien se aparta del microondas por miedo.\nLuego, naranja contra pimiento rojo en vitamina C.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#margarina #microondas #vitaminak #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Margarina y microondas: ¿qué es cierto? I. La margarina europea siempre es 100 % vegetal. Sello: Falso. La prueba: de origen vegetal y/o animal (Origen UE), Reglamento 1308/2013. Una gota de aceite se queda con la boca abierta. II. Hoy la margarina en la UE va llena de grasas trans. Sello: Falso. La prueba: no pueden pasar de 2 g (Límite trans), por 100 g de grasa. Una gota de aceite se queda con la boca abierta. III. El microondas vuelve radiactiva tu comida. Sello: Falso. La prueba: se convierte en calor (Física real), 2,45 GHz FDA. Un tomate se queda con la boca abierta. ¿Para qué sirve la vitamina K? Vitamina K: La vitamina K contribuye al mantenimiento de los huesos en condiciones normales. Cierre: Oli saluda y dice «Mándaselo a quien se aparta del microondas por miedo». Una ráfaga dice «¡Continuará!». Luego, naranja contra pimiento rojo en vitamina C."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-10",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como la ruleta (BC), quiz de ideas) · spec n1-lx-20270110-2100-margarina-trans-microondas · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270110-2100-margarina-trans-microondas",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Reglamento 1308/2013, anexo VII, parte VII, punto II.5, y apéndice II, partes A y B; Reglamento 2019/649 de la Comisión, de 24 de abril de 2019, artículos 1 y 4 y…; FDA, Microwave Oven Radiation. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

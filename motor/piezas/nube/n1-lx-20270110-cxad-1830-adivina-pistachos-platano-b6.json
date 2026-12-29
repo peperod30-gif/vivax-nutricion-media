@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270110-cxad-1830-adivina-pistachos-platano-b6",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-039"
+  ],
+  "titulo": "[CXAD] Por 100 g, ¿cuántas veces más B6 trae el pistacho?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Por 100 g, ¿cuántas veces {más B6} trae el pistacho?",
+      "opciones": [
+        "Igual que plátano",
+        "El doble",
+        "Cinco veces más"
+      ],
+      "kicker": "A · B · C"
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Cinco veces más",
+      "cifra": "1,70",
+      "texto": "frente a 0,37 mg en plátano",
+      "unidad": "mg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El pistacho crudo trae 1,70 mg (121 % del VRN) frente a 0,37 mg el plátano.",
+      "fuente": "Composición por 100 g (ración habitual de pistachos es mucho menor).",
+      "titulo": "¿Solo la fruta lleva vitamina B6?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo compra plátanos por la vitamina B seis.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, tres mitos de margarina y microondas."
+    }
+  ],
+  "pie_instagram": "Por 100 g, ¿cuántas veces más B6 trae el pistacho?\n\nLas tres respuestas: A) Igual que plátano, B) El doble, C) Cinco veces más.\nLa respuesta es la C: cinco veces más, 1,70 mg frente a 0,37 mg en plátano.\nVeredicto: ¡Realidad! El pistacho crudo trae 1,70 mg (121 % del VRN) frente a 0,37 mg el plátano.\n\nY el dato final: Frutos secos, carnes y pescado superan ampliamente al plátano en vitamina B6 por cien gramos. Composición por 100 g (ración habitual de pistachos es mucho menor).\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo compra plátanos por la vitamina B seis.\nDespués, tres mitos de margarina y microondas.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminab6 #pistachos #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora. Por 100 g, ¿cuántas veces más B6 trae el pistacho? Las tres respuestas: A, Igual que plátano, B, El doble, C, Cinco veces más. La mecánica descubre la respuesta: Cinco veces más. La cifra: 1,70 mg frente a 0,37 mg en plátano. ¿Solo la fruta lleva vitamina B6? Sello: ¡REALIDAD! El pistacho crudo trae 1,70 mg (121 % del VRN) frente a 0,37 mg el plátano. Cierre: Oli saluda y dice «Mándaselo a quien solo compra plátanos por la vitamina B seis». Una ráfaga dice «¡Continuará!». Después, tres mitos de margarina y microondas."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-10",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la ruleta (BC), limpio) · spec n1-lux-20270110-1830-adivina-pistachos-platano-b6",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270110-1830-adivina-pistachos-platano-b6",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

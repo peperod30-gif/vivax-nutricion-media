@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270108-cxad-1830-adivina-indice-saciedad-pan-blanco",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1142"
+  ],
+  "titulo": "[CXAD] De 38 comidas, ¿qué porcentaje sació igual o más que el pan?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "De 38 comidas, ¿qué porcentaje {sació} igual o más que el pan?",
+      "opciones": [
+        "Diez %",
+        "Treinta %",
+        "Setenta y seis %"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Setenta y seis %",
+      "cifra": "76",
+      "texto": "igual o más que el pan",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El pan blanco era la base cien, y veintinueve de treinta y ocho empataron o superaron.",
+      "fuente": "Datos a mil kJ por ración en adultos. No es una prohibición de ningún alimento.",
+      "titulo": "¿Llena mucho el pan blanco de molde?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien desayuna solo tostadas blancas y pasa hambre.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, por qué el frío cambia el almidón del pan y el arroz."
+    }
+  ],
+  "pie_instagram": "De 38 comidas, ¿qué porcentaje sació igual o más que el pan?\n\nLas tres respuestas: A) Diez %, B) Treinta %, C) Setenta y seis %.\nLa respuesta es la C: setenta y seis %, 76 % igual o más que el pan.\nVeredicto: ¡Realidad! El pan blanco era la base cien, y veintinueve de treinta y ocho empataron o superaron.\n\nY el dato final: Tres de cada cuatro alimentos de igual energía saciaron igual o más que el pan blanco. Datos a mil kJ por ración en adultos. No es una prohibición de ningún alimento.\n\n¿Cuál habías dicho tú?\nMándaselo a quien desayuna solo tostadas blancas y pasa hambre.\nLuego, por qué el frío cambia el almidón del pan y el arroz.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#saciedad #pan #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la máquina expendedora (DD), con Oli, la aceituna de Vivax, de presentadora. De 38 comidas, ¿qué porcentaje sació igual o más que el pan? Las tres respuestas: A, Diez %, B, Treinta %, C, Setenta y seis %. La mecánica descubre la respuesta: Setenta y seis %. La cifra: 76 % igual o más que el pan. ¿Llena mucho el pan blanco de molde? Sello: ¡REALIDAD! El pan blanco era la base cien, y veintinueve de treinta y ocho empataron o superaron. Cierre: Oli saluda y dice «Mándaselo a quien desayuna solo tostadas blancas y pasa hambre». Una ráfaga dice «¡Continuará!». Luego, por qué el frío cambia el almidón del pan y el arroz."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-08",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la máquina expendedora (DD), limpio) · spec n1-lux-20270108-1830-adivina-indice-saciedad-pan-blanco",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270108-1830-adivina-indice-saciedad-pan-blanco",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "maquina",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Holt SH et al. (1995), Eur J Clin Nutr. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

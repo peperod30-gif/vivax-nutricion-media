@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270109-cxad-1830-adivina-higado-zanahoria-vitamina-a",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-003"
+  ],
+  "titulo": "[CXAD] Por 100 g, ¿cuántas veces más vitamina A lleva el hígado?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Por 100 g, ¿cuántas veces {más vitamina A} lleva el hígado?",
+      "opciones": [
+        "El doble",
+        "Cuatro veces",
+        "Once veces más"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Once veces más",
+      "cifra": "9442",
+      "texto": "frente a 835 µg la zanahoria",
+      "unidad": "µg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El hígado cocinado tiene 9442 µg y la zanahoria cruda 835 µg por 100 g.",
+      "fuente": "Composición por 100 g. En embarazo y osteoporosis hay avisos específicos.",
+      "titulo": "¿Más siempre viene bien?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien piensa que la zanahoria es la número uno.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, qué hacen tus bacterias con la fibra en el colon."
+    }
+  ],
+  "pie_instagram": "Por 100 g, ¿cuántas veces más vitamina A lleva el hígado?\n\nLas tres respuestas: A) El doble, B) Cuatro veces, C) Once veces más.\nLa respuesta es la C: once veces más, 9442 µg frente a 835 µg la zanahoria.\nVeredicto: ¡Realidad! El hígado cocinado tiene 9442 µg y la zanahoria cruda 835 µg por 100 g.\n\nY el dato final: Es tan alto que el NHS recomienda no pasar de una vez por semana y evitarlo en embarazo. Composición por 100 g. En embarazo y osteoporosis hay avisos específicos.\n\n¿Cuál habías dicho tú?\nMándaselo a quien piensa que la zanahoria es la número uno.\nDespués, qué hacen tus bacterias con la fibra en el colon.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminaa #higado #zanahoria #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la cinta de sushi (BR), con Oli, la aceituna de Vivax, de presentadora. Por 100 g, ¿cuántas veces más vitamina A lleva el hígado? Las tres respuestas: A, El doble, B, Cuatro veces, C, Once veces más. La mecánica descubre la respuesta: Once veces más. La cifra: 9442 µg frente a 835 µg la zanahoria. ¿Más siempre viene bien? Sello: ¡REALIDAD! El hígado cocinado tiene 9442 µg y la zanahoria cruda 835 µg por 100 g. Cierre: Oli saluda y dice «Mándaselo a quien piensa que la zanahoria es la número uno». Una ráfaga dice «¡Continuará!». Después, qué hacen tus bacterias con la fibra en el colon."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-09",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la cinta de sushi (BR), limpio) · spec n1-lux-20270109-1830-adivina-higado-zanahoria-vitamina-a",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270109-1830-adivina-higado-zanahoria-vitamina-a",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "cinta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

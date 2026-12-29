@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270110-cxvf-2100-palomitas-carne-cebolla-final",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1571",
+    "CUR-43",
+    "CUR-17",
+    "VIT-056"
+  ],
+  "titulo": "[CXVF] Palomitas, carne y cebolla: ¿cuántas clavas?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Palomitas, carne y cebolla: ¿cuántas clavas?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Las palomitas sin aceite tienen más fibra que pan integral.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "14,5 g de fibra",
+      "dato": "por 100 g USDA"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La carne recién cortada es roja antes de tocar el aire.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "es morada",
+      "dato": "luego rojo cereza"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Sin el compuesto lacrimógeno, la cebolla sabe más dulce.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "muchos notaron dulzor",
+      "dato": "sin picor ni lágrimas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El magnesio contribuye al metabolismo energético normal.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de magnesio. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el magnesio?",
+      "vit": "VIT-056"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a tu colega que siempre pide palomitas en el cine.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "La próxima semana volvemos con más curiosidades."
+    }
+  ],
+  "pie_instagram": "Palomitas, carne y cebolla: ¿cuántas clavas?\n\nLas palomitas sin aceite tienen más fibra que pan integral. Verdadero: 14,5 g de fibra (por 100 g USDA).\nLa carne recién cortada es roja antes de tocar el aire. Falso: es morada (luego rojo cereza).\nSin el compuesto lacrimógeno, la cebolla sabe más dulce. Verdadero: muchos notaron dulzor (sin picor ni lágrimas).\n\nY para qué sirve: El magnesio contribuye al metabolismo energético normal. Es una declaración autorizada en la UE para alimentos que son fuente de magnesio; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a tu colega que siempre pide palomitas en el cine.\nLa próxima semana volvemos con más curiosidades.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#palomitas #carne #cebolla #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Palomitas, carne y cebolla: ¿cuántas clavas? I. Las palomitas sin aceite tienen más fibra que pan integral. Sello: Verdadero. La prueba: 14,5 g de fibra (Fibra de palomitas), por 100 g USDA. Una nuez lo celebra. II. La carne recién cortada es roja antes de tocar el aire. Sello: Falso. La prueba: es morada (Color y oxígeno), luego rojo cereza. Un limón se queda con la boca abierta. III. Sin el compuesto lacrimógeno, la cebolla sabe más dulce. Sello: Verdadero. La prueba: muchos notaron dulzor (Cebolla dulce), sin picor ni lágrimas. Una manzana lo celebra. ¿Para qué sirve el magnesio? Magnesio: El magnesio contribuye al metabolismo energético normal. Cierre: Oli saluda y dice «Mándaselo a tu colega que siempre pide palomitas en el cine». Una ráfaga dice «¡Continuará!». La próxima semana volvemos con más curiosidades."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-10",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el rasca (BD), quiz de ideas) · spec n1-lx-20270110-2100-palomitas-carne-cebolla-final · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270110-2100-palomitas-carne-cebolla-final",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: USDA FoodData Central, SR Legacy; banco ALI-093 (2018); USDA FSIS, The Color of Meat and Poultry y Beef from Farm to Table; Bak KH et al. Crit…; Kato M et al. Production and characterization of tearless and non-pungent onion. Sci Rep…. Y 1 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

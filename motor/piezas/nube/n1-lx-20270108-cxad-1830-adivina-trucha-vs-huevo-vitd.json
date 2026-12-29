@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270108-cxad-1830-adivina-trucha-vs-huevo-vitd",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-007"
+  ],
+  "titulo": "[CXAD] ¿Cuántas veces más vitamina D trae la trucha que el huevo?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Cuántas veces {más vitamina D} trae la trucha que el huevo?",
+      "opciones": [
+        "El doble",
+        "Cinco veces",
+        "Nueve veces más"
+      ],
+      "kicker": "A · B · C"
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Nueve veces más",
+      "cifra": "9",
+      "texto": "19,0 µg frente a 2,2 µg",
+      "unidad": "veces"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Por cien gramos cocinados: trucha 19,0 µg y huevo cocido 2,2 µg.",
+      "fuente": "Composición por 100 g. No es una pauta ni recomendación personal.",
+      "titulo": "¿Solo el huevo aporta vitamina D?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien cree que solo del sol se saca toda la vitamina D.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, tres mitos de pan, legumbres y gases."
+    }
+  ],
+  "pie_instagram": "¿Cuántas veces más vitamina D trae la trucha que el huevo?\n\nLas tres respuestas: A) El doble, B) Cinco veces, C) Nueve veces más.\nLa respuesta es la C: nueve veces más, 9 veces 19,0 µg frente a 2,2 µg.\nVeredicto: ¡Realidad! Por cien gramos cocinados: trucha 19,0 µg y huevo cocido 2,2 µg.\n\nY el dato final: Los pescados grasos como la trucha o el salmón aportan mucho más por igual peso. Composición por 100 g. No es una pauta ni recomendación personal.\n\n¿Cuál habías dicho tú?\nMándaselo a quien cree que solo del sol se saca toda la vitamina D.\nDespués, tres mitos de pan, legumbres y gases.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminad #trucha #huevo #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora. ¿Cuántas veces más vitamina D trae la trucha que el huevo? Las tres respuestas: A, El doble, B, Cinco veces, C, Nueve veces más. La mecánica descubre la respuesta: Nueve veces más. La cifra: 9 veces 19,0 µg frente a 2,2 µg. ¿Solo el huevo aporta vitamina D? Sello: ¡REALIDAD! Por cien gramos cocinados: trucha 19,0 µg y huevo cocido 2,2 µg. Cierre: Oli saluda y dice «Mándaselo a quien cree que solo del sol se saca toda la vitamina D». Una ráfaga dice «¡Continuará!». Después, tres mitos de pan, legumbres y gases."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-08",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la ruleta (BC), limpio) · spec n1-lux-20270108-1830-adivina-trucha-vs-huevo-vitd",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270108-1830-adivina-trucha-vs-huevo-vitd",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

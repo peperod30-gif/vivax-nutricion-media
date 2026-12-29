@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270109-cxad-1830-adivina-aguacate-platano-potasio",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-206"
+  ],
+  "titulo": "[CXAD] Por 100 g, ¿qué fruta trae más potasio que el plátano?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Por 100 g, ¿qué fruta trae {más potasio} que el plátano?",
+      "opciones": [
+        "El kiwi verde",
+        "El aguacate",
+        "Ninguna fruta"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "El aguacate",
+      "cifra": "485",
+      "texto": "frente a 358 mg el plátano",
+      "unidad": "mg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡MITO!"
+      ],
+      "texto": "El plátano tiene 358 mg, más que el kiwi (312 mg), pero menos que el aguacate.",
+      "fuente": "Composición por 100 g según USDA. No es una pauta personal ni recomendación renal.",
+      "titulo": "¿El plátano es el rey del potasio?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo piensa en plátano para el potasio.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, si tu cuerpo aprovecha o no pasar de treinta g de proteína."
+    }
+  ],
+  "pie_instagram": "Por 100 g, ¿qué fruta trae más potasio que el plátano?\n\nLas tres respuestas: A) El kiwi verde, B) El aguacate, C) Ninguna fruta.\nLa respuesta es la B: el aguacate, 485 mg frente a 358 mg el plátano.\nVeredicto: ¡Mito! El plátano tiene 358 mg, más que el kiwi (312 mg), pero menos que el aguacate.\n\nY el dato final: Incluso dentro de las frutas frescas, el aguacate supera claramente al plátano por cien gramos. Composición por 100 g según USDA. No es una pauta personal ni recomendación renal.\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo piensa en plátano para el potasio.\nDespués, si tu cuerpo aprovecha o no pasar de treinta g de proteína.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#potasio #aguacate #platano #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el plató de pulsadores (BJ), con Oli, la aceituna de Vivax, de presentadora. Por 100 g, ¿qué fruta trae más potasio que el plátano? Las tres respuestas: A, El kiwi verde, B, El aguacate, C, Ninguna fruta. La mecánica descubre la respuesta: El aguacate. La cifra: 485 mg frente a 358 mg el plátano. ¿El plátano es el rey del potasio? Sello: ¡MITO! El plátano tiene 358 mg, más que el kiwi (312 mg), pero menos que el aguacate. Cierre: Oli saluda y dice «Mándaselo a quien solo piensa en plátano para el potasio». Una ráfaga dice «¡Continuará!». Después, si tu cuerpo aprovecha o no pasar de treinta g de proteína."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-09",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el plató de pulsadores (BJ), limpio) · spec n1-lux-20270109-1830-adivina-aguacate-platano-potasio",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270109-1830-adivina-aguacate-platano-potasio",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "plato",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "mito",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "n1-lx-20270109-cxexplica-1300-fibra-almidon-colon-efsa",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1473",
+    "CUR-1573"
+  ],
+  "titulo": "[CXEXPLICA] Qué ocurre con la fibra en el colon",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Así funciona el cuerpo",
+      "titulo": "Qué {ocurre} con la fibra en el colon",
+      "dice": [
+        "¡ÑAM!"
+      ],
+      "sigue": [
+        "Menú del día"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Pasa entera",
+      "dice": [
+        "¡OJO!"
+      ],
+      "sigue": [
+        "De primero"
+      ],
+      "voz": "Lo que ocurre cuando comes fibra o almidón resistente."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Bacterias trabajan",
+      "dice": [
+        "¡EH!"
+      ],
+      "sigue": [
+        "De segundo"
+      ],
+      "voz": "Como el intestino delgado no los deshace,"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Referencia EFSA",
+      "dice": [
+        "¡TACHÁN!"
+      ],
+      "cifra": "25",
+      "unidad": "g",
+      "texto": "de fibra al día",
+      "sigue": [
+        "De postre"
+      ],
+      "voz": "llegan enteros al colon."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "Combustible microbiano",
+      "resalte": "Fibra",
+      "frase": "Las bacterias del colon fermentan fibra y almidón resistente creando ácidos grasos de cadena corta.",
+      "fuente": "Referencia europea general de 25 g/día para adultos. Sube la fibra poco a poco si te molesta.",
+      "voz": "Allí tus bacterias los fermentan y crean ácidos grasos de cadena corta."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien nunca llega a los veinticinco gramos de fibra.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, qué fruta lleva más potasio que el plátano."
+    }
+  ],
+  "pie_instagram": "Qué ocurre con la fibra en el colon\n\nI · Pasa entera: fibra y almidón resistente llegan al colon.\nII · Bacterias trabajan: fermentan y producen ácidos de cadena corta.\nIII · Referencia EFSA: considera adecuados 25 g de fibra al día.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nFibra: las bacterias del colon fermentan fibra y almidón resistente creando ácidos grasos de cadena corta.\n\n¿Qué paso no conocías?\nMándaselo a quien nunca llega a los veinticinco gramos de fibra.\nLuego, qué fruta lleva más potasio que el plátano.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#fibra #microbiota #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como el menú del día en una pizarra de bar, con Oli de camarero y comensales asomados a la barra; subtítulos grandes de la voz palabra a palabra. Portada: una lenteja con cara se sorprende bajo el titular «Qué ocurre con la fibra en el colon», con una rebanada de pan, una gota de aceite y un terrón de azúcar alrededor. Así funciona el cuerpo. I. Pasa entera. Una rebanada de pan reacciona y los demás muñecos también. II. Bacterias trabajan. Una lenteja reacciona y los demás muñecos también. III. Referencia EFSA. Un brócoli reacciona y los demás muñecos también. La cifra salta en una pegatina: 25 g de fibra al día. Combustible microbiano. Fibra: las bacterias del colon fermentan fibra y almidón resistente creando ácidos grasos de cadena corta. Una lenteja levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien nunca llega a los veinticinco gramos de fibra». Una ráfaga dice «¡Continuará!». Luego, qué fruta lleva más potasio que el plátano."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-09",
+    "serie": "Así funciona el cuerpo",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «pizarra», menú del día en la pizarra con camarero y comensales (BI); piel de dibujos de la familia reel_explica) · spec n1-cx-20270109-1300-fibra-almidon-colon-efsa",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "pizarra",
+    "formato_visual_nombre": "menú del día en la pizarra con camarero y comensales (BI)",
+    "spec_id": "n1-cx-20270109-1300-fibra-almidon-colon-efsa",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Topping DL, Clifton PM (2001); EFSA (2017). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Así funciona el cuerpo",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,1379 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 23.91,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.97,
+ "pixel": "yuv420p",
+ "tamano_mb": 6.28,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -2.0,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.367,
+ "n_cambios_visuales": 481,
+ "bucle_dif_ultimo_primero": 47.33,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Por",
+   "contando": false,
+   "r": [
+    70,
+    269,
+    207,
+    406
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "100 g",
+   "contando": false,
+   "r": [
+    227,
+    264,
+    423,
+    402
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "crudos,",
+   "contando": false,
+   "r": [
+    443,
+    256,
+    737,
+    396
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿qué",
+   "contando": false,
+   "r": [
+    757,
+    252,
+    936,
+    389
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "lleva",
+   "contando": false,
+   "r": [
+    85,
+    356,
+    289,
+    493
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    312,
+    363,
+    454,
+    478
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    480,
+    354,
+    807,
+    474
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C?",
+   "contando": false,
+   "r": [
+    833,
+    351,
+    922,
+    465
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "La naranja",
+   "contando": false,
+   "r": [
+    104,
+    593,
+    415,
+    687
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Las fresas",
+   "contando": false,
+   "r": [
+    104,
+    847,
+    414,
+    941
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Pimiento rojo",
+   "contando": false,
+   "r": [
+    104,
+    1101,
+    493,
+    1195
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "Por",
+   "contando": false,
+   "r": [
+    70,
+    269,
+    207,
+    406
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "100 g",
+   "contando": false,
+   "r": [
+    227,
+    264,
+    423,
+    402
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "crudos,",
+   "contando": false,
+   "r": [
+    443,
+    256,
+    737,
+    396
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "¿qué",
+   "contando": false,
+   "r": [
+    757,
+    252,
+    936,
+    389
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "lleva",
+   "contando": false,
+   "r": [
+    85,
+    356,
+    289,
+    493
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    312,
+    363,
+    454,
+    478
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    480,
+    354,
+    807,
+    474
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "C?",
+   "contando": false,
+   "r": [
+    833,
+    351,
+    922,
+    465
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "La naranja",
+   "contando": false,
+   "r": [
+    104,
+    593,
+    415,
+    687
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "Las fresas",
+   "contando": false,
+   "r": [
+    104,
+    847,
+    414,
+    941
+   ]
+  },
+  {
+   "t": 6.567,
+   "texto": "Pimiento rojo",
+   "contando": false,
+   "r": [
+    104,
+    1101,
+    493,
+    1195
+   ]
+  },
+  {
+   "t": 9.6,
+   "texto": "Pimiento rojo",
+   "contando": false,
+   "r": [
+    104,
+    1101,
+    493,
+    1195
+   ]
+  },
+  {
+   "t": 9.6,
+   "texto": "128",
+   "contando": false,
+   "r": [
+    573,
+    262,
+    764,
+    479
+   ]
+  },
+  {
+   "t": 9.6,
+   "texto": "mg",
+   "contando": false,
+   "r": [
+    760,
+    352,
+    833,
+    432
+   ]
+  },
+  {
+   "t": 9.6,
+   "texto": "frente a 53,2 mg la naranja",
+   "contando": false,
+   "r": [
+    570,
+    470,
+    862,
+    569
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "¿La naranja lidera en vitamina C?",
+   "contando": false,
+   "r": [
+    137,
+    263,
+    871,
+    467
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "Fresas",
+   "contando": false,
+   "r": [
+    147,
+    836,
+    355,
+    938
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "59 mg,",
+   "contando": false,
+   "r": [
+    370,
+    832,
+    576,
+    934
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "kiwi",
+   "contando": false,
+   "r": [
+    591,
+    830,
+    722,
+    930
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "verde",
+   "contando": false,
+   "r": [
+    737,
+    826,
+    914,
+    928
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "93 mg",
+   "contando": false,
+   "r": [
+    149,
+    925,
+    336,
+    1026
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    351,
+    924,
+    389,
+    1023
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    405,
+    923,
+    463,
+    1022
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "naranja",
+   "contando": false,
+   "r": [
+    478,
+    918,
+    715,
+    1021
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "queda",
+   "contando": false,
+   "r": [
+    731,
+    915,
+    921,
+    1016
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "última",
+   "contando": false,
+   "r": [
+    151,
+    1013,
+    347,
+    1115
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "con",
+   "contando": false,
+   "r": [
+    362,
+    1011,
+    476,
+    1111
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "53,2 mg.",
+   "contando": false,
+   "r": [
+    491,
+    1006,
+    754,
+    1109
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "Composición por 100 g crudos según USDA. No es una lista para dejar la naranja.",
+   "contando": false,
+   "r": [
+    153,
+    1153,
+    891,
+    1239
+   ]
+  },
+  {
+   "t": 17.2,
+   "texto": "¡REALIDAD!",
+   "contando": false,
+   "r": [
+    293,
+    484,
+    787,
+    726
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    176,
+    966,
+    403,
+    1027
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    414,
+    966,
+    440,
+    1027
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    451,
+    966,
+    564,
+    1027
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    156,
+    1019,
+    252,
+    1080
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "toma",
+   "contando": false,
+   "r": [
+    263,
+    1019,
+    368,
+    1080
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "naranjas",
+   "contando": false,
+   "r": [
+    379,
+    1019,
+    584,
+    1080
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "buscando",
+   "contando": false,
+   "r": [
+    148,
+    1073,
+    350,
+    1134
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    361,
+    1073,
+    544,
+    1134
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "C.",
+   "contando": false,
+   "r": [
+    555,
+    1073,
+    592,
+    1134
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "Después,",
+   "contando": false,
+   "r": [
+    152,
+    670,
+    314,
+    731
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    322,
+    667,
+    390,
+    725
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "qué",
+   "contando": false,
+   "r": [
+    398,
+    665,
+    464,
+    722
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    472,
+    663,
+    515,
+    719
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "pan",
+   "contando": false,
+   "r": [
+    522,
+    660,
+    592,
+    718
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "se",
+   "contando": false,
+   "r": [
+    600,
+    659,
+    644,
+    715
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "pone",
+   "contando": false,
+   "r": [
+    144,
+    722,
+    235,
+    781
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "duro",
+   "contando": false,
+   "r": [
+    243,
+    719,
+    334,
+    777
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    341,
+    714,
+    414,
+    772
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "rápido",
+   "contando": false,
+   "r": [
+    418,
+    706,
+    549,
+    767
+   ]
+  },
+  {
+   "t": 22.4,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    559,
+    735,
+    597,
+    781
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    176,
+    966,
+    403,
+    1027
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    414,
+    966,
+    440,
+    1027
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    451,
+    966,
+    564,
+    1027
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    156,
+    1019,
+    252,
+    1080
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "toma",
+   "contando": false,
+   "r": [
+    263,
+    1019,
+    368,
+    1080
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "naranjas",
+   "contando": false,
+   "r": [
+    379,
+    1019,
+    584,
+    1080
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "buscando",
+   "contando": false,
+   "r": [
+    148,
+    1073,
+    350,
+    1134
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    361,
+    1073,
+    544,
+    1134
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "C.",
+   "contando": false,
+   "r": [
+    555,
+    1073,
+    592,
+    1134
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "Después,",
+   "contando": false,
+   "r": [
+    152,
+    670,
+    314,
+    731
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    322,
+    667,
+    390,
+    725
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "qué",
+   "contando": false,
+   "r": [
+    398,
+    665,
+    464,
+    722
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    472,
+    663,
+    515,
+    719
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "pan",
+   "contando": false,
+   "r": [
+    522,
+    660,
+    592,
+    718
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "se",
+   "contando": false,
+   "r": [
+    600,
+    659,
+    644,
+    715
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "pone",
+   "contando": false,
+   "r": [
+    144,
+    722,
+    235,
+    781
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "duro",
+   "contando": false,
+   "r": [
+    243,
+    719,
+    334,
+    777
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    342,
+    716,
+    413,
+    774
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "rápido",
+   "contando": false,
+   "r": [
+    421,
+    712,
+    547,
+    771
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    554,
+    710,
+    601,
+    766
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    608,
+    708,
+    655,
+    764
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "nevera.",
+   "contando": false,
+   "r": [
+    327,
+    764,
+    475,
+    824
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  6.567,
+  9.6,
+  17.2,
+  22.4,
+  23.833
+ ],
+ "sonido": {
+  "lufs": -16.01,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 3.23,
+  "tiempo_reduccion_mas_1db_pct": 0.18,
+  "efectos_por_tipo": {
+   "pum": 4,
+   "pop": 6,
+   "boing": 8,
+   "teclado": 3,
+   "golpe": 2,
+   "ding": 4,
+   "contador": 7,
+   "zas": 1,
+   "sello": 1,
+   "whoosh": 2,
+   "plop": 2,
+   "subida": 1
+  },
+  "descartados": 0,
+  "duracion_s": 23.845,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 296,
+   "texto": "Por cien gramos crudos, ¿qué alimento lleva más vitamina C? ¿La naranja? ¿Las fresas? ¿El pimiento rojo? ¡El pimiento rojo! Ciento veintiocho miligramos. ¡Realidad! Las fresas cincuenta y nueve, el kiwi noventa y tres y la naranja última. Mándaselo a quien solo toma naranjas buscando vitamina C.",
+   "duracion_voz_s": 21.14,
+   "lineas": [
+    {
+     "id": "g",
+     "texto": "Por cien gramos crudos, ¿qué alimento lleva más vitamina C?",
+     "t0": 0.0213,
+     "t1": 3.2813
+    },
+    {
+     "id": "o0",
+     "texto": "¿La naranja?",
+     "t0": 3.8213,
+     "t1": 4.3813
+    },
+    {
+     "id": "o1",
+     "texto": "¿Las fresas?",
+     "t0": 4.7663,
+     "t1": 5.4063
+    },
+    {
+     "id": "o2",
+     "texto": "¿El pimiento rojo?",
+     "t0": 5.7613,
+     "t1": 6.6013
+    },
+    {
+     "id": "r",
+     "texto": "¡El pimiento rojo! Ciento veintiocho miligramos.",
+     "t0": 8.3763,
+     "t1": 11.2963
+    },
+    {
+     "id": "v",
+     "texto": "¡Realidad!",
+     "t0": 12.0313,
+     "t1": 12.5913
+    },
+    {
+     "id": "e",
+     "texto": "Las fresas cincuenta y nueve, el kiwi noventa y tres y la naranja última.",
+     "t0": 13.0863,
+     "t1": 17.3313
+    },
+    {
+     "id": "f",
+     "texto": "Mándaselo a quien solo toma naranjas buscando vitamina C.",
+     "t0": 18.0413,
+     "t1": 21.0013
+    }
+   ]
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.01,
+   "limitador_max_db": 0.95
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 3.821,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 4.293,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 4.766,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 5.264,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 5.761,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 6.736,
+   "tipo": "teclado",
+   "intensidad": 0.35
+  },
+  {
+   "t": 7.206,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 7.316,
+   "tipo": "teclado",
+   "intensidad": 0.35
+  },
+  {
+   "t": 7.786,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 7.896,
+   "tipo": "teclado",
+   "intensidad": 0.35
+  },
+  {
+   "t": 8.316,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 8.376,
+   "tipo": "ding",
+   "intensidad": 0.55
+  },
+  {
+   "t": 8.556,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 8.656,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 8.756,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 8.856,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 8.956,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.056,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.156,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.256,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.412,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.139,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.865,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 11.591,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 11.711,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 11.991,
+   "tipo": "sello",
+   "intensidad": 0.8
+  },
+  {
+   "t": 12.011,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 12.071,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 12.599,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 17.154,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 17.196,
+   "tipo": "ding",
+   "intensidad": 0.3
+  },
+  {
+   "t": 17.561,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 17.861,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 18.061,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 20.801,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 21.101,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 21.401,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 21.561,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 21.651,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 23.196,
+   "tipo": "boing",
+   "intensidad": 0.22
+  }
+ ],
+ "fotogramas": 716,
+ "tiempo_render_s": 113.1,
+ "tiempos_s": {
+  "preparar": 4.81,
+  "dibujar_y_codificar": 96.92
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_adivina_comic",
+ "familia": "reel_adivina",
+ "variante": "rasca",
+ "sistema": "vivax-comic-1",
+ "limpio": true,
+ "muestras": [
+  {
+   "t": 0.0,
+   "que": "fotograma 0: pregunta y respuestas"
+  },
+  {
+   "t": 3.9333,
+   "que": "respuesta A"
+  },
+  {
+   "t": 4.9,
+   "que": "respuesta B"
+  },
+  {
+   "t": 5.8667,
+   "que": "respuesta C"
+  },
+  {
+   "t": 7.5333,
+   "que": "suspense"
+  },
+  {
+   "t": 8.2,
+   "que": "a punto"
+  },
+  {
+   "t": 8.6333,
+   "que": "¡revelación!"
+  },
+  {
+   "t": 9.6,
+   "que": "la cifra"
+  },
+  {
+   "t": 12.2667,
+   "que": "¡sello!"
+  },
+  {
+   "t": 17.2,
+   "que": "explicación"
+  },
+  {
+   "t": 18.9667,
+   "que": "cierre"
+  },
+  {
+   "t": 21.4,
+   "que": "¡Continuará!"
+  },
+  {
+   "t": 23.8333,
+   "que": "último fotograma"
+  }
+ ],
+ "reparto_personajes": {
+  "prota": "pimiento",
+  "bueno": ""
+ },
+ "linea_de_tiempo": {
+  "dur": 23.8667,
+  "cortes": [
+   0.0,
+   11.591,
+   17.561
+  ],
+  "opc": [
+   {
+    "t0": 3.821,
+    "t1": 4.381
+   },
+   {
+    "t0": 4.766,
+    "t1": 5.406
+   },
+   {
+    "t0": 5.761,
+    "t1": 6.601
+   }
+  ],
+  "t_s0": 6.721,
+  "t_rev": 8.336,
+  "t_cv": 11.591,
+  "t_sello": 12.011,
+  "t_frase": 17.196,
+  "f_in": 17.561,
+  "fin_voz": 21.001,
+  "t_ono": 21.101,
+  "t_anz": 21.401,
+  "avisos": []
+ },
+ "avisos_plantilla": [
+  "fecha 2027-01-10 fuera del calendario (5-nov a 31-dic)",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: CUR-101",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #vitaminac #pimiento #naranja #curiosidades»",
+  "controles: [texto IA (pie)] TX-CNT-06: Más de una pregunta en el pie. Dos preguntas suelen ser gancho al principio y cierre al final. Sale en: « para dejar la naranja.  ¿Cuál habías dicho tú? Mán»"
+ ]
+}

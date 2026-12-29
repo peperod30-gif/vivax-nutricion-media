@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270109-cxad-1830-adivina-racion-doble-macarrones-energia",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1231"
+  ],
+  "titulo": "[CXAD] Al servir mil frente a quinientos g, ¿cuánto más comieron?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Al servir {mil} frente a quinientos g, ¿cuánto más comieron?",
+      "opciones": [
+        "Lo mismo",
+        "Diez % más",
+        "Treinta % más"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Treinta % más",
+      "cifra": "30",
+      "texto": "más energía en esa comida",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Pasó igual sirviendo el investigador o sirviéndose ellos mismos de la fuente.",
+      "fuente": "Datos de laboratorio en 51 adultos. No es un consejo sobre restricciones.",
+      "titulo": "¿El tamaño del plato engaña?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien siempre saca los platos gigantes de fiesta.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, tres mitos de etiquetas eco, bio y natural."
+    }
+  ],
+  "pie_instagram": "Al servir mil frente a quinientos g, ¿cuánto más comieron?\n\nLas tres respuestas: A) Lo mismo, B) Diez % más, C) Treinta % más.\nLa respuesta es la C: treinta % más, 30 % más energía en esa comida.\nVeredicto: ¡Realidad! Pasó igual sirviendo el investigador o sirviéndose ellos mismos de la fuente.\n\nY el dato final: Con 1000 g frente a 500 g de macarrones, cincuenta y un adultos comieron un 30 % más. Datos de laboratorio en 51 adultos. No es un consejo sobre restricciones.\n\n¿Cuál habías dicho tú?\nMándaselo a quien siempre saca los platos gigantes de fiesta.\nDespués, tres mitos de etiquetas eco, bio y natural.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#raciones #psicologia #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el gran premio (BK), con Oli, la aceituna de Vivax, de presentadora. Al servir mil frente a quinientos g, ¿cuánto más comieron? Las tres respuestas: A, Lo mismo, B, Diez % más, C, Treinta % más. La mecánica descubre la respuesta: Treinta % más. La cifra: 30 % más energía en esa comida. ¿El tamaño del plato engaña? Sello: ¡REALIDAD! Pasó igual sirviendo el investigador o sirviéndose ellos mismos de la fuente. Cierre: Oli saluda y dice «Mándaselo a quien siempre saca los platos gigantes de fiesta». Una ráfaga dice «¡Continuará!». Después, tres mitos de etiquetas eco, bio y natural."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-09",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el gran premio (BK), limpio) · spec n1-lux-20270109-1830-adivina-racion-doble-macarrones-energia",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270109-1830-adivina-racion-doble-macarrones-energia",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "carrera",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Rolls BJ, Morris EL, Roe LS (2002), Am J Clin Nutr. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

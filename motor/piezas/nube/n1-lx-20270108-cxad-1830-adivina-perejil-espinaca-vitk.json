@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270108-cxad-1830-adivina-perejil-espinaca-vitk",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-015"
+  ],
+  "titulo": "[CXAD] Por 100 g frescos, ¿cuánta vitamina K trae el perejil?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Por 100 g frescos, ¿cuánta {vitamina K} trae el perejil?",
+      "opciones": [
+        "Cien µg",
+        "Casi quinientos",
+        "Mil seiscientos"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Mil seiscientos",
+      "cifra": "1640",
+      "texto": "unas 3 veces la espinaca",
+      "unidad": "µg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Frente a 483 µg de la espinaca cruda: unas tres veces por cien gramos.",
+      "fuente": "Valores por 100 g frescos. Si tomas warfarina, consulta con tu médico antes de cambiar la dieta.",
+      "titulo": "¿Y una ramita de perejil?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien aparta el perejil del plato.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, ojo con pasarte con suplementos de vitamina D."
+    }
+  ],
+  "pie_instagram": "Por 100 g frescos, ¿cuánta vitamina K trae el perejil?\n\nLas tres respuestas: A) Cien µg, B) Casi quinientos, C) Mil seiscientos.\nLa respuesta es la C: mil seiscientos, 1640 µg unas 3 veces la espinaca.\nVeredicto: ¡Realidad! Frente a 483 µg de la espinaca cruda: unas tres veces por cien gramos.\n\nY el dato final: Aunque nadie come cien gramos de perejil de golpe, es de las hojas más concentradas en vitamina K. Valores por 100 g frescos. Si tomas warfarina, consulta con tu médico antes de cambiar la dieta.\n\n¿Cuál habías dicho tú?\nMándaselo a quien aparta el perejil del plato.\nLuego, ojo con pasarte con suplementos de vitamina D.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminak #perejil #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. Por 100 g frescos, ¿cuánta vitamina K trae el perejil? Las tres respuestas: A, Cien µg, B, Casi quinientos, C, Mil seiscientos. La mecánica descubre la respuesta: Mil seiscientos. La cifra: 1640 µg unas 3 veces la espinaca. ¿Y una ramita de perejil? Sello: ¡REALIDAD! Frente a 483 µg de la espinaca cruda: unas tres veces por cien gramos. Cierre: Oli saluda y dice «Mándaselo a quien aparta el perejil del plato». Una ráfaga dice «¡Continuará!». Luego, ojo con pasarte con suplementos de vitamina D."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-08",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20270108-1830-adivina-perejil-espinaca-vitk",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270108-1830-adivina-perejil-espinaca-vitk",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,2175 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 21.98,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.97,
+ "pixel": "yuv420p",
+ "tamano_mb": 8.42,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -2.1,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.633,
+ "n_cambios_visuales": 460,
+ "bucle_dif_ultimo_primero": 42.2,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "En directo",
+   "contando": false,
+   "r": [
+    132,
+    267,
+    278,
+    308
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Última hora clínica",
+   "contando": false,
+   "r": [
+    436,
+    266,
+    707,
+    316
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Dietas",
+   "contando": false,
+   "r": [
+    85,
+    355,
+    420,
+    556
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    445,
+    348,
+    572,
+    540
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "moda",
+   "contando": false,
+   "r": [
+    597,
+    334,
+    894,
+    534
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "sin",
+   "contando": false,
+   "r": [
+    91,
+    501,
+    257,
+    694
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "pruebas",
+   "contando": false,
+   "r": [
+    286,
+    478,
+    765,
+    674
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¡OH!",
+   "contando": false,
+   "r": [
+    92,
+    933,
+    178,
+    1036
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "Señal de alarma",
+   "contando": false,
+   "r": [
+    202,
+    301,
+    899,
+    461
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "Última hora",
+   "contando": false,
+   "r": [
+    257,
+    271,
+    423,
+    323
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "I",
+   "contando": false,
+   "r": [
+    106,
+    318,
+    124,
+    411
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "Qué",
+   "contando": false,
+   "r": [
+    144,
+    1327,
+    232,
+    1401
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "pasa",
+   "contando": false,
+   "r": [
+    252,
+    1327,
+    374,
+    1401
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "cuando",
+   "contando": false,
+   "r": [
+    394,
+    1327,
+    581,
+    1401
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "miras",
+   "contando": false,
+   "r": [
+    600,
+    1327,
+    744,
+    1401
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "bajo",
+   "contando": false,
+   "r": [
+    763,
+    1327,
+    886,
+    1401
+   ]
+  },
+  {
+   "t": 3.567,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    487,
+    1397,
+    543,
+    1463
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "Señal de alarma",
+   "contando": false,
+   "r": [
+    202,
+    301,
+    899,
+    461
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "Última hora",
+   "contando": false,
+   "r": [
+    257,
+    271,
+    423,
+    323
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "I",
+   "contando": false,
+   "r": [
+    106,
+    318,
+    124,
+    411
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "5",
+   "contando": false,
+   "r": [
+    480,
+    667,
+    535,
+    804
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "kg al mes",
+   "contando": false,
+   "r": [
+    460,
+    806,
+    540,
+    837
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "¡TACHÁN!",
+   "contando": false,
+   "r": [
+    675,
+    534,
+    905,
+    668
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "lupa",
+   "contando": false,
+   "r": [
+    143,
+    1360,
+    264,
+    1434
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    283,
+    1360,
+    403,
+    1434
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "famosos",
+   "contando": false,
+   "r": [
+    422,
+    1360,
+    636,
+    1434
+   ]
+  },
+  {
+   "t": 5.067,
+   "texto": "métodos.",
+   "contando": false,
+   "r": [
+    653,
+    1359,
+    889,
+    1434
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "Grupo sanguíneo",
+   "contando": false,
+   "r": [
+    202,
+    301,
+    894,
+    461
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "Última hora",
+   "contando": false,
+   "r": [
+    257,
+    271,
+    423,
+    323
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "III",
+   "contando": false,
+   "r": [
+    92,
+    316,
+    138,
+    413
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    219,
+    1349,
+    299,
+    1445
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "mes",
+   "contando": false,
+   "r": [
+    324,
+    1349,
+    444,
+    1445
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "son",
+   "contando": false,
+   "r": [
+    469,
+    1349,
+    589,
+    1445
+   ]
+  },
+  {
+   "t": 9.0,
+   "texto": "señal",
+   "contando": false,
+   "r": [
+    614,
+    1349,
+    811,
+    1445
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "Ojo con atajos",
+   "contando": false,
+   "r": [
+    126,
+    285,
+    757,
+    443
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "Ni",
+   "contando": false,
+   "r": [
+    365,
+    582,
+    404,
+    643
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    413,
+    581,
+    449,
+    642
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "dieta",
+   "contando": false,
+   "r": [
+    458,
+    580,
+    554,
+    641
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    564,
+    578,
+    622,
+    639
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "grupo",
+   "contando": false,
+   "r": [
+    631,
+    576,
+    741,
+    638
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "sanguíneo",
+   "contando": false,
+   "r": [
+    366,
+    633,
+    560,
+    697
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "ni",
+   "contando": false,
+   "r": [
+    569,
+    633,
+    604,
+    693
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    614,
+    632,
+    649,
+    693
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "protocolo",
+   "contando": false,
+   "r": [
+    658,
+    629,
+    839,
+    692
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "Dukan",
+   "contando": false,
+   "r": [
+    367,
+    689,
+    485,
+    751
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "completo",
+   "contando": false,
+   "r": [
+    495,
+    686,
+    671,
+    749
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "cuentan",
+   "contando": false,
+   "r": [
+    676,
+    677,
+    837,
+    742
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "Divulgación general. Si quieres cambiar tu alimentación, acude a un dietista-nutricionista.",
+   "contando": false,
+   "r": [
+    370,
+    842,
+    880,
+    909
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    197,
+    1327,
+    259,
+    1401
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "dieta",
+   "contando": false,
+   "r": [
+    279,
+    1327,
+    414,
+    1401
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "Dukan",
+   "contando": false,
+   "r": [
+    433,
+    1327,
+    593,
+    1401
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "no",
+   "contando": false,
+   "r": [
+    613,
+    1327,
+    677,
+    1401
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "tiene",
+   "contando": false,
+   "r": [
+    696,
+    1327,
+    833,
+    1401
+   ]
+  },
+  {
+   "t": 12.367,
+   "texto": "pruebas",
+   "contando": false,
+   "r": [
+    410,
+    1393,
+    620,
+    1467
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "Ojo con atajos",
+   "contando": false,
+   "r": [
+    126,
+    285,
+    757,
+    443
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "Ni",
+   "contando": false,
+   "r": [
+    365,
+    582,
+    404,
+    643
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    413,
+    581,
+    449,
+    642
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "dieta",
+   "contando": false,
+   "r": [
+    458,
+    580,
+    554,
+    641
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    564,
+    578,
+    622,
+    639
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "grupo",
+   "contando": false,
+   "r": [
+    631,
+    576,
+    741,
+    638
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "sanguíneo",
+   "contando": false,
+   "r": [
+    366,
+    633,
+    560,
+    697
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "ni",
+   "contando": false,
+   "r": [
+    569,
+    633,
+    604,
+    693
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    614,
+    632,
+    649,
+    693
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "protocolo",
+   "contando": false,
+   "r": [
+    658,
+    629,
+    839,
+    692
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "Dukan",
+   "contando": false,
+   "r": [
+    367,
+    689,
+    485,
+    751
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "completo",
+   "contando": false,
+   "r": [
+    495,
+    686,
+    671,
+    749
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "cuentan",
+   "contando": false,
+   "r": [
+    680,
+    683,
+    834,
+    745
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "con",
+   "contando": false,
+   "r": [
+    843,
+    681,
+    912,
+    743
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "pruebas",
+   "contando": false,
+   "r": [
+    368,
+    742,
+    523,
+    805
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "clínicas",
+   "contando": false,
+   "r": [
+    532,
+    739,
+    679,
+    802
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "sólidas.",
+   "contando": false,
+   "r": [
+    688,
+    737,
+    836,
+    799
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "Divulgación general. Si quieres cambiar tu alimentación, acude a un dietista-nutricionista.",
+   "contando": false,
+   "r": [
+    370,
+    842,
+    880,
+    909
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "Criterio",
+   "contando": false,
+   "r": [
+    368,
+    470,
+    492,
+    523
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "clínicas",
+   "contando": false,
+   "r": [
+    209,
+    1327,
+    422,
+    1401
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    442,
+    1327,
+    529,
+    1401
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "protocolo",
+   "contando": false,
+   "r": [
+    548,
+    1327,
+    821,
+    1401
+   ]
+  },
+  {
+   "t": 14.1,
+   "texto": "completo,",
+   "contando": false,
+   "r": [
+    385,
+    1393,
+    645,
+    1467
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "Ojo con atajos",
+   "contando": false,
+   "r": [
+    126,
+    285,
+    757,
+    443
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "Ni",
+   "contando": false,
+   "r": [
+    365,
+    582,
+    404,
+    643
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    413,
+    581,
+    449,
+    642
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "dieta",
+   "contando": false,
+   "r": [
+    458,
+    580,
+    554,
+    641
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    564,
+    578,
+    622,
+    639
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "grupo",
+   "contando": false,
+   "r": [
+    631,
+    576,
+    741,
+    638
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "sanguíneo",
+   "contando": false,
+   "r": [
+    366,
+    633,
+    560,
+    697
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "ni",
+   "contando": false,
+   "r": [
+    569,
+    633,
+    604,
+    693
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    614,
+    632,
+    649,
+    693
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "protocolo",
+   "contando": false,
+   "r": [
+    658,
+    629,
+    839,
+    692
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "Dukan",
+   "contando": false,
+   "r": [
+    367,
+    689,
+    485,
+    751
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "completo",
+   "contando": false,
+   "r": [
+    495,
+    686,
+    671,
+    749
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "cuentan",
+   "contando": false,
+   "r": [
+    680,
+    683,
+    834,
+    745
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "con",
+   "contando": false,
+   "r": [
+    843,
+    681,
+    912,
+    743
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "pruebas",
+   "contando": false,
+   "r": [
+    368,
+    742,
+    523,
+    805
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "clínicas",
+   "contando": false,
+   "r": [
+    532,
+    739,
+    679,
+    802
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "sólidas.",
+   "contando": false,
+   "r": [
+    688,
+    737,
+    836,
+    799
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "Divulgación general. Si quieres cambiar tu alimentación, acude a un dietista-nutricionista.",
+   "contando": false,
+   "r": [
+    370,
+    842,
+    880,
+    909
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "Criterio",
+   "contando": false,
+   "r": [
+    368,
+    470,
+    492,
+    523
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    177,
+    1327,
+    210,
+    1401
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    229,
+    1327,
+    291,
+    1401
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    310,
+    1327,
+    397,
+    1401
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "grupo",
+   "contando": false,
+   "r": [
+    416,
+    1327,
+    569,
+    1401
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "sanguíneo",
+   "contando": false,
+   "r": [
+    588,
+    1327,
+    853,
+    1401
+   ]
+  },
+  {
+   "t": 15.633,
+   "texto": "tampoco.",
+   "contando": false,
+   "r": [
+    397,
+    1392,
+    633,
+    1467
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "Ojo con atajos",
+   "contando": false,
+   "r": [
+    126,
+    285,
+    757,
+    443
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "Ni",
+   "contando": false,
+   "r": [
+    365,
+    582,
+    404,
+    643
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    413,
+    581,
+    449,
+    642
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "dieta",
+   "contando": false,
+   "r": [
+    458,
+    580,
+    554,
+    641
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    564,
+    578,
+    622,
+    639
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "grupo",
+   "contando": false,
+   "r": [
+    631,
+    576,
+    741,
+    638
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "sanguíneo",
+   "contando": false,
+   "r": [
+    366,
+    633,
+    560,
+    697
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "ni",
+   "contando": false,
+   "r": [
+    569,
+    633,
+    604,
+    693
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    614,
+    632,
+    649,
+    693
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "protocolo",
+   "contando": false,
+   "r": [
+    658,
+    629,
+    839,
+    692
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "Dukan",
+   "contando": false,
+   "r": [
+    367,
+    689,
+    485,
+    751
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "completo",
+   "contando": false,
+   "r": [
+    495,
+    686,
+    671,
+    749
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "cuentan",
+   "contando": false,
+   "r": [
+    680,
+    683,
+    834,
+    745
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "con",
+   "contando": false,
+   "r": [
+    843,
+    681,
+    912,
+    743
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "pruebas",
+   "contando": false,
+   "r": [
+    368,
+    742,
+    523,
+    805
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "clínicas",
+   "contando": false,
+   "r": [
+    532,
+    739,
+    679,
+    802
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "sólidas.",
+   "contando": false,
+   "r": [
+    688,
+    737,
+    836,
+    799
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "Divulgación general. Si quieres cambiar tu alimentación, acude a un dietista-nutricionista.",
+   "contando": false,
+   "r": [
+    370,
+    842,
+    880,
+    909
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "Criterio",
+   "contando": false,
+   "r": [
+    368,
+    470,
+    492,
+    523
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    177,
+    1327,
+    210,
+    1401
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    229,
+    1327,
+    291,
+    1401
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    310,
+    1327,
+    397,
+    1401
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "grupo",
+   "contando": false,
+   "r": [
+    416,
+    1327,
+    569,
+    1401
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "sanguíneo",
+   "contando": false,
+   "r": [
+    588,
+    1327,
+    853,
+    1401
+   ]
+  },
+  {
+   "t": 15.967,
+   "texto": "tampoco.",
+   "contando": false,
+   "r": [
+    398,
+    1393,
+    632,
+    1467
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    154,
+    941,
+    394,
+    1006
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    406,
+    941,
+    434,
+    1006
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    445,
+    941,
+    565,
+    1006
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "busca",
+   "contando": false,
+   "r": [
+    198,
+    997,
+    330,
+    1062
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    341,
+    997,
+    394,
+    1062
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "dieta",
+   "contando": false,
+   "r": [
+    405,
+    997,
+    521,
+    1062
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "mágica",
+   "contando": false,
+   "r": [
+    147,
+    1054,
+    298,
+    1119
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "cada",
+   "contando": false,
+   "r": [
+    309,
+    1054,
+    416,
+    1119
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "enero.",
+   "contando": false,
+   "r": [
+    428,
+    1054,
+    572,
+    1119
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    350,
+    823,
+    584
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "Último",
+   "contando": false,
+   "r": [
+    158,
+    662,
+    281,
+    721
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "Reel:",
+   "contando": false,
+   "r": [
+    288,
+    658,
+    388,
+    716
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "palomitas,",
+   "contando": false,
+   "r": [
+    396,
+    651,
+    595,
+    712
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "carne",
+   "contando": false,
+   "r": [
+    602,
+    646,
+    716,
+    705
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "morada",
+   "contando": false,
+   "r": [
+    187,
+    710,
+    329,
+    769
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    336,
+    708,
+    361,
+    764
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "cebollas",
+   "contando": false,
+   "r": [
+    368,
+    702,
+    542,
+    763
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "dulces.",
+   "contando": false,
+   "r": [
+    550,
+    697,
+    691,
+    757
+   ]
+  },
+  {
+   "t": 21.9,
+   "texto": "@vivax_nutri",
+   "contando": false,
+   "r": [
+    84,
+    1448,
+    227,
+    1479
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  3.567,
+  5.067,
+  9.0,
+  12.367,
+  14.1,
+  15.633,
+  15.967,
+  21.9
+ ],
+ "sonido": {
+  "lufs": -16.07,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 1.74,
+  "tiempo_reduccion_mas_1db_pct": 0.07,
+  "efectos_por_tipo": {
+   "pum": 5,
+   "pop": 18,
+   "boing": 9,
+   "whoosh": 6,
+   "plop": 19,
+   "zas": 4,
+   "ding": 2,
+   "sello": 1,
+   "subida": 1
+  },
+  "descartados": 0,
+  "duracion_s": 21.912,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 280,
+   "texto": "Qué pasa cuando miras bajo la lupa tres famosos métodos. Promesas de bajar más de cinco kilos al mes son señal clásica de alarma. La dieta Dukan no tiene pruebas clínicas del protocolo completo, y la del grupo sanguíneo tampoco. Mándaselo a quien cae cada enero en un reto mágico.",
+   "cortes": 4,
+   "silencios_s": 3.23,
+   "pausas_acortadas_s": 0.92,
+   "duracion_voz_s": 19.43
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.0,
+   "limitador_max_db": 0.78
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.6
+  },
+  {
+   "t": 1.184,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 1.484,
+   "tipo": "boing",
+   "intensidad": 0.32
+  },
+  {
+   "t": 1.59,
+   "tipo": "whoosh",
+   "intensidad": 0.3
+  },
+  {
+   "t": 1.604,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 1.634,
+   "tipo": "plop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 1.83,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 1.93,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 2.13,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 2.25,
+   "tipo": "pop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 2.39,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 2.49,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 2.59,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 3.69,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 3.79,
+   "tipo": "boing",
+   "intensidad": 0.32
+  },
+  {
+   "t": 3.81,
+   "tipo": "pop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 3.91,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 5.48,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 5.58,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 5.78,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 5.9,
+   "tipo": "pop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 6.04,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.14,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.24,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.58,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 6.66,
+   "tipo": "ding",
+   "intensidad": 0.35
+  },
+  {
+   "t": 6.68,
+   "tipo": "boing",
+   "intensidad": 0.32
+  },
+  {
+   "t": 6.8,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 7.48,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 7.58,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 7.78,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 7.9,
+   "tipo": "pop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 8.04,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 8.14,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 8.24,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 9.1,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 9.2,
+   "tipo": "boing",
+   "intensidad": 0.32
+  },
+  {
+   "t": 9.22,
+   "tipo": "pop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 9.32,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 10.21,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 10.39,
+   "tipo": "pop",
+   "intensidad": 0.38
+  },
+  {
+   "t": 10.77,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.87,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.93,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 10.97,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 13.16,
+   "tipo": "sello",
+   "intensidad": 0.5
+  },
+  {
+   "t": 14.06,
+   "tipo": "boing",
+   "intensidad": 0.4
+  },
+  {
+   "t": 14.16,
+   "tipo": "boing",
+   "intensidad": 0.32
+  },
+  {
+   "t": 14.28,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 16.03,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 16.33,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 16.53,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 16.59,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 16.69,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 16.79,
+   "tipo": "plop",
+   "intensidad": 0.22
+  },
+  {
+   "t": 18.72,
+   "tipo": "boing",
+   "intensidad": 0.28
+  },
+  {
+   "t": 19.21,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 19.51,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 19.61,
+   "tipo": "boing",
+   "intensidad": 0.32
+  },
+  {
+   "t": 19.73,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 19.83,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 19.93,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 19.97,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 20.08,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 21.297,
+   "tipo": "boing",
+   "intensidad": 0.28
+  }
+ ],
+ "fotogramas": 658,
+ "tiempo_render_s": 120.6,
+ "tiempos_s": {
+  "preparar": 7.61,
+  "dibujar_y_codificar": 110.67
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_explica_comic",
+ "familia": "reel_explica",
+ "variante": "a",
+ "formato_visual": "telediario",
+ "sistema": "vivax-comic-1",
+ "muestras": [
+  0.0,
+  1.3,
+  2.5667,
+  4.2,
+  6.2333,
+  7.0667,
+  8.2333,
+  9.6,
+  15.5333,
+  17.6333,
+  19.8,
+  21.9
+ ],
+ "muestras_rotulos": [
+  "fotograma 0: portada",
+  "el gancho salta",
+  "I · entra",
+  "I · reacciona",
+  "II · entra",
+  "II · reacciona",
+  "III · entra",
+  "III · reacciona",
+  "conclusión escrita",
+  "cierre: Oli",
+  "¡Continuará!",
+  "último fotograma"
+ ],
+ "reparto_personajes": [
+  "naranja",
+  "naranja",
+  "huevo",
+  "tomate",
+  "naranja",
+  "oli"
+ ],
+ "multitudes": [
+  [
+   "huevo",
+   "aguacate",
+   "pescado"
+  ],
+  [
+   "huevo",
+   "tomate",
+   "brocoli"
+  ],
+  [
+   "naranja",
+   "kiwi",
+   "fresa"
+  ],
+  [
+   "naranja",
+   "huevo",
+   "gota"
+  ],
+  [
+   "huevo",
+   "etiqueta",
+   "oli"
+  ],
+  [
+   "naranja",
+   "huevo",
+   "pan"
+  ]
+ ],
+ "linea_de_tiempo": {
+  "dur": 21.9333,
+  "n": 3,
+  "pasos": [
+   {
+    "t_in": 1.83,
+    "t_out": 5.48,
+    "voz": 2.25,
+    "t_r": 3.69
+   },
+   {
+    "t_in": 5.48,
+    "t_out": 7.48,
+    "voz": 5.9,
+    "t_r": 6.58
+   },
+   {
+    "t_in": 7.48,
+    "t_out": 10.21,
+    "voz": 7.9,
+    "t_r": 9.1
+   }
+  ],
+  "c_in": 10.21,
+  "f_in": 16.03,
+  "fin_voz": 19.43,
+  "t_ono": 19.51,
+  "t_anz": 19.83,
+  "tl_lux": {
+   "dur": 20.8333,
+   "loop": 20.3333
+  },
+  "gancho_cifra": false
+ },
+ "avisos_plantilla": [
+  "validar_spec: fecha 2027-01-10 fuera del calendario (5-nov a 31-dic)",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: MIT-018, MIT-019, MIT-165",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #dietasmilagro #enero #mitos #nutricion»",
+  "el paso I («Señal de alarma») no se reconoce en la voz: entra por reparto (di su título o empieza su frase con «Uno:», «Dos:»… o pon pasos[].ancla)",
+  "el paso II («Dieta Dukan») no se reconoce en la voz: entra por reparto (di su título o empieza su frase con «Uno:», «Dos:»… o pon pasos[].ancla)",
+  "el paso III («Grupo sanguíneo») no se reconoce en la voz: entra por reparto (di su título o empieza su frase con «Uno:», «Dos:»… o pon pasos[].ancla)"
+ ],
+ "reparto_voz": [
+  {
+   "parte": "gancho",
+   "voz": "",
+   "t": 2.25,
+   "puntos": 0.0
+  },
+  {
+   "parte": "paso I",
+   "voz": "Qué pasa cuando miras bajo la lupa tres famosos métodos.",
+   "t": 2.25,
+   "puntos": 0.0
+  },
+  {
+   "parte": "paso II",
+   "voz": "Promesas de bajar más de cinco kilos",
+   "t": 5.9,
+   "puntos": 0.0
+  },
+  {
+   "parte": "paso III",
+   "voz": "al mes son señal clásica de alarma.",
+   "t": 7.9,
+   "puntos": 0.0
+  },
+  {
+   "parte": "conclusión",
+   "voz": "La dieta Dukan no tiene pruebas clínicas del protocolo completo, y la del grupo sanguíneo tampoco.",
+   "t": 10.76,
+   "puntos": 8.0
+  },
+  {
+   "parte": "cierre",
+   "voz": "Mándaselo a quien cae cada enero en un reto mágico.",
+   "t": 16.45,
+   "puntos": 11.0
+  }
+ ]
+}

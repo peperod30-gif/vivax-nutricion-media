@@ -1,0 +1,1679 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 23.91,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.97,
+ "pixel": "yuv420p",
+ "tamano_mb": 7.49,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -2.0,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.333,
+ "n_cambios_visuales": 489,
+ "bucle_dif_ultimo_primero": 47.09,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Por",
+   "contando": false,
+   "r": [
+    161,
+    270,
+    286,
+    393
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "100 g,",
+   "contando": false,
+   "r": [
+    304,
+    265,
+    504,
+    390
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿cuántas",
+   "contando": false,
+   "r": [
+    522,
+    257,
+    844,
+    385
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "veces",
+   "contando": false,
+   "r": [
+    149,
+    349,
+    342,
+    474
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    363,
+    355,
+    491,
+    460
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B6",
+   "contando": false,
+   "r": [
+    515,
+    352,
+    595,
+    456
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "trae",
+   "contando": false,
+   "r": [
+    616,
+    339,
+    770,
+    463
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    788,
+    337,
+    861,
+    458
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "pistacho?",
+   "contando": false,
+   "r": [
+    335,
+    422,
+    678,
+    551
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    131,
+    591,
+    163,
+    680
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Igual que plátano",
+   "contando": false,
+   "r": [
+    211,
+    581,
+    718,
+    685
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "El doble",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    441,
+    808
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Cinco veces más",
+   "contando": false,
+   "r": [
+    212,
+    843,
+    704,
+    942
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1434
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "Por",
+   "contando": false,
+   "r": [
+    161,
+    270,
+    286,
+    393
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "100 g,",
+   "contando": false,
+   "r": [
+    304,
+    265,
+    504,
+    390
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "¿cuántas",
+   "contando": false,
+   "r": [
+    522,
+    257,
+    844,
+    385
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "veces",
+   "contando": false,
+   "r": [
+    149,
+    349,
+    342,
+    474
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    363,
+    355,
+    491,
+    460
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "B6",
+   "contando": false,
+   "r": [
+    515,
+    352,
+    595,
+    456
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "trae",
+   "contando": false,
+   "r": [
+    616,
+    339,
+    770,
+    463
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    788,
+    337,
+    861,
+    458
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "pistacho?",
+   "contando": false,
+   "r": [
+    335,
+    422,
+    678,
+    551
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    131,
+    591,
+    163,
+    680
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "Igual que plátano",
+   "contando": false,
+   "r": [
+    211,
+    581,
+    718,
+    685
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "El doble",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    441,
+    808
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "Cinco veces más",
+   "contando": false,
+   "r": [
+    212,
+    843,
+    704,
+    942
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1434
+   ]
+  },
+  {
+   "t": 7.2,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "Cinco veces más",
+   "contando": false,
+   "r": [
+    212,
+    843,
+    704,
+    942
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    753,
+    1434
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    559,
+    1182
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "1,70",
+   "contando": false,
+   "r": [
+    558,
+    261,
+    779,
+    481
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "mg",
+   "contando": false,
+   "r": [
+    775,
+    351,
+    848,
+    430
+   ]
+  },
+  {
+   "t": 10.333,
+   "texto": "frente a 0,37 mg en plátano",
+   "contando": false,
+   "r": [
+    570,
+    470,
+    862,
+    568
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "¿Solo la fruta lleva vitamina B6?",
+   "contando": false,
+   "r": [
+    161,
+    264,
+    847,
+    467
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "El",
+   "contando": false,
+   "r": [
+    147,
+    839,
+    199,
+    930
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "pistacho",
+   "contando": false,
+   "r": [
+    213,
+    834,
+    459,
+    929
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "crudo",
+   "contando": false,
+   "r": [
+    473,
+    831,
+    638,
+    924
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "trae",
+   "contando": false,
+   "r": [
+    652,
+    829,
+    770,
+    921
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "1,70 mg",
+   "contando": false,
+   "r": [
+    149,
+    917,
+    356,
+    1011
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "(121 %",
+   "contando": false,
+   "r": [
+    369,
+    914,
+    549,
+    1007
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    563,
+    912,
+    650,
+    1004
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "VRN)",
+   "contando": false,
+   "r": [
+    664,
+    909,
+    806,
+    1002
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "frente",
+   "contando": false,
+   "r": [
+    150,
+    999,
+    325,
+    1092
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    339,
+    998,
+    376,
+    1088
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "0,37 mg",
+   "contando": false,
+   "r": [
+    389,
+    994,
+    610,
+    1088
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    624,
+    993,
+    677,
+    1084
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "plátano.",
+   "contando": false,
+   "r": [
+    691,
+    988,
+    923,
+    1082
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "Composición por 100 g (ración habitual de pistachos es mucho menor).",
+   "contando": false,
+   "r": [
+    153,
+    1153,
+    863,
+    1239
+   ]
+  },
+  {
+   "t": 17.733,
+   "texto": "¡REALIDAD!",
+   "contando": false,
+   "r": [
+    293,
+    484,
+    787,
+    726
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    188,
+    945,
+    401,
+    1003
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    411,
+    945,
+    436,
+    1003
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    446,
+    945,
+    552,
+    1003
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    149,
+    995,
+    240,
+    1053
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "compra",
+   "contando": false,
+   "r": [
+    250,
+    995,
+    396,
+    1053
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "plátanos",
+   "contando": false,
+   "r": [
+    406,
+    995,
+    591,
+    1053
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    198,
+    1045,
+    269,
+    1103
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    279,
+    1045,
+    326,
+    1103
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    336,
+    1045,
+    508,
+    1103
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    518,
+    1045,
+    542,
+    1103
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "seis.",
+   "contando": false,
+   "r": [
+    325,
+    1095,
+    415,
+    1153
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "Después,",
+   "contando": false,
+   "r": [
+    186,
+    669,
+    349,
+    729
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    356,
+    665,
+    445,
+    723
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "mitos",
+   "contando": false,
+   "r": [
+    452,
+    662,
+    557,
+    720
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    564,
+    660,
+    609,
+    716
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "margarina",
+   "contando": false,
+   "r": [
+    165,
+    718,
+    366,
+    780
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    373,
+    717,
+    398,
+    773
+   ]
+  },
+  {
+   "t": 22.933,
+   "texto": "microondas.",
+   "contando": false,
+   "r": [
+    406,
+    709,
+    634,
+    771
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    188,
+    945,
+    401,
+    1003
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    411,
+    945,
+    436,
+    1003
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    446,
+    945,
+    552,
+    1003
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    149,
+    995,
+    240,
+    1053
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "compra",
+   "contando": false,
+   "r": [
+    250,
+    995,
+    396,
+    1053
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "plátanos",
+   "contando": false,
+   "r": [
+    406,
+    995,
+    591,
+    1053
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    198,
+    1045,
+    269,
+    1103
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    279,
+    1045,
+    326,
+    1103
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    336,
+    1045,
+    508,
+    1103
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    518,
+    1045,
+    542,
+    1103
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "seis.",
+   "contando": false,
+   "r": [
+    325,
+    1095,
+    415,
+    1153
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "Después,",
+   "contando": false,
+   "r": [
+    186,
+    669,
+    349,
+    729
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    356,
+    665,
+    445,
+    723
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "mitos",
+   "contando": false,
+   "r": [
+    452,
+    662,
+    557,
+    720
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    564,
+    660,
+    609,
+    716
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "margarina",
+   "contando": false,
+   "r": [
+    165,
+    718,
+    366,
+    780
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    373,
+    717,
+    398,
+    773
+   ]
+  },
+  {
+   "t": 23.833,
+   "texto": "microondas.",
+   "contando": false,
+   "r": [
+    406,
+    709,
+    634,
+    771
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  7.2,
+  10.333,
+  17.733,
+  22.933,
+  23.833
+ ],
+ "sonido": {
+  "lufs": -16.01,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 3.32,
+  "tiempo_reduccion_mas_1db_pct": 0.24,
+  "efectos_por_tipo": {
+   "pum": 4,
+   "boing": 8,
+   "pop": 6,
+   "subida": 2,
+   "tic": 32,
+   "tac": 1,
+   "ding": 4,
+   "golpe": 2,
+   "contador": 7,
+   "zas": 1,
+   "sello": 1,
+   "whoosh": 2,
+   "plop": 2
+  },
+  "descartados": 0,
+  "duracion_s": 23.845,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 313,
+   "texto": "Por cien gramos, ¿cuántas veces más vitamina B seis trae el pistacho? ¿Igual que el plátano? ¿El doble? ¿Cinco veces más? ¡Cinco veces más! Uno coma siete miligramos. ¡Realidad! El pistacho trae uno con siete miligramos frente a cero treinta y siete. Mándaselo a quien solo compra plátanos por la vitamina B seis.",
+   "duracion_voz_s": 21.677,
+   "lineas": [
+    {
+     "id": "g",
+     "texto": "Por cien gramos, ¿cuántas veces más vitamina B seis trae el pistacho?",
+     "t0": 0.0213,
+     "t1": 3.7463
+    },
+    {
+     "id": "o0",
+     "texto": "¿Igual que el plátano?",
+     "t0": 4.3063,
+     "t1": 5.0793
+    },
+    {
+     "id": "o1",
+     "texto": "¿El doble?",
+     "t0": 5.4463,
+     "t1": 5.9263
+    },
+    {
+     "id": "o2",
+     "texto": "¿Cinco veces más?",
+     "t0": 6.3963,
+     "t1": 7.2233
+    },
+    {
+     "id": "r",
+     "texto": "¡Cinco veces más! Uno coma siete miligramos.",
+     "t0": 9.1263,
+     "t1": 12.2563
+    },
+    {
+     "id": "v",
+     "texto": "¡Realidad!",
+     "t0": 12.9813,
+     "t1": 13.6213
+    },
+    {
+     "id": "e",
+     "texto": "El pistacho trae uno con siete miligramos frente a cero treinta y siete.",
+     "t0": 14.0563,
+     "t1": 17.7363
+    },
+    {
+     "id": "f",
+     "texto": "Mándaselo a quien solo compra plátanos por la vitamina B seis.",
+     "t0": 18.5513,
+     "t1": 21.5383
+    }
+   ]
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.03,
+   "limitador_max_db": 1.26
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 3.627,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 4.306,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 4.876,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 5.446,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 5.921,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.396,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 7.343,
+   "tipo": "subida",
+   "intensidad": 0.25
+  },
+  {
+   "t": 7.357,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.385,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.399,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.428,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.442,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.47,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.498,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.512,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.541,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.569,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.597,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.625,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.643,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.653,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.682,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.71,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.752,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.78,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.823,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.865,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.907,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.95,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.983,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.006,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.063,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.119,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.19,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.288,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.323,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.401,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.599,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.663,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 9.046,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 9.066,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 9.126,
+   "tipo": "ding",
+   "intensidad": 0.55
+  },
+  {
+   "t": 9.256,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.256,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.306,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.406,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.506,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.606,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.706,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.806,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.906,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.006,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.175,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.963,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 11.752,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 12.541,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 12.661,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 12.941,
+   "tipo": "sello",
+   "intensidad": 0.8
+  },
+  {
+   "t": 12.961,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 13.021,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 13.558,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 17.719,
+   "tipo": "ding",
+   "intensidad": 0.3
+  },
+  {
+   "t": 18.056,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 18.356,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 18.556,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 21.338,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 21.638,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 21.938,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 22.098,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 22.188,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 23.272,
+   "tipo": "boing",
+   "intensidad": 0.22
+  }
+ ],
+ "fotogramas": 716,
+ "tiempo_render_s": 112.3,
+ "tiempos_s": {
+  "preparar": 6.37,
+  "dibujar_y_codificar": 99.61
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_adivina_comic",
+ "familia": "reel_adivina",
+ "variante": "ruleta",
+ "sistema": "vivax-comic-1",
+ "limpio": true,
+ "muestras": [
+  {
+   "t": 0.0,
+   "que": "fotograma 0: pregunta y respuestas"
+  },
+  {
+   "t": 4.4333,
+   "que": "respuesta A"
+  },
+  {
+   "t": 5.5667,
+   "que": "respuesta B"
+  },
+  {
+   "t": 6.5,
+   "que": "respuesta C"
+  },
+  {
+   "t": 8.2,
+   "que": "suspense"
+  },
+  {
+   "t": 8.9667,
+   "que": "a punto"
+  },
+  {
+   "t": 9.4,
+   "que": "¡revelación!"
+  },
+  {
+   "t": 10.3333,
+   "que": "la cifra"
+  },
+  {
+   "t": 13.2,
+   "que": "¡sello!"
+  },
+  {
+   "t": 17.7333,
+   "que": "explicación"
+  },
+  {
+   "t": 19.4667,
+   "que": "cierre"
+  },
+  {
+   "t": 21.9333,
+   "que": "¡Continuará!"
+  },
+  {
+   "t": 23.8333,
+   "que": "último fotograma"
+  }
+ ],
+ "reparto_personajes": {
+  "prota": "nuez",
+  "bueno": ""
+ },
+ "linea_de_tiempo": {
+  "dur": 23.8667,
+  "cortes": [
+   0.0,
+   12.541,
+   18.056
+  ],
+  "opc": [
+   {
+    "t0": 4.306,
+    "t1": 5.079
+   },
+   {
+    "t0": 5.446,
+    "t1": 5.926
+   },
+   {
+    "t0": 6.396,
+    "t1": 7.223
+   }
+  ],
+  "t_s0": 7.343,
+  "t_rev": 9.086,
+  "t_cv": 12.541,
+  "t_sello": 12.961,
+  "t_frase": 17.719,
+  "f_in": 18.056,
+  "fin_voz": 21.538,
+  "t_ono": 21.638,
+  "t_anz": 21.938,
+  "avisos": []
+ },
+ "avisos_plantilla": [
+  "fecha 2027-01-10 fuera del calendario (5-nov a 31-dic)",
+  "el gancho tiene 10 palabras (máximo 9)",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: VIT-039",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #vitaminab6 #pistachos #curiosidades #nutricion»",
+  "controles: [texto IA (pie)] TX-CNT-06: Más de una pregunta en el pie. Dos preguntas suelen ser gancho al principio y cierre al final. Sale en: «tachos es mucho menor).  ¿Cuál habías dicho tú? Mán»"
+ ]
+}
