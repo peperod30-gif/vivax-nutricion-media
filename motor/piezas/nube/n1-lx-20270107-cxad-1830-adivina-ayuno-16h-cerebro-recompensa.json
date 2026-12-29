@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270107-cxad-1830-adivina-ayuno-16h-cerebro-recompensa",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1092"
+  ],
+  "titulo": "[CXAD] En ayunas de dieciséis horas, ¿qué activa el cerebro?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "En {ayunas} de dieciséis horas, ¿qué activa el cerebro?",
+      "opciones": [
+        "Lechuga y agua",
+        "Comida calórica",
+        "Igual las dos"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Comida calórica",
+      "cifra": "16",
+      "texto": "horas activan la recompensa",
+      "unidad": "horas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "En resonancia magnética se activaron más las zonas de recompensa ante platos densos.",
+      "fuente": "Datos en veinte adultos sin obesidad. El ayuno no es apto para todo el mundo; consulta si tienes dudas.",
+      "titulo": "¿Por qué en ayunas apetece más el dulce?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien hace ayuno y termina mirando vídeos de pizzas.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, cuánto dura congelada la comida por calidad."
+    }
+  ],
+  "pie_instagram": "En ayunas de dieciséis horas, ¿qué activa el cerebro?\n\nLas tres respuestas: A) Lechuga y agua, B) Comida calórica, C) Igual las dos.\nLa respuesta es la B: comida calórica, 16 horas horas activan la recompensa.\nVeredicto: ¡Realidad! En resonancia magnética se activaron más las zonas de recompensa ante platos densos.\n\nY el dato final: Sin desayunar frente a recién desayunados, las fotos más energéticas ganaron atractivo claramente. Datos en veinte adultos sin obesidad. El ayuno no es apto para todo el mundo; consulta si tienes dudas.\n\n¿Cuál habías dicho tú?\nMándaselo a quien hace ayuno y termina mirando vídeos de pizzas.\nDespués, cuánto dura congelada la comida por calidad.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#ayuno #cerebro #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. En ayunas de dieciséis horas, ¿qué activa el cerebro? Las tres respuestas: A, Lechuga y agua, B, Comida calórica, C, Igual las dos. La mecánica descubre la respuesta: Comida calórica. La cifra: 16 horas horas activan la recompensa. ¿Por qué en ayunas apetece más el dulce? Sello: ¡REALIDAD! En resonancia magnética se activaron más las zonas de recompensa ante platos densos. Cierre: Oli saluda y dice «Mándaselo a quien hace ayuno y termina mirando vídeos de pizzas». Una ráfaga dice «¡Continuará!». Después, cuánto dura congelada la comida por calidad."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-07",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20270107-1830-adivina-ayuno-16h-cerebro-recompensa",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270107-1830-adivina-ayuno-16h-cerebro-recompensa",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Goldstone AP et al. (2009), Eur J Neurosci. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

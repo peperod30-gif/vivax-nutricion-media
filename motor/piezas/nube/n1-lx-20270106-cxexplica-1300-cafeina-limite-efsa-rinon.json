@@ -1,0 +1,105 @@
+{
+  "id": "n1-lx-20270106-cxexplica-1300-cafeina-limite-efsa-rinon",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1846",
+    "CUR-1848"
+  ],
+  "titulo": "[CXEXPLICA] Qué hace la cafeína en el riñón",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Así funciona el cuerpo",
+      "titulo": "Qué hace la {cafeína} en el riñón",
+      "dice": [
+        "¡UY!"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Bloquea adenosina",
+      "dice": [
+        "¡OJO!"
+      ],
+      "voz": "Qué le hace la cafeína a tu riñón y cuánto es el límite europeo."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Dosis altas diuréticas",
+      "dice": [
+        "¡EH!"
+      ],
+      "voz": "Bloquea receptores de adenosina y solo en dosis grandes actúa como diurético."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Tope europeo EFSA",
+      "dice": [
+        "¡TACHÁN!"
+      ],
+      "cifra": "400",
+      "unidad": "mg",
+      "texto": "al día en adultos repartidos",
+      "voz": "Para adultos,"
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "Matiz en embarazo",
+      "resalte": "Cafeína",
+      "frase": "Para adultos la EFSA marca 400 mg de cafeína al día; en el embarazo baja a 200 mg diarios.",
+      "fuente": "Aviso de seguridad de EFSA. No se aplica a menores ni personas con sensibilidad especial.",
+      "voz": "la autoridad europea marca hasta cuatrocientos miligramos diarios; en embarazo, doscientos."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien se toma cinco cafés y no sabe el tope.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "A las diez, quiz de jamón ibérico, agua y cereales."
+    }
+  ],
+  "pie_instagram": "Qué hace la cafeína en el riñón\n\nI · Bloquea adenosina: frena la recuperación de sodio en túbulos.\nII · Dosis altas diuréticas: en dosis grandes puede aumentar la orina.\nIII · Tope europeo EFSA: hasta 400 mg al día en adultos repartidos.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nCafeína: para adultos la EFSA marca 400 mg de cafeína al día; en el embarazo baja a 200 mg diarios.\n\n¿Qué paso no conocías?\nMándaselo a quien se toma cinco cafés y no sabe el tope.\nA las diez, quiz de jamón ibérico, agua y cereales.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#cafe #cafeina #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como un cómic dentro de una nevera, con muñecos en las baldas y cartelas de narrador; subtítulos grandes de la voz palabra a palabra. Portada: Oli, la aceituna de Vivax con cara se sorprende bajo el titular «Qué hace la cafeína en el riñón», con una etiqueta de alimentos, una sardina y un queso alrededor. Así funciona el cuerpo. I. Bloquea adenosina. Un salero reacciona y los demás muñecos también. II. Dosis altas diuréticas. Oli, la aceituna de Vivax reacciona y los demás muñecos también. III. Tope europeo EFSA. Una etiqueta de alimentos reacciona y los demás muñecos también. La cifra salta en una pegatina: 400 mg al día en adultos repartidos. Matiz en embarazo. Cafeína: para adultos la EFSA marca 400 mg de cafeína al día; en el embarazo baja a 200 mg diarios. Un salero levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien se toma cinco cafés y no sabe el tope». Una ráfaga dice «¡Continuará!». A las diez, quiz de jamón ibérico, agua y cereales."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-06",
+    "serie": "Así funciona el cuerpo",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «nevera», cómic de la nevera por capítulos (serie G); piel de dibujos de la familia reel_explica) · spec n1-cx-20270106-1300-cafeina-limite-efsa-rinon",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "nevera",
+    "formato_visual_nombre": "cómic de la nevera por capítulos (serie G)",
+    "spec_id": "n1-cx-20270106-1300-cafeina-limite-efsa-rinon",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Killer SC et al. (2014); EFSA caffeine topic. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Así funciona el cuerpo",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270104-cxvf-2100-cena-agua-fria-cafe",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-141",
+    "MIT-345",
+    "MIT-344",
+    "VIT-060"
+  ],
+  "titulo": "[CXVF] Cena, agua y café: cuántas clavas hoy.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Cena, agua y café: cuántas clavas hoy."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Cenar tarde siempre hace subir más peso.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no cambió la pérdida de peso",
+      "dato": "mismas calorías"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Beber agua fría gasta muchas calorías.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "unos 100 kJ en total",
+      "dato": "500 ml"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El café quema calorías por sí solo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "subió el gasto energético en reposo",
+      "dato": "un 3-4 % un rato"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El fósforo contribuye al mantenimiento de los huesos en condiciones normales.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de fósforo. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el fósforo?",
+      "vit": "VIT-060"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien bebe agua con hielo para quemar grasa.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, cuánta fibra lleva la verdura congelada."
+    }
+  ],
+  "pie_instagram": "Cena, agua y café: cuántas clavas hoy.\n\nCenar tarde siempre hace subir más peso. Falso: no cambió la pérdida de peso (mismas calorías).\nBeber agua fría gasta muchas calorías. Falso: unos 100 kJ en total (500 ml).\nEl café quema calorías por sí solo. Falso: subió el gasto energético en reposo (un 3-4 % un rato).\n\nY para qué sirve: El fósforo contribuye al mantenimiento de los huesos en condiciones normales. Es una declaración autorizada en la UE para alimentos que son fuente de fósforo; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien bebe agua con hielo para quemar grasa.\nMás tarde, cuánta fibra lleva la verdura congelada.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#mitos #cafe #fosforo #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el videojuego de plataformas (BE), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Cena, agua y café: cuántas clavas hoy. I. Cenar tarde siempre hace subir más peso. Sello: Falso. La prueba: no cambió la pérdida de peso (Cenar tarde), mismas calorías. Un salero se queda con la boca abierta. II. Beber agua fría gasta muchas calorías. Sello: Falso. La prueba: unos 100 kJ en total (Agua fría), 500 ml. Un vaso de leche se queda con la boca abierta. III. El café quema calorías por sí solo. Sello: Falso. La prueba: subió el gasto energético en reposo (Cafeína y gasto), un 3-4 % un rato. Un vaso de leche se queda con la boca abierta. ¿Para qué sirve el fósforo? Fósforo: El fósforo contribuye al mantenimiento de los huesos en condiciones normales. Cierre: Oli saluda y dice «Mándaselo a quien bebe agua con hielo para quemar grasa». Una ráfaga dice «¡Continuará!». Más tarde, cuánta fibra lleva la verdura congelada."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-04",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el videojuego de plataformas (BE), quiz de ideas) · spec n1-lx-20270104-2100-cena-agua-fria-cafe · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270104-2100-cena-agua-fria-cafe",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "juego",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Ruddick-Collins LC et al. Cell Metab 2022; Madjd A et al. Br J Nutr 2021; Young IE et al.…; Boschmann M et al. Water-induced thermogenesis. J Clin Endocrinol Metab 2003; Brown CM, Dulloo AG, Montani JP. Water-induced thermogenesis reconsidered. J Clin…. Y 3 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

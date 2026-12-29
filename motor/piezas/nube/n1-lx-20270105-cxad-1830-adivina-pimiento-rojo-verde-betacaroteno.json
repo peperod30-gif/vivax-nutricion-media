@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270105-cxad-1830-adivina-pimiento-rojo-verde-betacaroteno",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1563",
+    "CUR-1568"
+  ],
+  "titulo": "[CXAD] ¿Cuántas veces más betacaroteno trae el pimiento rojo?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Cuántas veces {más betacaroteno} trae el pimiento rojo?",
+      "opciones": [
+        "Igual que el verde",
+        "El doble",
+        "Casi ocho veces"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Casi ocho veces",
+      "cifra": "7,8",
+      "texto": "1.624 µg frente a 208 µg",
+      "unidad": "veces"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Pero el verde más inmaduro trae más polifenoles, luteína y zeaxantina.",
+      "fuente": "Datos de composición del USDA y CSIC de Murcia por 100 g crudos.",
+      "titulo": "¿El pimiento verde y el rojo son distintos?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo compra un color de pimiento de siempre.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, cuánto folato esconde el cacahuete."
+    }
+  ],
+  "pie_instagram": "¿Cuántas veces más betacaroteno trae el pimiento rojo?\n\nLas tres respuestas: A) Igual que el verde, B) El doble, C) Casi ocho veces.\nLa respuesta es la C: casi ocho veces, 7,8 veces 1.624 µg frente a 208 µg.\nVeredicto: ¡Realidad! Pero el verde más inmaduro trae más polifenoles, luteína y zeaxantina.\n\nY el dato final: Al madurar desaparece la clorofila y el fruto fabrica carotenoides, pero el verde aporta otros compuestos. Datos de composición del USDA y CSIC de Murcia por 100 g crudos.\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo compra un color de pimiento de siempre.\nDespués, cuánto folato esconde el cacahuete.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#pimiento #vitaminaa #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. ¿Cuántas veces más betacaroteno trae el pimiento rojo? Las tres respuestas: A, Igual que el verde, B, El doble, C, Casi ocho veces. La mecánica descubre la respuesta: Casi ocho veces. La cifra: 7,8 veces 1.624 µg frente a 208 µg. ¿El pimiento verde y el rojo son distintos? Sello: ¡REALIDAD! Pero el verde más inmaduro trae más polifenoles, luteína y zeaxantina. Cierre: Oli saluda y dice «Mándaselo a quien solo compra un color de pimiento de siempre». Una ráfaga dice «¡Continuará!». Después, cuánto folato esconde el cacahuete."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-05",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20270105-1830-adivina-pimiento-rojo-verde-betacaroteno",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270105-1830-adivina-pimiento-rojo-verde-betacaroteno",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: USDA SR Legacy; Marín A et al. (2004), CSIC Murcia. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

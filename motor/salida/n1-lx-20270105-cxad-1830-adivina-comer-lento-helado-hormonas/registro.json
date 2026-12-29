@@ -1,0 +1,1462 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 22.24,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.97,
+ "pixel": "yuv420p",
+ "tamano_mb": 6.57,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -2.0,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.3,
+ "n_cambios_visuales": 492,
+ "bucle_dif_ultimo_primero": 64.34,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Comer",
+   "contando": false,
+   "r": [
+    94,
+    270,
+    317,
+    395
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    335,
+    267,
+    407,
+    389
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "mismo",
+   "contando": false,
+   "r": [
+    426,
+    261,
+    654,
+    387
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "helado",
+   "contando": false,
+   "r": [
+    672,
+    255,
+    911,
+    381
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    95,
+    353,
+    176,
+    475
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "30 min",
+   "contando": false,
+   "r": [
+    197,
+    357,
+    400,
+    464
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "vs",
+   "contando": false,
+   "r": [
+    421,
+    345,
+    503,
+    467
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "5 min,",
+   "contando": false,
+   "r": [
+    522,
+    340,
+    734,
+    465
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿qué",
+   "contando": false,
+   "r": [
+    752,
+    335,
+    914,
+    459
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "subió?",
+   "contando": false,
+   "r": [
+    393,
+    424,
+    620,
+    549
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "La grelina",
+   "contando": false,
+   "r": [
+    313,
+    721,
+    621,
+    825
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "PYY y GLP-1",
+   "contando": false,
+   "r": [
+    313,
+    880,
+    672,
+    984
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Nada cambió",
+   "contando": false,
+   "r": [
+    313,
+    1048,
+    714,
+    1150
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "Comer",
+   "contando": false,
+   "r": [
+    94,
+    270,
+    317,
+    395
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    335,
+    267,
+    407,
+    389
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "mismo",
+   "contando": false,
+   "r": [
+    426,
+    261,
+    654,
+    387
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "helado",
+   "contando": false,
+   "r": [
+    672,
+    255,
+    911,
+    381
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    95,
+    353,
+    176,
+    475
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "30 min",
+   "contando": false,
+   "r": [
+    197,
+    357,
+    400,
+    464
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "vs",
+   "contando": false,
+   "r": [
+    421,
+    345,
+    503,
+    467
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "5 min,",
+   "contando": false,
+   "r": [
+    522,
+    340,
+    734,
+    465
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "¿qué",
+   "contando": false,
+   "r": [
+    752,
+    335,
+    914,
+    459
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "subió?",
+   "contando": false,
+   "r": [
+    393,
+    424,
+    620,
+    549
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "La grelina",
+   "contando": false,
+   "r": [
+    313,
+    721,
+    621,
+    825
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "PYY y GLP-1",
+   "contando": false,
+   "r": [
+    313,
+    880,
+    672,
+    984
+   ]
+  },
+  {
+   "t": 7.367,
+   "texto": "Nada cambió",
+   "contando": false,
+   "r": [
+    313,
+    1048,
+    714,
+    1150
+   ]
+  },
+  {
+   "t": 10.533,
+   "texto": "PYY y GLP-1",
+   "contando": false,
+   "r": [
+    313,
+    880,
+    672,
+    984
+   ]
+  },
+  {
+   "t": 10.533,
+   "texto": "30",
+   "contando": false,
+   "r": [
+    588,
+    264,
+    736,
+    478
+   ]
+  },
+  {
+   "t": 10.533,
+   "texto": "min",
+   "contando": false,
+   "r": [
+    732,
+    354,
+    817,
+    434
+   ]
+  },
+  {
+   "t": 10.533,
+   "texto": "más hormonas de saciedad",
+   "contando": false,
+   "r": [
+    588,
+    471,
+    844,
+    569
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "¿Por qué importa el ritmo al comer?",
+   "contando": false,
+   "r": [
+    169,
+    264,
+    839,
+    468
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    147,
+    839,
+    221,
+    935
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "grelina",
+   "contando": false,
+   "r": [
+    235,
+    835,
+    444,
+    933
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "no",
+   "contando": false,
+   "r": [
+    459,
+    833,
+    533,
+    929
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "cambió,",
+   "contando": false,
+   "r": [
+    547,
+    829,
+    784,
+    928
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "pero",
+   "contando": false,
+   "r": [
+    149,
+    923,
+    285,
+    1020
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "PYY",
+   "contando": false,
+   "r": [
+    300,
+    920,
+    416,
+    1017
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    431,
+    920,
+    468,
+    1015
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "GLP-1",
+   "contando": false,
+   "r": [
+    482,
+    916,
+    646,
+    1014
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "subieron",
+   "contando": false,
+   "r": [
+    660,
+    912,
+    922,
+    1011
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    150,
+    1009,
+    224,
+    1105
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "las",
+   "contando": false,
+   "r": [
+    239,
+    1007,
+    329,
+    1104
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    344,
+    1005,
+    466,
+    1102
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "horas",
+   "contando": false,
+   "r": [
+    480,
+    1002,
+    652,
+    1100
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    666,
+    1001,
+    703,
+    1096
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "media.",
+   "contando": false,
+   "r": [
+    718,
+    997,
+    920,
+    1095
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "Datos en diecisiete adultos con 300 ml de helado. No es una garantía personal.",
+   "contando": false,
+   "r": [
+    153,
+    1154,
+    837,
+    1239
+   ]
+  },
+  {
+   "t": 16.767,
+   "texto": "¡REALIDAD!",
+   "contando": false,
+   "r": [
+    293,
+    484,
+    787,
+    726
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    165,
+    961,
+    405,
+    1026
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    416,
+    961,
+    445,
+    1026
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    456,
+    961,
+    575,
+    1026
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "se",
+   "contando": false,
+   "r": [
+    150,
+    1017,
+    200,
+    1082
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "termina",
+   "contando": false,
+   "r": [
+    211,
+    1017,
+    390,
+    1082
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    401,
+    1017,
+    450,
+    1082
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "plato",
+   "contando": false,
+   "r": [
+    462,
+    1017,
+    590,
+    1082
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    185,
+    1073,
+    238,
+    1138
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    250,
+    1073,
+    353,
+    1138
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "minutos.",
+   "contando": false,
+   "r": [
+    364,
+    1073,
+    555,
+    1138
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "Más",
+   "contando": false,
+   "r": [
+    130,
+    674,
+    202,
+    731
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "tarde,",
+   "contando": false,
+   "r": [
+    209,
+    669,
+    330,
+    729
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "para",
+   "contando": false,
+   "r": [
+    338,
+    666,
+    430,
+    724
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "qué",
+   "contando": false,
+   "r": [
+    437,
+    663,
+    504,
+    721
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "sirve",
+   "contando": false,
+   "r": [
+    511,
+    660,
+    612,
+    718
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    619,
+    658,
+    665,
+    714
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    285,
+    715,
+    450,
+    776
+   ]
+  },
+  {
+   "t": 21.167,
+   "texto": "B6.",
+   "contando": false,
+   "r": [
+    457,
+    709,
+    514,
+    767
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    165,
+    961,
+    405,
+    1026
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    416,
+    961,
+    445,
+    1026
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    456,
+    961,
+    575,
+    1026
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "se",
+   "contando": false,
+   "r": [
+    150,
+    1017,
+    200,
+    1082
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "termina",
+   "contando": false,
+   "r": [
+    211,
+    1017,
+    390,
+    1082
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    401,
+    1017,
+    450,
+    1082
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "plato",
+   "contando": false,
+   "r": [
+    462,
+    1017,
+    590,
+    1082
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    185,
+    1073,
+    238,
+    1138
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    250,
+    1073,
+    353,
+    1138
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "minutos.",
+   "contando": false,
+   "r": [
+    364,
+    1073,
+    555,
+    1138
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "Más",
+   "contando": false,
+   "r": [
+    130,
+    674,
+    202,
+    731
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "tarde,",
+   "contando": false,
+   "r": [
+    209,
+    669,
+    330,
+    729
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "para",
+   "contando": false,
+   "r": [
+    338,
+    666,
+    430,
+    724
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "qué",
+   "contando": false,
+   "r": [
+    437,
+    663,
+    504,
+    721
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "sirve",
+   "contando": false,
+   "r": [
+    511,
+    660,
+    612,
+    718
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    619,
+    658,
+    665,
+    714
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    285,
+    715,
+    450,
+    776
+   ]
+  },
+  {
+   "t": 22.167,
+   "texto": "B6.",
+   "contando": false,
+   "r": [
+    457,
+    713,
+    514,
+    770
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  7.367,
+  10.533,
+  16.767,
+  21.167,
+  22.167
+ ],
+ "sonido": {
+  "lufs": -16.02,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 6.72,
+  "tiempo_reduccion_mas_1db_pct": 0.31,
+  "efectos_por_tipo": {
+   "pum": 4,
+   "boing": 7,
+   "pop": 6,
+   "tic": 15,
+   "subida": 2,
+   "tac": 1,
+   "golpe": 3,
+   "ding": 4,
+   "contador": 7,
+   "zas": 1,
+   "sello": 1,
+   "whoosh": 2,
+   "plop": 2
+  },
+  "descartados": 0,
+  "duracion_s": 22.179,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 296,
+   "texto": "Comer el mismo helado en treinta minutos o cinco, ¿qué subió? ¿Subió la grelina? ¿Las hormonas de saciedad? ¿No cambió nada? ¡Subieron las hormonas de saciedad! ¡Realidad! La grelina siguió igual, pero las señales de saciedad subieron mucho. Mándaselo a quien se termina el plato en tres minutos.",
+   "duracion_voz_s": 19.97,
+   "lineas": [
+    {
+     "id": "g",
+     "texto": "Comer el mismo helado en treinta minutos o cinco, ¿qué subió?",
+     "t0": 0.0213,
+     "t1": 3.3213
+    },
+    {
+     "id": "o0",
+     "texto": "¿Subió la grelina?",
+     "t0": 3.8413,
+     "t1": 4.8013
+    },
+    {
+     "id": "o1",
+     "texto": "¿Las hormonas de saciedad?",
+     "t0": 5.2613,
+     "t1": 6.3813
+    },
+    {
+     "id": "o2",
+     "texto": "¿No cambió nada?",
+     "t0": 6.7613,
+     "t1": 7.4013
+    },
+    {
+     "id": "r",
+     "texto": "¡Subieron las hormonas de saciedad!",
+     "t0": 9.3213,
+     "t1": 11.0413
+    },
+    {
+     "id": "v",
+     "texto": "¡Realidad!",
+     "t0": 11.8263,
+     "t1": 12.3863
+    },
+    {
+     "id": "e",
+     "texto": "La grelina siguió igual, pero las señales de saciedad subieron mucho.",
+     "t0": 12.8663,
+     "t1": 16.7063
+    },
+    {
+     "id": "f",
+     "texto": "Mándaselo a quien se termina el plato en tres minutos.",
+     "t0": 17.4013,
+     "t1": 19.7713
+    }
+   ]
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.0,
+   "limitador_max_db": 0.48
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 3.356,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 3.841,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 4.551,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 5.261,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 6.011,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.761,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 7.521,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.606,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.702,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.811,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.821,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.933,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.072,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.161,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.228,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.405,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.501,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.605,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.831,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.841,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.861,
+   "tipo": "subida",
+   "intensidad": 0.3
+  },
+  {
+   "t": 9.181,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 9.241,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 9.261,
+   "tipo": "golpe",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.261,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 9.321,
+   "tipo": "ding",
+   "intensidad": 0.55
+  },
+  {
+   "t": 9.451,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.451,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.501,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.601,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.701,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.801,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.901,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.001,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.101,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.183,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.201,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.784,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 11.386,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 11.506,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 11.786,
+   "tipo": "sello",
+   "intensidad": 0.8
+  },
+  {
+   "t": 11.806,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 11.866,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 12.386,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 16.681,
+   "tipo": "ding",
+   "intensidad": 0.3
+  },
+  {
+   "t": 16.981,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 17.281,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 17.481,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 19.571,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 19.871,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 20.171,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 20.331,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 20.421,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 21.601,
+   "tipo": "boing",
+   "intensidad": 0.22
+  }
+ ],
+ "fotogramas": 666,
+ "tiempo_render_s": 76.9,
+ "tiempos_s": {
+  "preparar": 2.44,
+  "dibujar_y_codificar": 70.8
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_adivina_comic",
+ "familia": "reel_adivina",
+ "variante": "maquina",
+ "sistema": "vivax-comic-1",
+ "limpio": true,
+ "muestras": [
+  {
+   "t": 0.0,
+   "que": "fotograma 0: pregunta y respuestas"
+  },
+  {
+   "t": 3.9667,
+   "que": "respuesta A"
+  },
+  {
+   "t": 5.3667,
+   "que": "respuesta B"
+  },
+  {
+   "t": 6.8667,
+   "que": "respuesta C"
+  },
+  {
+   "t": 8.4,
+   "que": "suspense"
+  },
+  {
+   "t": 9.1667,
+   "que": "a punto"
+  },
+  {
+   "t": 9.5667,
+   "que": "¡revelación!"
+  },
+  {
+   "t": 10.5333,
+   "que": "la cifra"
+  },
+  {
+   "t": 12.0667,
+   "que": "¡sello!"
+  },
+  {
+   "t": 16.7667,
+   "que": "explicación"
+  },
+  {
+   "t": 18.3667,
+   "que": "cierre"
+  },
+  {
+   "t": 20.1667,
+   "que": "¡Continuará!"
+  },
+  {
+   "t": 22.1667,
+   "que": "último fotograma"
+  }
+ ],
+ "reparto_personajes": {
+  "prota": "terron",
+  "bueno": ""
+ },
+ "linea_de_tiempo": {
+  "dur": 22.2,
+  "cortes": [
+   0.0,
+   11.386,
+   16.981
+  ],
+  "opc": [
+   {
+    "t0": 3.841,
+    "t1": 4.801
+   },
+   {
+    "t0": 5.261,
+    "t1": 6.381
+   },
+   {
+    "t0": 6.761,
+    "t1": 7.401
+   }
+  ],
+  "t_s0": 7.521,
+  "t_rev": 9.281,
+  "t_cv": 11.386,
+  "t_sello": 11.806,
+  "t_frase": 16.772,
+  "f_in": 16.981,
+  "fin_voz": 19.771,
+  "t_ono": 19.871,
+  "t_anz": 20.171,
+  "avisos": []
+ },
+ "avisos_plantilla": [
+  "fecha 2027-01-05 fuera del calendario (5-nov a 31-dic)",
+  "el gancho tiene 12 palabras (máximo 9)",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: CUR-1101, CUR-1103",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #saciedad #digestion #curiosidades #nutricion»",
+  "controles: [texto IA (pie)] TX-CNT-06: Más de una pregunta en el pie. Dos preguntas suelen ser gancho al principio y cierre al final. Sale en: « una garantía personal.  ¿Cuál habías dicho tú? Mán»"
+ ]
+}

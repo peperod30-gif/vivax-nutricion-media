@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270107-cxvf-2100-ayuno-tarde-pan-tostado",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-366",
+    "MIT-203",
+    "MIT-383",
+    "VIT-033"
+  ],
+  "titulo": "[CXVF] Cena, pan tostado y margarina: ¿qué es real?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Cena, pan tostado y margarina: ¿qué es real?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Comer de siete a tres perdió dos kilos más.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "dio 2,3 kg más de pérdida",
+      "dato": "14 semanas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Tostar el pan le quita la mitad de las calorías.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "64 kcal (USDA)",
+      "dato": "frente a 67"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La margarina siempre lleva menos grasa que mantequilla.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "al menos un 80 % y menos de un 90 %",
+      "dato": "igual mínimo"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El ácido pantoténico contribuye al rendimiento intelectual normal.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de ácido pantoténico. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la vitamina B5?",
+      "vit": "VIT-033"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien tuesta el pan pensando que pierde calorías.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, por qué la fecha de caducidad y consumo preferente difieren."
+    }
+  ],
+  "pie_instagram": "Cena, pan tostado y margarina: ¿qué es real?\n\nComer de siete a tres perdió dos kilos más. Verdadero: dio 2,3 kg más de pérdida (14 semanas).\nTostar el pan le quita la mitad de las calorías. Falso: 64 kcal (USDA) (frente a 67).\nLa margarina siempre lleva menos grasa que mantequilla. Falso: al menos un 80 % y menos de un 90 % (igual mínimo).\n\nY para qué sirve: El ácido pantoténico contribuye al rendimiento intelectual normal. Es una declaración autorizada en la UE para alimentos que son fuente de ácido pantoténico; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien tuesta el pan pensando que pierde calorías.\nLuego, por qué la fecha de caducidad y consumo preferente difieren.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#pantostado #margarina #vitaminab5 #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el meme de ojos (AS), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Cena, pan tostado y margarina: ¿qué es real? I. Comer de siete a tres perdió dos kilos más. Sello: Verdadero. La prueba: dio 2,3 kg más de pérdida (Ventana temprana), 14 semanas. Un huevo lo celebra. II. Tostar el pan le quita la mitad de las calorías. Sello: Falso. La prueba: 64 kcal (USDA) (Pan tostado), frente a 67. Una rebanada de pan se queda con la boca abierta. III. La margarina siempre lleva menos grasa que mantequilla. Sello: Falso. La prueba: al menos un 80 % y menos de un 90 % (Margarina UE), igual mínimo. Una gota de aceite se queda con la boca abierta. ¿Para qué sirve la vitamina B5? Vitamina B5: El ácido pantoténico contribuye al rendimiento intelectual normal. Cierre: Oli saluda y dice «Mándaselo a quien tuesta el pan pensando que pierde calorías». Una ráfaga dice «¡Continuará!». Luego, por qué la fecha de caducidad y consumo preferente difieren."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-07",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el meme de ojos (AS), quiz de ideas) · spec n1-lx-20270107-2100-ayuno-tarde-pan-tostado · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270107-2100-ayuno-tarde-pan-tostado",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "meme",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Jamshed H, Steger FL, Bryan DR, Richman JS, Warriner AH, Hanick CJ, Martin CK, Salvy SJ…; USDA, Nutritive Value of Foods, filas 415, 416, 419 y 420; USDA FoodData Central, SR Legacy. Y 3 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

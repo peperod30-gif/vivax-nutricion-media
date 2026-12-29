@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270105-cxad-1830-adivina-arroz-integral-blanco-calorias",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-245"
+  ],
+  "titulo": "[CXAD] Por 100 g cocidos, ¿qué lleva el arroz integral?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Por 100 g cocidos, ¿qué lleva el arroz {integral}?",
+      "opciones": [
+        "Sesenta kcal",
+        "Ciento veintitrés",
+        "Doscientas kcal"
+      ],
+      "kicker": "A · B · C"
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Ciento veintitrés",
+      "cifra": "123",
+      "texto": "frente a 130 kcal el blanco",
+      "unidad": "kcal"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡MITO!"
+      ],
+      "texto": "Lo que sí cambia mucho es la fibra: 1,6 g frente a 0,4 g por 100 g.",
+      "fuente": "Composición del USDA por 100 g cocidos. No es una recomendación de dietas.",
+      "titulo": "¿El arroz integral baja más calorías?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien sufre comiendo arroz integral solo por calorías.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, tres frases sobre huevo, sal rosa y manzanas."
+    }
+  ],
+  "pie_instagram": "Por 100 g cocidos, ¿qué lleva el arroz integral?\n\nLas tres respuestas: A) Sesenta kcal, B) Ciento veintitrés, C) Doscientas kcal.\nLa respuesta es la B: ciento veintitrés, 123 kcal frente a 130 kcal el blanco.\nVeredicto: ¡Mito! Lo que sí cambia mucho es la fibra: 1,6 g frente a 0,4 g por 100 g.\n\nY el dato final: En pasta también pasa igual: 149 kcal la de grano entero frente a 158 kcal la blanca por 100 g. Composición del USDA por 100 g cocidos. No es una recomendación de dietas.\n\n¿Cuál habías dicho tú?\nMándaselo a quien sufre comiendo arroz integral solo por calorías.\nDespués, tres frases sobre huevo, sal rosa y manzanas.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#arroz #fibra #mitoorealidad #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora. Por 100 g cocidos, ¿qué lleva el arroz integral? Las tres respuestas: A, Sesenta kcal, B, Ciento veintitrés, C, Doscientas kcal. La mecánica descubre la respuesta: Ciento veintitrés. La cifra: 123 kcal frente a 130 kcal el blanco. ¿El arroz integral baja más calorías? Sello: ¡MITO! Lo que sí cambia mucho es la fibra: 1,6 g frente a 0,4 g por 100 g. Cierre: Oli saluda y dice «Mándaselo a quien sufre comiendo arroz integral solo por calorías». Una ráfaga dice «¡Continuará!». Después, tres frases sobre huevo, sal rosa y manzanas."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-05",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la ruleta (BC), limpio) · spec n1-lux-20270105-1830-adivina-arroz-integral-blanco-calorias",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270105-1830-adivina-arroz-integral-blanco-calorias",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "mito",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA FoodData Central SR Legacy. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

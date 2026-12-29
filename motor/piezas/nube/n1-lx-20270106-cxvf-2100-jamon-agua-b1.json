@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270106-cxvf-2100-jamon-agua-b1",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1702",
+    "CUR-1706",
+    "MIT-181",
+    "VIT-064"
+  ],
+  "titulo": "[CXVF] Jamón, aceite y agua: tres frases clave.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Jamón, aceite y agua: tres frases clave."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La grasa de la bellota es sobre todo ácido oleico.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "más de la mitad de sus ácidos grasos",
+      "dato": "como el aceite"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El tocino de jamón de bellota lleva menos saturada que aceite.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "tiene más del doble de grasa saturada",
+      "dato": "en proporción"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El aceite de oliva no vale para freír porque se rompe antes.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "aguantaron de 24 a 27 horas",
+      "dato": "frente a 15"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El manganeso contribuye a la formación normal del tejido conectivo.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de manganeso. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el manganeso?",
+      "vit": "VIT-064"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien presume de grasa de jamón igual que aceite.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Mañana seguimos con ayuno, vitaminas y trucos."
+    }
+  ],
+  "pie_instagram": "Jamón, aceite y agua: tres frases clave.\n\nLa grasa de la bellota es sobre todo ácido oleico. Verdadero: más de la mitad de sus ácidos grasos (como el aceite).\nEl tocino de jamón de bellota lleva menos saturada que aceite. Falso: tiene más del doble de grasa saturada (en proporción).\nEl aceite de oliva no vale para freír porque se rompe antes. Falso: aguantaron de 24 a 27 horas (frente a 15).\n\nY para qué sirve: El manganeso contribuye a la formación normal del tejido conectivo. Es una declaración autorizada en la UE para alimentos que son fuente de manganeso; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien presume de grasa de jamón igual que aceite.\nMañana seguimos con ayuno, vitaminas y trucos.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#jamon #aceitedeoliva #manganeso #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Jamón, aceite y agua: tres frases clave. I. La grasa de la bellota es sobre todo ácido oleico. Sello: Verdadero. La prueba: más de la mitad de sus ácidos grasos (Bellota y oleico), como el aceite. Un salero lo celebra. II. El tocino de jamón de bellota lleva menos saturada que aceite. Sello: Falso. La prueba: tiene más del doble de grasa saturada (Tocino vs aceite), en proporción. Una gota de aceite se queda con la boca abierta. III. El aceite de oliva no vale para freír porque se rompe antes. Sello: Falso. La prueba: aguantaron de 24 a 27 horas (Virgen extra), frente a 15. Una rebanada de pan se queda con la boca abierta. ¿Para qué sirve el manganeso? Manganeso: El manganeso contribuye a la formación normal del tejido conectivo. Cierre: Oli saluda y dice «Mándaselo a quien presume de grasa de jamón igual que aceite». Una ráfaga dice «¡Continuará!». Mañana seguimos con ayuno, vitaminas y trucos."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-06",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el rasca (BD), quiz de ideas) · spec n1-lx-20270106-2100-jamon-agua-b1 · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270106-2100-jamon-agua-b1",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Cantos E, Espín JC, López-Bote C, et al. J Agric Food Chem, 2003; Akcan T, Gökçe R, Asensio M, et al. J Food Sci Technol, 2017; González-Domínguez R et al. Foods, 2020. Y 5 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

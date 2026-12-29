@@ -1,13 +1,13 @@
 {
  "esquema": "slides-1",
  "version": "fx",
- "duracion_s": 21.84,
+ "duracion_s": 21.58,
  "ancho": 1080,
  "alto": 1920,
  "codec": "h264",
  "fps": 29.97,
  "pixel": "yuv420p",
- "tamano_mb": 8.09,
+ "tamano_mb": 8.08,
  "tiene_audio": true,
  "audio_codec": "aac",
  "audio_en_silencio": false,
@@ -15,9 +15,9 @@
  "pico_dbtp": -2.0,
  "listas_de_edicion": [],
  "moov_antes_de_mdat": true,
- "hueco_max_s": 0.567,
+ "hueco_max_s": 0.966,
  "n_cambios_visuales": 408,
- "bucle_dif_ultimo_primero": 33.08,
+ "bucle_dif_ultimo_primero": 32.46,
  "zona_segura": [
   60,
   250,
@@ -38,68 +38,57 @@
   },
   {
    "t": 0.0,
-   "texto": "Para",
+   "texto": "Vitamina",
    "contando": false,
    "r": [
     261,
-    498,
-    492,
+    494,
+    686,
     672
    ]
   },
   {
    "t": 0.0,
-   "texto": "qué",
+   "texto": "C",
    "contando": false,
    "r": [
-    518,
-    494,
-    686,
-    667
+    712,
+    492,
+    772,
+    663
    ]
   },
   {
    "t": 0.0,
-   "texto": "sirve",
+   "texto": "y",
    "contando": false,
    "r": [
     264,
-    608,
-    513,
+    612,
+    320,
     782
    ]
   },
   {
    "t": 0.0,
-   "texto": "la",
+   "texto": "el",
    "contando": false,
    "r": [
-    539,
-    605,
-    648,
-    776
+    347,
+    609,
+    447,
+    780
    ]
   },
   {
    "t": 0.0,
-   "texto": "vitamina",
+   "texto": "resfriado",
    "contando": false,
    "r": [
     270,
-    728,
-    733,
-    895
-   ]
-  },
-  {
-   "t": 0.0,
-   "texto": "K",
-   "contando": false,
-   "r": [
-    763,
     726,
-    823,
-    896
+    793,
+    895
    ]
   },
   {
@@ -114,7 +103,7 @@
    ]
   },
   {
-   "t": 4.867,
+   "t": 4.733,
    "texto": "Vitaminas por dentro",
    "contando": false,
    "r": [
@@ -125,18 +114,18 @@
    ]
   },
   {
-   "t": 4.867,
-   "texto": "Perejil a lo loco",
+   "t": 4.733,
+   "texto": "11 306 personas",
    "contando": false,
    "r": [
-    462,
+    502,
     532,
-    838,
+    798,
     702
    ]
   },
   {
-   "t": 4.867,
+   "t": 4.733,
    "texto": "I",
    "contando": false,
    "r": [
@@ -147,40 +136,29 @@
    ]
   },
   {
-   "t": 4.867,
-   "texto": "1640",
+   "t": 4.733,
+   "texto": "11",
    "contando": false,
    "r": [
-    685,
-    864,
-    871,
-    1028
+    755,
+    872,
+    832,
+    1024
    ]
   },
   {
-   "t": 4.867,
-   "texto": "µg",
+   "t": 4.733,
+   "texto": "306 personas",
    "contando": false,
    "r": [
-    861,
-    961,
-    895,
-    1006
+    722,
+    1022,
+    846,
+    1061
    ]
   },
   {
-   "t": 4.867,
-   "texto": "por cada 100 g frescos",
-   "contando": false,
-   "r": [
-    679,
-    1017,
-    889,
-    1065
-   ]
-  },
-  {
-   "t": 4.867,
+   "t": 4.733,
    "texto": "¡TACHÁN!",
    "contando": false,
    "r": [
@@ -191,832 +169,73 @@
    ]
   },
   {
-   "t": 4.867,
-   "texto": "seiscientos",
+   "t": 4.733,
+   "texto": "En",
    "contando": false,
    "r": [
-    197,
-    1331,
-    551,
-    1419
+    270,
+    1302,
+    335,
+    1380
    ]
   },
   {
-   "t": 4.867,
-   "texto": "cuarenta",
+   "t": 4.733,
+   "texto": "más",
    "contando": false,
    "r": [
-    573,
-    1331,
-    863,
-    1419
+    355,
+    1302,
+    456,
+    1380
    ]
   },
   {
-   "t": 6.033,
-   "texto": "Vitaminas por dentro",
+   "t": 4.733,
+   "texto": "de",
    "contando": false,
    "r": [
-    299,
-    312,
+    476,
+    1302,
+    538,
+    1380
+   ]
+  },
+  {
+   "t": 4.733,
+   "texto": "once",
+   "contando": false,
+   "r": [
+    558,
+    1302,
     686,
-    375
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "Perejil a lo loco",
-   "contando": false,
-   "r": [
-    462,
-    532,
-    838,
-    702
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "I",
-   "contando": false,
-   "r": [
-    347,
-    437,
-    363,
-    517
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "1640",
-   "contando": false,
-   "r": [
-    685,
-    864,
-    871,
-    1028
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "µg",
-   "contando": false,
-   "r": [
-    861,
-    961,
-    895,
-    1006
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "por cada 100 g frescos",
-   "contando": false,
-   "r": [
-    679,
-    1017,
-    889,
-    1065
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "¡TACHÁN!",
-   "contando": false,
-   "r": [
-    315,
-    811,
-    585,
-    968
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "microgramos",
-   "contando": false,
-   "r": [
-    231,
-    1302,
-    580,
     1380
    ]
   },
   {
-   "t": 6.033,
-   "texto": "por",
+   "t": 4.733,
+   "texto": "mil",
    "contando": false,
    "r": [
-    600,
+    707,
     1302,
-    697,
+    790,
     1380
    ]
   },
   {
-   "t": 6.033,
-   "texto": "cien",
+   "t": 4.733,
+   "texto": "personas,",
    "contando": false,
    "r": [
-    717,
-    1302,
-    829,
-    1380
-   ]
-  },
-  {
-   "t": 6.033,
-   "texto": "gramos.",
-   "contando": false,
-   "r": [
-    422,
+    394,
     1371,
-    638,
-    1448
-   ]
-  },
-  {
-   "t": 7.533,
-   "texto": "Vitaminas por dentro",
-   "contando": false,
-   "r": [
-    299,
-    312,
-    686,
-    375
-   ]
-  },
-  {
-   "t": 7.533,
-   "texto": "Espinaca y acelga",
-   "contando": false,
-   "r": [
-    483,
-    532,
-    817,
-    702
-   ]
-  },
-  {
-   "t": 7.533,
-   "texto": "II",
-   "contando": false,
-   "r": [
-    342,
-    437,
-    368,
-    517
-   ]
-  },
-  {
-   "t": 7.533,
-   "texto": "También",
-   "contando": false,
-   "r": [
-    211,
-    1327,
-    474,
-    1423
-   ]
-  },
-  {
-   "t": 7.533,
-   "texto": "abunda",
-   "contando": false,
-   "r": [
-    499,
-    1327,
-    745,
-    1423
-   ]
-  },
-  {
-   "t": 7.533,
-   "texto": "en",
-   "contando": false,
-   "r": [
-    775,
-    1334,
-    844,
-    1418
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "Vitaminas por dentro",
-   "contando": false,
-   "r": [
-    299,
-    312,
-    686,
-    375
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "Espinaca y acelga",
-   "contando": false,
-   "r": [
-    483,
-    532,
-    817,
-    702
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "II",
-   "contando": false,
-   "r": [
-    342,
-    437,
-    368,
-    517
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "830",
-   "contando": false,
-   "r": [
-    701,
-    855,
-    857,
-    1014
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "µg",
-   "contando": false,
-   "r": [
-    847,
-    948,
-    881,
-    993
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "y espinacas crudas 483 µg",
-   "contando": false,
-   "r": [
-    695,
-    1007,
-    875,
-    1069
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "¡HALA!",
-   "contando": false,
-   "r": [
-    354,
-    816,
-    546,
-    963
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "acelgas",
-   "contando": false,
-   "r": [
-    199,
-    1330,
-    448,
-    1419
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "y",
-   "contando": false,
-   "r": [
-    471,
-    1330,
-    510,
-    1419
-   ]
-  },
-  {
-   "t": 8.633,
-   "texto": "espinacas.",
-   "contando": false,
-   "r": [
-    533,
-    1330,
-    861,
-    1419
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "Vitaminas por dentro",
-   "contando": false,
-   "r": [
-    299,
-    312,
-    686,
-    375
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "Aviso con warfarina",
-   "contando": false,
-   "r": [
-    484,
-    532,
-    816,
-    702
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "III",
-   "contando": false,
-   "r": [
-    336,
-    436,
-    374,
-    518
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "¡OJO!",
-   "contando": false,
-   "r": [
-    701,
-    904,
-    889,
-    1045
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "mucha",
-   "contando": false,
-   "r": [
-    225,
-    1327,
-    432,
-    1423
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "hoja",
-   "contando": false,
-   "r": [
-    457,
-    1327,
-    616,
-    1423
-   ]
-  },
-  {
-   "t": 10.833,
-   "texto": "verde",
-   "contando": false,
-   "r": [
-    641,
-    1327,
-    835,
-    1423
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "Vitaminas por dentro",
-   "contando": false,
-   "r": [
-    299,
-    312,
-    686,
-    375
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "Aviso con warfarina",
-   "contando": false,
-   "r": [
-    484,
-    532,
-    816,
-    702
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "III",
-   "contando": false,
-   "r": [
-    336,
-    436,
-    374,
-    518
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "¡OJO!",
-   "contando": false,
-   "r": [
-    701,
-    904,
-    889,
-    1045
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "afecta",
-   "contando": false,
-   "r": [
-    198,
-    1336,
-    389,
-    1415
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "a",
-   "contando": false,
-   "r": [
-    410,
-    1336,
-    445,
-    1415
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "la",
-   "contando": false,
-   "r": [
-    466,
-    1336,
-    532,
-    1415
-   ]
-  },
-  {
-   "t": 11.967,
-   "texto": "warfarina.",
-   "contando": false,
-   "r": [
-    552,
-    1336,
-    862,
-    1415
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "Vitaminas por dentro",
-   "contando": false,
-   "r": [
-    299,
-    312,
-    686,
-    375
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "Función autorizada",
-   "contando": false,
-   "r": [
-    138,
-    409,
-    867,
-    557
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "La",
-   "contando": false,
-   "r": [
-    307,
-    661,
-    359,
-    729
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "vitamina",
-   "contando": false,
-   "r": [
-    370,
-    658,
-    556,
-    728
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "K",
-   "contando": false,
-   "r": [
-    566,
-    657,
-    596,
-    725
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "contribuye",
-   "contando": false,
-   "r": [
-    606,
-    653,
-    834,
-    724
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "a",
-   "contando": false,
-   "r": [
-    844,
-    652,
-    872,
-    720
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "la",
-   "contando": false,
-   "r": [
-    309,
-    722,
-    348,
-    790
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "coagulación",
-   "contando": false,
-   "r": [
-    359,
-    717,
-    616,
-    789
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "sanguínea",
-   "contando": false,
-   "r": [
-    626,
-    713,
-    843,
-    784
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "normal.",
-   "contando": false,
-   "r": [
-    310,
-    780,
-    472,
-    850
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "Declaración autorizada por la UE (Reglamento 432/2012). Si tomas anticoagulantes, habla con tu médico.",
-   "contando": false,
-   "r": [
-    312,
-    899,
-    863,
-    967
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "Vitamina K",
-   "contando": false,
-   "r": [
-    308,
-    553,
-    465,
-    609
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "coagulación",
-   "contando": false,
-   "r": [
-    210,
-    1302,
-    548,
-    1380
-   ]
-  },
-  {
-   "t": 15.767,
-   "texto": "sanguínea",
-   "contando": false,
-   "r": [
-    569,
-    1302,
-    850,
-    1380
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "Vitaminas por dentro",
-   "contando": false,
-   "r": [
-    299,
-    312,
-    686,
-    375
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "Función autorizada",
-   "contando": false,
-   "r": [
-    138,
-    409,
-    867,
-    557
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "La",
-   "contando": false,
-   "r": [
-    307,
-    661,
-    359,
-    729
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "vitamina",
-   "contando": false,
-   "r": [
-    370,
-    658,
-    556,
-    728
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "K",
-   "contando": false,
-   "r": [
-    566,
-    657,
-    596,
-    725
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "contribuye",
-   "contando": false,
-   "r": [
-    606,
-    653,
-    834,
-    724
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "a",
-   "contando": false,
-   "r": [
-    844,
-    652,
-    872,
-    720
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "la",
-   "contando": false,
-   "r": [
-    309,
-    722,
-    348,
-    790
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "coagulación",
-   "contando": false,
-   "r": [
-    359,
-    717,
-    616,
-    789
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "sanguínea",
-   "contando": false,
-   "r": [
-    626,
-    713,
-    843,
-    784
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "normal.",
-   "contando": false,
-   "r": [
-    310,
-    780,
-    472,
-    850
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "Declaración autorizada por la UE (Reglamento 432/2012). Si tomas anticoagulantes, habla con tu médico.",
-   "contando": false,
-   "r": [
-    312,
-    899,
-    863,
-    967
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "Vitamina K",
-   "contando": false,
-   "r": [
-    308,
-    553,
-    465,
-    609
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "coagulación",
-   "contando": false,
-   "r": [
-    210,
-    1302,
-    548,
-    1380
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "sanguínea",
-   "contando": false,
-   "r": [
-    569,
-    1302,
-    850,
-    1380
-   ]
-  },
-  {
-   "t": 16.1,
-   "texto": "normal.",
-   "contando": false,
-   "r": [
-    421,
-    1371,
-    639,
+    666,
     1449
    ]
   },
   {
-   "t": 21.767,
+   "t": 5.833,
    "texto": "Vitaminas por dentro",
    "contando": false,
    "r": [
@@ -1027,7 +246,942 @@
    ]
   },
   {
-   "t": 21.767,
+   "t": 5.833,
+   "texto": "11 306 personas",
+   "contando": false,
+   "r": [
+    502,
+    532,
+    798,
+    702
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "I",
+   "contando": false,
+   "r": [
+    347,
+    437,
+    363,
+    517
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "11",
+   "contando": false,
+   "r": [
+    755,
+    872,
+    832,
+    1024
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "306 personas",
+   "contando": false,
+   "r": [
+    722,
+    1022,
+    846,
+    1061
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "¡TACHÁN!",
+   "contando": false,
+   "r": [
+    315,
+    811,
+    585,
+    968
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "tomarla",
+   "contando": false,
+   "r": [
+    197,
+    1329,
+    475,
+    1421
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    499,
+    1329,
+    541,
+    1421
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "diario",
+   "contando": false,
+   "r": [
+    565,
+    1329,
+    759,
+    1421
+   ]
+  },
+  {
+   "t": 5.833,
+   "texto": "no",
+   "contando": false,
+   "r": [
+    782,
+    1327,
+    864,
+    1422
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "Vitaminas por dentro",
+   "contando": false,
+   "r": [
+    299,
+    312,
+    686,
+    375
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "11 306 personas",
+   "contando": false,
+   "r": [
+    502,
+    532,
+    798,
+    702
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "I",
+   "contando": false,
+   "r": [
+    347,
+    437,
+    363,
+    517
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "11",
+   "contando": false,
+   "r": [
+    755,
+    872,
+    832,
+    1024
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "306 personas",
+   "contando": false,
+   "r": [
+    722,
+    1022,
+    846,
+    1061
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "¡TACHÁN!",
+   "contando": false,
+   "r": [
+    315,
+    811,
+    585,
+    968
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "evitó",
+   "contando": false,
+   "r": [
+    235,
+    1327,
+    413,
+    1423
+   ]
+  },
+  {
+   "t": 6.533,
+   "texto": "resfriarse,",
+   "contando": false,
+   "r": [
+    438,
+    1327,
+    825,
+    1423
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "Vitaminas por dentro",
+   "contando": false,
+   "r": [
+    299,
+    312,
+    686,
+    375
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "Función autorizada",
+   "contando": false,
+   "r": [
+    138,
+    409,
+    867,
+    557
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    307,
+    661,
+    359,
+    729
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    370,
+    658,
+    556,
+    728
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    566,
+    657,
+    594,
+    725
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "contribuye",
+   "contando": false,
+   "r": [
+    604,
+    653,
+    832,
+    724
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    843,
+    652,
+    882,
+    720
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "funcionamiento",
+   "contando": false,
+   "r": [
+    309,
+    717,
+    640,
+    790
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "normal",
+   "contando": false,
+   "r": [
+    650,
+    714,
+    799,
+    784
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    808,
+    708,
+    875,
+    778
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "sistema",
+   "contando": false,
+   "r": [
+    329,
+    811,
+    460,
+    865
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "Declaración UE (Reglamento 432/2012). Revisión Cochrane con suplementos, no cura el resfriado.",
+   "contando": false,
+   "r": [
+    312,
+    900,
+    855,
+    967
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    342,
+    1302,
+    407,
+    1380
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    427,
+    1302,
+    666,
+    1380
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    686,
+    1302,
+    718,
+    1380
+   ]
+  },
+  {
+   "t": 13.533,
+   "texto": "contribuye",
+   "contando": false,
+   "r": [
+    376,
+    1371,
+    684,
+    1449
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "Vitaminas por dentro",
+   "contando": false,
+   "r": [
+    299,
+    312,
+    686,
+    375
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "Función autorizada",
+   "contando": false,
+   "r": [
+    138,
+    409,
+    867,
+    557
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    307,
+    661,
+    359,
+    729
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    370,
+    658,
+    556,
+    728
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    566,
+    657,
+    594,
+    725
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "contribuye",
+   "contando": false,
+   "r": [
+    604,
+    653,
+    832,
+    724
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    843,
+    652,
+    882,
+    720
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "funcionamiento",
+   "contando": false,
+   "r": [
+    309,
+    717,
+    640,
+    790
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "normal",
+   "contando": false,
+   "r": [
+    650,
+    714,
+    799,
+    784
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    809,
+    713,
+    874,
+    781
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "sistema",
+   "contando": false,
+   "r": [
+    310,
+    780,
+    479,
+    850
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "inmunitario.",
+   "contando": false,
+   "r": [
+    489,
+    775,
+    746,
+    847
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "Declaración UE (Reglamento 432/2012). Revisión Cochrane con suplementos, no cura el resfriado.",
+   "contando": false,
+   "r": [
+    312,
+    900,
+    855,
+    967
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "Vitamina C",
+   "contando": false,
+   "r": [
+    308,
+    553,
+    463,
+    609
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    273,
+    1302,
+    338,
+    1380
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "funcionamiento",
+   "contando": false,
+   "r": [
+    358,
+    1302,
+    787,
+    1380
+   ]
+  },
+  {
+   "t": 14.8,
+   "texto": "normal",
+   "contando": false,
+   "r": [
+    429,
+    1371,
+    631,
+    1449
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "Vitaminas por dentro",
+   "contando": false,
+   "r": [
+    299,
+    312,
+    686,
+    375
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "Función autorizada",
+   "contando": false,
+   "r": [
+    138,
+    409,
+    867,
+    557
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    307,
+    661,
+    359,
+    729
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    370,
+    658,
+    556,
+    728
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    566,
+    657,
+    594,
+    725
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "contribuye",
+   "contando": false,
+   "r": [
+    604,
+    653,
+    832,
+    724
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    843,
+    652,
+    882,
+    720
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "funcionamiento",
+   "contando": false,
+   "r": [
+    309,
+    717,
+    640,
+    790
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "normal",
+   "contando": false,
+   "r": [
+    650,
+    714,
+    799,
+    784
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    809,
+    713,
+    874,
+    781
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "sistema",
+   "contando": false,
+   "r": [
+    310,
+    780,
+    479,
+    850
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "inmunitario.",
+   "contando": false,
+   "r": [
+    489,
+    775,
+    746,
+    847
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "Declaración UE (Reglamento 432/2012). Revisión Cochrane con suplementos, no cura el resfriado.",
+   "contando": false,
+   "r": [
+    312,
+    900,
+    855,
+    967
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "Vitamina C",
+   "contando": false,
+   "r": [
+    308,
+    553,
+    463,
+    609
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    368,
+    1302,
+    459,
+    1380
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "sistema",
+   "contando": false,
+   "r": [
+    479,
+    1302,
+    692,
+    1380
+   ]
+  },
+  {
+   "t": 15.667,
+   "texto": "inmunitario.",
+   "contando": false,
+   "r": [
+    363,
+    1371,
+    697,
+    1449
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "Vitaminas por dentro",
+   "contando": false,
+   "r": [
+    299,
+    312,
+    686,
+    375
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "Función autorizada",
+   "contando": false,
+   "r": [
+    138,
+    409,
+    867,
+    557
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    307,
+    661,
+    359,
+    729
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "vitamina",
+   "contando": false,
+   "r": [
+    370,
+    658,
+    556,
+    728
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    566,
+    657,
+    594,
+    725
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "contribuye",
+   "contando": false,
+   "r": [
+    604,
+    653,
+    832,
+    724
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "al",
+   "contando": false,
+   "r": [
+    843,
+    652,
+    882,
+    720
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "funcionamiento",
+   "contando": false,
+   "r": [
+    309,
+    717,
+    640,
+    790
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "normal",
+   "contando": false,
+   "r": [
+    650,
+    714,
+    799,
+    784
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    809,
+    713,
+    874,
+    781
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "sistema",
+   "contando": false,
+   "r": [
+    310,
+    780,
+    479,
+    850
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "inmunitario.",
+   "contando": false,
+   "r": [
+    489,
+    775,
+    746,
+    847
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "Declaración UE (Reglamento 432/2012). Revisión Cochrane con suplementos, no cura el resfriado.",
+   "contando": false,
+   "r": [
+    312,
+    900,
+    855,
+    967
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "Vitamina C",
+   "contando": false,
+   "r": [
+    308,
+    553,
+    463,
+    609
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    368,
+    1302,
+    459,
+    1380
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "sistema",
+   "contando": false,
+   "r": [
+    479,
+    1302,
+    692,
+    1380
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "inmunitario.",
+   "contando": false,
+   "r": [
+    363,
+    1371,
+    697,
+    1449
+   ]
+  },
+  {
+   "t": 21.5,
+   "texto": "Vitaminas por dentro",
+   "contando": false,
+   "r": [
+    299,
+    312,
+    686,
+    375
+   ]
+  },
+  {
+   "t": 21.5,
    "texto": "Mándaselo",
    "contando": false,
    "r": [
@@ -1038,7 +1192,7 @@
    ]
   },
   {
-   "t": 21.767,
+   "t": 21.5,
    "texto": "a",
    "contando": false,
    "r": [
@@ -1049,7 +1203,7 @@
    ]
   },
   {
-   "t": 21.767,
+   "t": 21.5,
    "texto": "quien",
    "contando": false,
    "r": [
@@ -1060,84 +1214,84 @@
    ]
   },
   {
-   "t": 21.767,
-   "texto": "siempre",
+   "t": 21.5,
+   "texto": "toma",
    "contando": false,
    "r": [
-    181,
+    245,
     1009,
-    308,
+    327,
     1057
    ]
   },
   {
-   "t": 21.767,
-   "texto": "pregunta",
+   "t": 21.5,
+   "texto": "sobres",
    "contando": false,
    "r": [
-    316,
+    336,
     1009,
-    472,
+    450,
     1057
    ]
   },
   {
-   "t": 21.767,
-   "texto": "para",
+   "t": 21.5,
+   "texto": "de",
    "contando": false,
    "r": [
-    481,
+    459,
     1009,
-    560,
+    496,
     1057
    ]
   },
   {
-   "t": 21.767,
-   "texto": "qué",
+   "t": 21.5,
+   "texto": "vitamina",
    "contando": false,
    "r": [
-    251,
+    241,
     1051,
-    307,
+    385,
     1099
    ]
   },
   {
-   "t": 21.767,
-   "texto": "sirve",
+   "t": 21.5,
+   "texto": "C",
    "contando": false,
    "r": [
-    316,
+    393,
     1051,
-    403,
+    412,
     1099
    ]
   },
   {
-   "t": 21.767,
+   "t": 21.5,
    "texto": "cada",
    "contando": false,
    "r": [
-    411,
+    421,
     1051,
-    490,
+    500,
     1099
    ]
   },
   {
-   "t": 21.767,
-   "texto": "vitamina.",
+   "t": 21.5,
+   "texto": "mañana.",
    "contando": false,
    "r": [
-    294,
+    302,
     1093,
-    447,
+    439,
     1141
    ]
   },
   {
-   "t": 21.767,
+   "t": 21.5,
    "texto": "¡Continuará!",
    "contando": false,
    "r": [
@@ -1148,95 +1302,128 @@
    ]
   },
   {
-   "t": 21.767,
-   "texto": "Después,",
+   "t": 21.5,
+   "texto": "Luego,",
    "contando": false,
    "r": [
-    164,
+    202,
     737,
-    326,
-    797
+    309,
+    790
    ]
   },
   {
-   "t": 21.767,
-   "texto": "cuánto",
+   "t": 21.5,
+   "texto": "por",
    "contando": false,
    "r": [
-    333,
-    732,
-    471,
-    791
-   ]
-  },
-  {
-   "t": 21.767,
-   "texto": "alcohol",
-   "contando": false,
-   "r": [
-    478,
-    726,
-    633,
+    315,
+    735,
+    376,
     786
    ]
   },
   {
-   "t": 21.767,
-   "texto": "queda",
+   "t": 21.5,
+   "texto": "qué",
    "contando": false,
    "r": [
-    162,
-    788,
-    273,
-    847
+    383,
+    733,
+    442,
+    784
    ]
   },
   {
-   "t": 21.767,
-   "texto": "al",
+   "t": 21.5,
+   "texto": "la",
    "contando": false,
    "r": [
-    281,
-    786,
-    327,
-    843
+    449,
+    731,
+    490,
+    781
    ]
   },
   {
-   "t": 21.767,
-   "texto": "guisar",
+   "t": 21.5,
+   "texto": "fruta",
    "contando": false,
    "r": [
-    334,
-    782,
-    459,
-    841
+    497,
+    727,
+    595,
+    780
    ]
   },
   {
-   "t": 21.767,
-   "texto": "con",
+   "t": 21.5,
+   "texto": "entera",
    "contando": false,
    "r": [
-    467,
-    779,
-    537,
-    836
-   ]
-  },
-  {
-   "t": 21.767,
-   "texto": "vino.",
-   "contando": false,
-   "r": [
-    544,
-    775,
-    639,
+    196,
+    781,
+    317,
     834
    ]
   },
   {
-   "t": 21.767,
+   "t": 21.5,
+   "texto": "llena",
+   "contando": false,
+   "r": [
+    324,
+    778,
+    423,
+    830
+   ]
+  },
+  {
+   "t": 21.5,
+   "texto": "más",
+   "contando": false,
+   "r": [
+    430,
+    775,
+    493,
+    826
+   ]
+  },
+  {
+   "t": 21.5,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    500,
+    773,
+    559,
+    824
+   ]
+  },
+  {
+   "t": 21.5,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    566,
+    771,
+    604,
+    821
+   ]
+  },
+  {
+   "t": 21.5,
+   "texto": "zumo.",
+   "contando": false,
+   "r": [
+    356,
+    821,
+    447,
+    873
+   ]
+  },
+  {
+   "t": 21.5,
    "texto": "@vivax_nutri",
    "contando": false,
    "r": [
@@ -1249,36 +1436,35 @@
  ],
  "comprobar_s": [
   0.0,
-  4.867,
-  6.033,
-  7.533,
-  8.633,
-  10.833,
-  11.967,
-  15.767,
-  16.1,
-  21.767
+  4.733,
+  5.833,
+  6.533,
+  13.533,
+  14.8,
+  15.667,
+  16.033,
+  21.5
  ],
  "sonido": {
   "lufs": -16.05,
   "pico_dbtp": -2.05,
   "recortes": 0,
-  "reduccion_max_db": 2.09,
+  "reduccion_max_db": 1.76,
   "tiempo_reduccion_mas_1db_pct": 0.1,
   "efectos_por_tipo": {
    "pum": 5,
-   "pop": 15,
-   "boing": 8,
-   "plop": 22,
+   "boing": 9,
+   "pop": 16,
    "whoosh": 6,
+   "plop": 22,
    "teclado": 3,
-   "ding": 2,
    "zas": 1,
    "sello": 1,
-   "subida": 1
+   "subida": 1,
+   "ding": 1
   },
   "descartados": 0,
-  "duracion_s": 21.779,
+  "duracion_s": 21.512,
   "cama": false,
   "sala": true,
   "desfase_con_el_video_s": -0.0,
@@ -1288,18 +1474,18 @@
    "voz": "7QQzpAyzlKTVrRzQJmTE",
    "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
    "modelo": "eleven_v4",
-   "caracteres": 301,
-   "texto": "Para qué sirve la vitamina K. El perejil fresco lleva mil seiscientos cuarenta microgramos por cien gramos. También abunda en acelgas y espinacas. Ojo: mucha hoja verde afecta a la warfarina. La vitamina K contribuye a la coagulación sanguínea normal. Mándaselo a quien no sabe qué hace la vitamina K.",
-   "cortes": 6,
-   "silencios_s": 1.76,
-   "pausas_acortadas_s": 1.6,
-   "duracion_voz_s": 19.28
+   "caracteres": 309,
+   "texto": "Qué hace de verdad la vitamina C contra el resfriado. En más de once mil personas, tomarla a diario no evitó resfriarse, salvo en deportistas extremos. Eso sí, los acortó un ocho por ciento. La vitamina C contribuye al funcionamiento normal del sistema inmunitario. Mándaselo a quien traga sobres en invierno.",
+   "cortes": 7,
+   "silencios_s": 1.59,
+   "pausas_acortadas_s": 1.4,
+   "duracion_voz_s": 18.75
   },
   "mezcla": {
    "efectos_db": -7,
    "ducking": 0.5,
-   "lufs_wav": -16.01,
-   "limitador_max_db": 0.73
+   "lufs_wav": -16.0,
+   "limitador_max_db": 0.62
   }
  },
  "efectos": [
@@ -1309,326 +1495,331 @@
    "intensidad": 0.6
   },
   {
-   "t": 0.901,
+   "t": 0.581,
+   "tipo": "boing",
+   "intensidad": 0.28
+  },
+  {
+   "t": 2.301,
    "tipo": "pop",
    "intensidad": 0.5
   },
   {
-   "t": 1.201,
+   "t": 2.601,
    "tipo": "boing",
    "intensidad": 0.32
   },
   {
-   "t": 1.321,
-   "tipo": "pop",
-   "intensidad": 0.28
-  },
-  {
-   "t": 1.351,
-   "tipo": "plop",
-   "intensidad": 0.35
-  },
-  {
-   "t": 1.59,
+   "t": 2.611,
    "tipo": "whoosh",
    "intensidad": 0.3
   },
   {
-   "t": 1.83,
+   "t": 2.721,
+   "tipo": "pop",
+   "intensidad": 0.28
+  },
+  {
+   "t": 2.751,
+   "tipo": "plop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 2.851,
    "tipo": "whoosh",
    "intensidad": 0.35
   },
   {
-   "t": 1.93,
+   "t": 2.951,
    "tipo": "teclado",
    "intensidad": 0.35
   },
   {
-   "t": 2.39,
+   "t": 3.411,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 2.45,
+   "t": 3.471,
    "tipo": "pop",
    "intensidad": 0.5
   },
   {
-   "t": 2.49,
+   "t": 3.511,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 2.59,
+   "t": 3.611,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 3.69,
+   "t": 3.751,
    "tipo": "pum",
    "intensidad": 0.8
   },
   {
-   "t": 3.79,
+   "t": 3.851,
    "tipo": "boing",
    "intensidad": 0.32
   },
   {
-   "t": 3.81,
+   "t": 3.871,
    "tipo": "pop",
    "intensidad": 0.4
   },
   {
-   "t": 3.91,
+   "t": 3.971,
    "tipo": "pop",
    "intensidad": 0.28
   },
   {
-   "t": 4.11,
+   "t": 4.171,
    "tipo": "plop",
    "intensidad": 0.35
   },
   {
-   "t": 6.44,
+   "t": 6.941,
    "tipo": "whoosh",
    "intensidad": 0.35
   },
   {
-   "t": 6.54,
+   "t": 7.041,
    "tipo": "teclado",
    "intensidad": 0.35
   },
   {
-   "t": 7.0,
+   "t": 7.501,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 7.06,
+   "t": 7.561,
    "tipo": "pop",
    "intensidad": 0.5
   },
   {
-   "t": 7.1,
+   "t": 7.601,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 7.2,
+   "t": 7.701,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 7.66,
+   "t": 8.561,
    "tipo": "pum",
    "intensidad": 0.8
   },
   {
-   "t": 7.76,
+   "t": 8.661,
    "tipo": "boing",
    "intensidad": 0.32
   },
   {
-   "t": 7.78,
+   "t": 8.681,
    "tipo": "pop",
    "intensidad": 0.4
   },
   {
-   "t": 7.88,
+   "t": 8.781,
    "tipo": "pop",
    "intensidad": 0.28
   },
   {
-   "t": 8.08,
+   "t": 8.981,
    "tipo": "plop",
    "intensidad": 0.35
   },
   {
-   "t": 9.05,
+   "t": 9.461,
    "tipo": "whoosh",
    "intensidad": 0.35
   },
   {
-   "t": 9.15,
+   "t": 9.561,
    "tipo": "teclado",
    "intensidad": 0.35
   },
   {
-   "t": 9.61,
+   "t": 10.021,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 9.67,
+   "t": 10.081,
    "tipo": "pop",
    "intensidad": 0.5
   },
   {
-   "t": 9.71,
+   "t": 10.121,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 9.81,
+   "t": 10.221,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 9.95,
+   "t": 10.866,
    "tipo": "pum",
-   "intensidad": 0.55
+   "intensidad": 0.8
   },
   {
-   "t": 10.03,
-   "tipo": "ding",
-   "intensidad": 0.35
-  },
-  {
-   "t": 10.05,
+   "t": 10.966,
    "tipo": "boing",
    "intensidad": 0.32
   },
   {
-   "t": 10.17,
+   "t": 10.986,
+   "tipo": "pop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 11.086,
    "tipo": "pop",
    "intensidad": 0.28
   },
   {
-   "t": 10.37,
+   "t": 11.286,
    "tipo": "plop",
    "intensidad": 0.35
   },
   {
-   "t": 12.38,
+   "t": 11.851,
    "tipo": "zas",
    "intensidad": 0.45
   },
   {
-   "t": 12.56,
+   "t": 12.031,
    "tipo": "pop",
    "intensidad": 0.38
   },
   {
-   "t": 12.94,
+   "t": 12.411,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 13.04,
+   "t": 12.511,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 13.1,
+   "t": 12.571,
    "tipo": "plop",
    "intensidad": 0.4
   },
   {
-   "t": 13.14,
+   "t": 12.611,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 14.42,
+   "t": 14.021,
    "tipo": "sello",
    "intensidad": 0.5
   },
   {
-   "t": 15.32,
+   "t": 14.921,
    "tipo": "boing",
    "intensidad": 0.4
   },
   {
-   "t": 15.42,
+   "t": 15.021,
    "tipo": "boing",
    "intensidad": 0.32
   },
   {
-   "t": 15.54,
+   "t": 15.141,
    "tipo": "pop",
    "intensidad": 0.28
   },
   {
-   "t": 16.16,
+   "t": 16.071,
    "tipo": "whoosh",
    "intensidad": 0.45
   },
   {
-   "t": 16.46,
+   "t": 16.371,
    "tipo": "pop",
    "intensidad": 0.35
   },
   {
-   "t": 16.66,
+   "t": 16.571,
    "tipo": "plop",
    "intensidad": 0.4
   },
   {
-   "t": 16.72,
+   "t": 16.631,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 16.82,
+   "t": 16.731,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 16.92,
+   "t": 16.831,
    "tipo": "plop",
    "intensidad": 0.22
   },
   {
-   "t": 19.06,
+   "t": 18.531,
    "tipo": "subida",
    "intensidad": 0.35
   },
   {
-   "t": 19.36,
+   "t": 18.831,
    "tipo": "pum",
    "intensidad": 0.85
   },
   {
-   "t": 19.46,
+   "t": 18.931,
    "tipo": "boing",
    "intensidad": 0.32
   },
   {
-   "t": 19.58,
+   "t": 19.051,
    "tipo": "pop",
    "intensidad": 0.28
   },
   {
-   "t": 19.68,
+   "t": 19.151,
    "tipo": "whoosh",
    "intensidad": 0.35
   },
   {
-   "t": 19.78,
+   "t": 19.251,
    "tipo": "pop",
    "intensidad": 0.3
   },
   {
-   "t": 19.82,
+   "t": 19.291,
    "tipo": "plop",
    "intensidad": 0.4
   },
   {
-   "t": 19.93,
+   "t": 19.401,
    "tipo": "ding",
    "intensidad": 0.45
   },
   {
-   "t": 21.155,
+   "t": 20.892,
    "tipo": "boing",
    "intensidad": 0.28
   }
  ],
- "fotogramas": 654,
- "tiempo_render_s": 111.4,
+ "fotogramas": 646,
+ "tiempo_render_s": 75.2,
  "tiempos_s": {
-  "preparar": 7.65,
-  "dibujar_y_codificar": 101.47
+  "preparar": 4.17,
+  "dibujar_y_codificar": 69.69
  },
  "voz_de_prueba": false,
  "plantilla": "reel_explica_comic",
@@ -1638,17 +1829,17 @@
  "sistema": "vivax-comic-1",
  "muestras": [
   0.0,
-  1.0333,
-  2.5667,
-  4.2,
-  7.2,
-  8.1667,
-  9.8,
-  10.4667,
-  15.6667,
-  17.7667,
-  19.6667,
-  21.7667
+  2.4333,
+  3.6,
+  4.2667,
+  7.7,
+  9.0667,
+  10.2,
+  11.3667,
+  15.5667,
+  17.6667,
+  19.1333,
+  21.5
  ],
  "muestras_rotulos": [
   "fotograma 0: portada",
@@ -1665,120 +1856,121 @@
   "último fotograma"
  ],
  "reparto_personajes": [
-  "oli",
   "naranja",
-  "brocoli",
   "oli",
+  "pimiento",
+  "kiwi",
   "naranja",
   "oli"
  ],
  "multitudes": [
   [
-   "naranja",
-   "queso",
-   "tomate"
-  ],
-  [
-   "brocoli",
-   "platano",
-   "kiwi"
+   "pimiento",
+   "zanahoria",
+   "platano"
   ],
   [
    "naranja",
-   "limon",
-   "gota"
+   "pimiento",
+   "limon"
   ],
   [
    "naranja",
-   "brocoli",
-   "salero"
-  ],
-  [
-   "brocoli",
-   "lenteja",
-   "huevo"
+   "salero",
+   "etiqueta"
   ],
   [
    "naranja",
-   "brocoli",
-   "vaso"
+   "pimiento",
+   "lenteja"
+  ],
+  [
+   "pimiento",
+   "vaso",
+   "fruta"
+  ],
+  [
+   "naranja",
+   "pimiento",
+   "aguacate"
   ]
  ],
  "linea_de_tiempo": {
-  "dur": 21.8,
+  "dur": 21.5333,
   "n": 3,
   "pasos": [
    {
-    "t_in": 1.83,
-    "t_out": 6.44,
-    "voz": 2.25,
-    "t_r": 3.69
+    "t_in": 2.851,
+    "t_out": 6.941,
+    "voz": 3.271,
+    "t_r": 3.751
    },
    {
-    "t_in": 6.44,
-    "t_out": 9.05,
-    "voz": 6.86,
-    "t_r": 7.66
+    "t_in": 6.941,
+    "t_out": 9.461,
+    "voz": 7.361,
+    "t_r": 8.561
    },
    {
-    "t_in": 9.05,
-    "t_out": 12.38,
-    "voz": 9.47,
-    "t_r": 9.95
+    "t_in": 9.461,
+    "t_out": 11.851,
+    "voz": 9.881,
+    "t_r": 10.866
    }
   ],
-  "c_in": 12.38,
-  "f_in": 16.16,
-  "fin_voz": 19.28,
-  "t_ono": 19.36,
-  "t_anz": 19.68,
+  "c_in": 11.851,
+  "f_in": 16.071,
+  "fin_voz": 18.751,
+  "t_ono": 18.831,
+  "t_anz": 19.151,
   "tl_lux": {
-   "dur": 20.7333,
-   "loop": 20.2333
+   "dur": 20.6,
+   "loop": 20.1
   },
   "gancho_cifra": false
  },
  "avisos_plantilla": [
-  "validar_spec: fecha 2027-01-01 fuera del calendario (5-nov a 31-dic)",
-  "controles: [cifras] VIT-016: riesgo de publicar ALTO; hace falta validarlo (/validar en el bot) antes de publicar",
-  "controles: [validación] sin validar por dietista-nutricionista colegiado: VIT-014, VIT-016, VIT-013",
-  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #vitaminak #vitaminas #curiosidades #nutricion»"
+  "validar_spec: fecha 2027-01-05 fuera del calendario (5-nov a 31-dic)",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: VIT-053, VIT-020, VIT-017",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #vitaminac #resfriado #vitaminas #nutricion»",
+  "el paso II («Duró algo menos») no se reconoce en la voz: entra por reparto (di su título o empieza su frase con «Uno:», «Dos:»… o pon pasos[].ancla)",
+  "el paso III («No se guarda dentro») no se reconoce en la voz: entra por reparto (di su título o empieza su frase con «Uno:», «Dos:»… o pon pasos[].ancla)"
  ],
  "reparto_voz": [
   {
    "parte": "gancho",
-   "voz": "Para qué sirve la vitamina K.",
+   "voz": "Qué hace de verdad la vitamina C contra el resfriado.",
    "t": 0.021,
    "puntos": 3.0
   },
   {
    "parte": "paso I",
-   "voz": "El perejil fresco lleva mil seiscientos cuarenta microgramos por cien gramos.",
-   "t": 2.25,
+   "voz": "En más de once mil personas, tomarla a diario no evitó resfriarse,",
+   "t": 3.271,
    "puntos": 6.0
   },
   {
    "parte": "paso II",
-   "voz": "También abunda en acelgas y espinacas.",
-   "t": 6.86,
-   "puntos": 2.0
+   "voz": "salvo en deportistas extremos. Eso sí,",
+   "t": 7.361,
+   "puntos": 0.0
   },
   {
    "parte": "paso III",
-   "voz": "Ojo: mucha hoja verde afecta a la warfarina.",
-   "t": 9.47,
-   "puntos": 3.0
+   "voz": "los acortó un ocho por ciento.",
+   "t": 9.881,
+   "puntos": 0.0
   },
   {
    "parte": "conclusión",
-   "voz": "La vitamina K contribuye a la coagulación sanguínea normal.",
-   "t": 12.93,
-   "puntos": 9.0
+   "voz": "La vitamina C contribuye al funcionamiento normal del sistema inmunitario.",
+   "t": 12.401,
+   "puntos": 10.0
   },
   {
    "parte": "cierre",
-   "voz": "Mándaselo a quien no sabe qué hace la vitamina K.",
-   "t": 16.58,
+   "voz": "Mándaselo a quien traga sobres en invierno.",
+   "t": 16.491,
    "puntos": 10.0
   }
  ]

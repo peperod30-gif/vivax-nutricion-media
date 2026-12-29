@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270104-cxad-1830-adivina-verdura-congelada-vitc",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1631",
+    "CUR-1634"
+  ],
+  "titulo": "[CXAD] De ocho verduras, ¿cuántas frescas llevaron más vit. C?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "De ocho verduras, ¿cuántas {frescas} llevaron más vit. C?",
+      "opciones": [
+        "En todas",
+        "En 5 de 8",
+        "En ninguna"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "En ninguna",
+      "cifra": "3",
+      "texto": "más vit. C congeladas",
+      "unidad": "de 8"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "En cinco no hubo diferencia y en tres la congelada fue más alta.",
+      "fuente": "Comparación en ocho frutas y verduras. No es un consejo personal de compra.",
+      "titulo": "¿La verdura congelada vale menos?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien mira mal la bolsa del congelador.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, por qué la cebolla te lanza una niebla invisible."
+    }
+  ],
+  "pie_instagram": "De ocho verduras, ¿cuántas frescas llevaron más vit. C?\n\nLas tres respuestas: A) En todas, B) En 5 de 8, C) En ninguna.\nLa respuesta es la C: en ninguna, 3 de 8 más vit. C congeladas.\nVeredicto: ¡Realidad! En cinco no hubo diferencia y en tres la congelada fue más alta.\n\nY el dato final: Durante el almacenamiento en nevera, la fruta y la verdura fresca pierden vitamina C sensible al oxígeno. Comparación en ocho frutas y verduras. No es un consejo personal de compra.\n\n¿Cuál habías dicho tú?\nMándaselo a quien mira mal la bolsa del congelador.\nLuego, por qué la cebolla te lanza una niebla invisible.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#congelados #vitaminac #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la cinta de sushi (BR), con Oli, la aceituna de Vivax, de presentadora. De ocho verduras, ¿cuántas frescas llevaron más vit. C? Las tres respuestas: A, En todas, B, En 5 de 8, C, En ninguna. La mecánica descubre la respuesta: En ninguna. La cifra: 3 de 8 más vit. C congeladas. ¿La verdura congelada vale menos? Sello: ¡REALIDAD! En cinco no hubo diferencia y en tres la congelada fue más alta. Cierre: Oli saluda y dice «Mándaselo a quien mira mal la bolsa del congelador». Una ráfaga dice «¡Continuará!». Luego, por qué la cebolla te lanza una niebla invisible."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-04",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la cinta de sushi (BR), limpio) · spec n1-lux-20270104-1830-adivina-verdura-congelada-vitc",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270104-1830-adivina-verdura-congelada-vitc",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "cinta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Bouzari A et al. (2015); Rickman JC et al. (2007). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

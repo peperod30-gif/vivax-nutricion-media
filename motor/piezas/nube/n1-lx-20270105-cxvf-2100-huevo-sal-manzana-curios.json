@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270105-cxvf-2100-huevo-sal-manzana-curios",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1613",
+    "CUR-1583",
+    "CUR-1646",
+    "VIT-061"
+  ],
+  "titulo": "[CXVF] Huevo, sal rosa y manzana: ¿qué es cierto?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Huevo, sal rosa y manzana: ¿qué es cierto?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El color marrón del huevo sale en las últimas horas.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "del 50 al 74 %",
+      "dato": "últimas 5 horas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El rosa de la sal del Himalaya es por magnesio.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "pequeñas cantidades de óxido de hierro",
+      "dato": "o impurezas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La piel de la manzana enrojece gracias al sol.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "activa la fabricación del pigmento",
+      "dato": "antocianinas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El yodo contribuye a la función cognitiva normal.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de yodo. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el yodo?",
+      "vit": "VIT-061"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien paga el triple por sal rosa.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, por qué una ensalada sin grasa desperdicia nutrientes."
+    }
+  ],
+  "pie_instagram": "Huevo, sal rosa y manzana: ¿qué es cierto?\n\nEl color marrón del huevo sale en las últimas horas. Verdadero: del 50 al 74 % (últimas 5 horas).\nEl rosa de la sal del Himalaya es por magnesio. Falso: pequeñas cantidades de óxido de hierro (o impurezas).\nLa piel de la manzana enrojece gracias al sol. Verdadero: activa la fabricación del pigmento (antocianinas).\n\nY para qué sirve: El yodo contribuye a la función cognitiva normal. Es una declaración autorizada en la UE para alimentos que son fuente de yodo; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien paga el triple por sal rosa.\nLuego, por qué una ensalada sin grasa desperdicia nutrientes.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#huevos #salrosa #yodo #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el meme de ojos (AS), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Huevo, sal rosa y manzana: ¿qué es cierto? I. El color marrón del huevo sale en las últimas horas. Sello: Verdadero. La prueba: del 50 al 74 % (Huevo moreno), últimas 5 horas. Un huevo lo celebra. II. El rosa de la sal del Himalaya es por magnesio. Sello: Falso. La prueba: pequeñas cantidades de óxido de hierro (Sal rosa), o impurezas. Un salero se queda con la boca abierta. III. La piel de la manzana enrojece gracias al sol. Sello: Verdadero. La prueba: activa la fabricación del pigmento (Manzana roja), antocianinas. Una manzana lo celebra. ¿Para qué sirve el yodo? Yodo: El yodo contribuye a la función cognitiva normal. Cierre: Oli saluda y dice «Mándaselo a quien paga el triple por sal rosa». Una ráfaga dice «¡Continuará!». Luego, por qué una ensalada sin grasa desperdicia nutrientes."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-05",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el meme de ojos (AS), quiz de ideas) · spec n1-lx-20270105-2100-huevo-sal-manzana-curios · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270105-2100-huevo-sal-manzana-curios",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "meme",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Samiullah S, Roberts JR, Chousalkar K. Eggshell color in brown-egg laying hens: a review.…; Fayet-Moore F, et al. Foods, 2020; Chudy S, Makowska A, Kowalski R. Sodium Chloride in Food. Foods, 2025. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

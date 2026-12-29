@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270106-cxvf-2100-etiquetas-light-grasa-fibra",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-128",
+    "MIT-124",
+    "MIT-122",
+    "VIT-063"
+  ],
+  "titulo": "[CXVF] Light, sin grasa y fibra: cuántas sabes.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Light, sin grasa y fibra: cuántas sabes."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Un producto sin grasa lleva cero gramos exactos.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "permite hasta 0,5 g de grasa",
+      "dato": "por 100 g o ml"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Fuente de fibra y alto en fibra son lo mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "exige como mínimo 6 g",
+      "dato": "el doble que fuente"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Un producto light apenas tiene calorías.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "una reducción de, como mínimo, el 30 %",
+      "dato": "frente al similar"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El cobre contribuye al metabolismo energético normal.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de cobre. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el cobre?",
+      "vit": "VIT-063"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien compra todo lo que pone light.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, cuánto de chocolate pasó a rechazo dentro del escáner."
+    }
+  ],
+  "pie_instagram": "Light, sin grasa y fibra: cuántas sabes.\n\nUn producto sin grasa lleva cero gramos exactos. Falso: permite hasta 0,5 g de grasa (por 100 g o ml).\nFuente de fibra y alto en fibra son lo mismo. Falso: exige como mínimo 6 g (el doble que fuente).\nUn producto light apenas tiene calorías. Falso: una reducción de, como mínimo, el 30 % (frente al similar).\n\nY para qué sirve: El cobre contribuye al metabolismo energético normal. Es una declaración autorizada en la UE para alimentos que son fuente de cobre; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien compra todo lo que pone light.\nLuego, cuánto de chocolate pasó a rechazo dentro del escáner.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#etiquetas #fibra #cobre #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Light, sin grasa y fibra: cuántas sabes. I. Un producto sin grasa lleva cero gramos exactos. Sello: Falso. La prueba: permite hasta 0,5 g de grasa (Sin grasa UE), por 100 g o ml. Un vaso de leche se queda con la boca abierta. II. Fuente de fibra y alto en fibra son lo mismo. Sello: Falso. La prueba: exige como mínimo 6 g (Fibra en etiqueta), el doble que fuente. Una rebanada de pan se queda con la boca abierta. III. Un producto light apenas tiene calorías. Sello: Falso. La prueba: una reducción de, como mínimo, el 30 % (Qué es light), frente al similar. Un terrón de azúcar se queda con la boca abierta. ¿Para qué sirve el cobre? Cobre: El cobre contribuye al metabolismo energético normal. Cierre: Oli saluda y dice «Mándaselo a quien compra todo lo que pone light». Una ráfaga dice «¡Continuará!». Luego, cuánto de chocolate pasó a rechazo dentro del escáner."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-06",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como la ruleta (BC), quiz de ideas) · spec n1-lx-20270106-2100-etiquetas-light-grasa-fibra · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270106-2100-etiquetas-light-grasa-fibra",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Reglamento 1924/2006, anexo, versión consolidada de 13/12/2014; Reglamento nº 432/2012. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270106-cxad-1830-adivina-trucha-vitamina-d-huevo",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-006",
+    "VIT-065"
+  ],
+  "titulo": "[CXAD] ¿Cuánta vitamina D traen cien gramos de trucha cocinada?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Cuánta {vitamina D} traen cien gramos de trucha cocinada?",
+      "opciones": [
+        "Dos microgramos",
+        "Ocho microgramos",
+        "Diecinueve µg"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Diecinueve µg",
+      "cifra": "19,0",
+      "texto": "380 % del VRN en 100 g",
+      "unidad": "µg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El salmón trae 13,1 µg, las sardinas 4,8 µg y el huevo cocido 2,2 µg.",
+      "fuente": "Composición por 100 g cocinados (trucha arcoíris de piscifactoría). Exceso en suplementos daña calcio.",
+      "titulo": "¿Cuánta vitamina D hace falta al día?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo confía en el huevo para vitamina D.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, tres mitos de las etiquetas europeas."
+    }
+  ],
+  "pie_instagram": "¿Cuánta vitamina D traen cien gramos de trucha cocinada?\n\nLas tres respuestas: A) Dos microgramos, B) Ocho microgramos, C) Diecinueve µg.\nLa respuesta es la C: diecinueve µg, 19,0 µg 380 % del VRN en 100 g.\nVeredicto: ¡Realidad! El salmón trae 13,1 µg, las sardinas 4,8 µg y el huevo cocido 2,2 µg.\n\nY el dato final: De los 19 a los 70 años la referencia americana es de 15 µg al día, y 20 µg después de los 70. Composición por 100 g cocinados (trucha arcoíris de piscifactoría). Exceso en suplementos daña calcio.\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo confía en el huevo para vitamina D.\nDespués, tres mitos de las etiquetas europeas.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminad #trucha #pescado #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el gran premio (BK), con Oli, la aceituna de Vivax, de presentadora. ¿Cuánta vitamina D traen cien gramos de trucha cocinada? Las tres respuestas: A, Dos microgramos, B, Ocho microgramos, C, Diecinueve µg. La mecánica descubre la respuesta: Diecinueve µg. La cifra: 19,0 µg 380 % del VRN en 100 g. ¿Cuánta vitamina D hace falta al día? Sello: ¡REALIDAD! El salmón trae 13,1 µg, las sardinas 4,8 µg y el huevo cocido 2,2 µg. Cierre: Oli saluda y dice «Mándaselo a quien solo confía en el huevo para vitamina D». Una ráfaga dice «¡Continuará!». Después, tres mitos de las etiquetas europeas."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-06",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el gran premio (BK), limpio) · spec n1-lux-20270106-1830-adivina-trucha-vitamina-d-huevo",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270106-1830-adivina-trucha-vitamina-d-huevo",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "carrera",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: USDA SR Legacy; NIH ODS Fact Sheet. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

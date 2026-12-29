@@ -1,0 +1,1719 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 23.98,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.97,
+ "pixel": "yuv420p",
+ "tamano_mb": 7.4,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -2.0,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.267,
+ "n_cambios_visuales": 527,
+ "bucle_dif_ultimo_primero": 48.3,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Por",
+   "contando": false,
+   "r": [
+    78,
+    270,
+    209,
+    400
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "100 g",
+   "contando": false,
+   "r": [
+    228,
+    265,
+    415,
+    397
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "cocidos,",
+   "contando": false,
+   "r": [
+    434,
+    257,
+    738,
+    392
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "¿qué",
+   "contando": false,
+   "r": [
+    757,
+    253,
+    927,
+    384
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "lleva",
+   "contando": false,
+   "r": [
+    244,
+    347,
+    439,
+    479
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    459,
+    345,
+    535,
+    473
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "arroz",
+   "contando": false,
+   "r": [
+    554,
+    339,
+    766,
+    471
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "integral?",
+   "contando": false,
+   "r": [
+    328,
+    436,
+    686,
+    552
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    131,
+    591,
+    163,
+    680
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Sesenta kcal",
+   "contando": false,
+   "r": [
+    211,
+    584,
+    589,
+    685
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Ciento veintitrés",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    698,
+    812
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Doscientas kcal",
+   "contando": false,
+   "r": [
+    212,
+    843,
+    677,
+    942
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1434
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "Por",
+   "contando": false,
+   "r": [
+    78,
+    270,
+    209,
+    400
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "100 g",
+   "contando": false,
+   "r": [
+    228,
+    265,
+    415,
+    397
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "cocidos,",
+   "contando": false,
+   "r": [
+    434,
+    257,
+    738,
+    392
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "¿qué",
+   "contando": false,
+   "r": [
+    757,
+    253,
+    927,
+    384
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "lleva",
+   "contando": false,
+   "r": [
+    244,
+    347,
+    439,
+    479
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    459,
+    345,
+    535,
+    473
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "arroz",
+   "contando": false,
+   "r": [
+    554,
+    339,
+    766,
+    471
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "integral?",
+   "contando": false,
+   "r": [
+    328,
+    436,
+    686,
+    552
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    131,
+    591,
+    163,
+    680
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "Sesenta kcal",
+   "contando": false,
+   "r": [
+    211,
+    584,
+    589,
+    685
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "Ciento veintitrés",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    698,
+    812
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "Doscientas kcal",
+   "contando": false,
+   "r": [
+    211,
+    843,
+    677,
+    942
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1434
+   ]
+  },
+  {
+   "t": 7.567,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "Ciento veintitrés",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    698,
+    812
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    327,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    521,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1433
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "123",
+   "contando": false,
+   "r": [
+    561,
+    263,
+    752,
+    480
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "kcal",
+   "contando": false,
+   "r": [
+    748,
+    351,
+    844,
+    433
+   ]
+  },
+  {
+   "t": 10.7,
+   "texto": "frente a 130 kcal el blanco",
+   "contando": false,
+   "r": [
+    583,
+    471,
+    849,
+    570
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "¿El arroz integral baja más calorías?",
+   "contando": false,
+   "r": [
+    105,
+    263,
+    902,
+    468
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "Lo",
+   "contando": false,
+   "r": [
+    147,
+    839,
+    223,
+    938
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    238,
+    836,
+    353,
+    936
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "sí",
+   "contando": false,
+   "r": [
+    368,
+    835,
+    422,
+    934
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "cambia",
+   "contando": false,
+   "r": [
+    437,
+    831,
+    665,
+    933
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "mucho",
+   "contando": false,
+   "r": [
+    680,
+    827,
+    888,
+    929
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "es",
+   "contando": false,
+   "r": [
+    149,
+    927,
+    223,
+    1026
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    238,
+    926,
+    296,
+    1025
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "fibra:",
+   "contando": false,
+   "r": [
+    312,
+    923,
+    486,
+    1023
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "1,6 g",
+   "contando": false,
+   "r": [
+    501,
+    920,
+    638,
+    1020
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "frente",
+   "contando": false,
+   "r": [
+    653,
+    916,
+    845,
+    1018
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    860,
+    915,
+    899,
+    1014
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "0,4 g",
+   "contando": false,
+   "r": [
+    151,
+    1014,
+    305,
+    1115
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    321,
+    1012,
+    426,
+    1112
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "100 g.",
+   "contando": false,
+   "r": [
+    441,
+    1009,
+    617,
+    1110
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "Composición del USDA por 100 g cocidos. No es una recomendación de dietas.",
+   "contando": false,
+   "r": [
+    153,
+    1155,
+    761,
+    1239
+   ]
+  },
+  {
+   "t": 17.533,
+   "texto": "¡MITO!",
+   "contando": false,
+   "r": [
+    393,
+    495,
+    687,
+    715
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    188,
+    945,
+    401,
+    1003
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    411,
+    945,
+    436,
+    1003
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    446,
+    945,
+    552,
+    1003
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "sufre",
+   "contando": false,
+   "r": [
+    155,
+    995,
+    267,
+    1053
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "comiendo",
+   "contando": false,
+   "r": [
+    278,
+    995,
+    458,
+    1053
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "arroz",
+   "contando": false,
+   "r": [
+    468,
+    995,
+    585,
+    1053
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "integral",
+   "contando": false,
+   "r": [
+    191,
+    1045,
+    367,
+    1103
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    378,
+    1045,
+    468,
+    1103
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    479,
+    1045,
+    549,
+    1103
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "calorías.",
+   "contando": false,
+   "r": [
+    277,
+    1095,
+    463,
+    1153
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "Después,",
+   "contando": false,
+   "r": [
+    141,
+    670,
+    303,
+    731
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    311,
+    667,
+    399,
+    725
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "frases",
+   "contando": false,
+   "r": [
+    407,
+    662,
+    536,
+    722
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "sobre",
+   "contando": false,
+   "r": [
+    544,
+    658,
+    655,
+    717
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "huevo,",
+   "contando": false,
+   "r": [
+    132,
+    722,
+    255,
+    781
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    263,
+    719,
+    330,
+    776
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "rosa",
+   "contando": false,
+   "r": [
+    337,
+    716,
+    429,
+    774
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    436,
+    712,
+    461,
+    769
+   ]
+  },
+  {
+   "t": 22.833,
+   "texto": "manzanas.",
+   "contando": false,
+   "r": [
+    466,
+    704,
+    668,
+    768
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    188,
+    945,
+    401,
+    1003
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    411,
+    945,
+    436,
+    1003
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    446,
+    945,
+    552,
+    1003
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "sufre",
+   "contando": false,
+   "r": [
+    155,
+    995,
+    267,
+    1053
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "comiendo",
+   "contando": false,
+   "r": [
+    278,
+    995,
+    458,
+    1053
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "arroz",
+   "contando": false,
+   "r": [
+    468,
+    995,
+    585,
+    1053
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "integral",
+   "contando": false,
+   "r": [
+    191,
+    1045,
+    367,
+    1103
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    378,
+    1045,
+    468,
+    1103
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "por",
+   "contando": false,
+   "r": [
+    479,
+    1045,
+    549,
+    1103
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "calorías.",
+   "contando": false,
+   "r": [
+    277,
+    1095,
+    463,
+    1153
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "Después,",
+   "contando": false,
+   "r": [
+    141,
+    670,
+    303,
+    731
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "tres",
+   "contando": false,
+   "r": [
+    311,
+    667,
+    399,
+    725
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "frases",
+   "contando": false,
+   "r": [
+    407,
+    662,
+    536,
+    722
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "sobre",
+   "contando": false,
+   "r": [
+    544,
+    658,
+    655,
+    717
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "huevo,",
+   "contando": false,
+   "r": [
+    132,
+    722,
+    255,
+    781
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "sal",
+   "contando": false,
+   "r": [
+    263,
+    719,
+    330,
+    776
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "rosa",
+   "contando": false,
+   "r": [
+    337,
+    716,
+    429,
+    774
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    436,
+    715,
+    461,
+    770
+   ]
+  },
+  {
+   "t": 23.9,
+   "texto": "manzanas.",
+   "contando": false,
+   "r": [
+    469,
+    707,
+    666,
+    769
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  7.567,
+  10.7,
+  17.533,
+  22.833,
+  23.9
+ ],
+ "sonido": {
+  "lufs": -16.02,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 3.66,
+  "tiempo_reduccion_mas_1db_pct": 0.3,
+  "efectos_por_tipo": {
+   "pum": 4,
+   "boing": 10,
+   "pop": 6,
+   "subida": 2,
+   "tic": 36,
+   "tac": 1,
+   "ding": 3,
+   "golpe": 3,
+   "contador": 7,
+   "zas": 1,
+   "sello": 1,
+   "whoosh": 2,
+   "plop": 2
+  },
+  "descartados": 0,
+  "duracion_s": 23.912,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 313,
+   "texto": "Por cien gramos cocidos, ¿qué lleva el arroz integral? ¿Sesenta calorías? ¿Ciento veintitrés calorías? ¿Doscientas calorías? ¡Ciento veintitrés calorías! Casi igual que el blanco. ¡Mito! Lo que cambia es la fibra: cuatro veces más en el integral. Mándaselo a quien sufre comiendo arroz integral solo por calorías.",
+   "duracion_voz_s": 21.565,
+   "lineas": [
+    {
+     "id": "g",
+     "texto": "Por cien gramos cocidos, ¿qué lleva el arroz integral?",
+     "t0": 0.0213,
+     "t1": 2.7163
+    },
+    {
+     "id": "o0",
+     "texto": "¿Sesenta calorías?",
+     "t0": 3.2913,
+     "t1": 4.2113
+    },
+    {
+     "id": "o1",
+     "texto": "¿Ciento veintitrés calorías?",
+     "t0": 4.6463,
+     "t1": 6.1263
+    },
+    {
+     "id": "o2",
+     "texto": "¿Doscientas calorías?",
+     "t0": 6.6363,
+     "t1": 7.5963
+    },
+    {
+     "id": "r",
+     "texto": "¡Ciento veintitrés calorías! Casi igual que el blanco.",
+     "t0": 9.4963,
+     "t1": 12.4833
+    },
+    {
+     "id": "v",
+     "texto": "¡Mito!",
+     "t0": 13.2413,
+     "t1": 13.6413
+    },
+    {
+     "id": "e",
+     "texto": "Lo que cambia es la fibra: cuatro veces más en el integral.",
+     "t0": 14.1563,
+     "t1": 17.4513
+    },
+    {
+     "id": "f",
+     "texto": "Mándaselo a quien sufre comiendo arroz integral solo por calorías.",
+     "t0": 18.1063,
+     "t1": 21.4263
+    }
+   ]
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.01,
+   "limitador_max_db": 0.82
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 2.708,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 3.291,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 3.968,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 4.646,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 5.309,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 5.973,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.636,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 7.051,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 7.716,
+   "tipo": "subida",
+   "intensidad": 0.25
+  },
+  {
+   "t": 7.73,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.744,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.772,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.786,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.801,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.829,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.843,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.871,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.885,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.913,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.927,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.955,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.984,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.012,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.016,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.026,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.054,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.082,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.11,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.139,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.181,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.209,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.251,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.279,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.322,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.356,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.378,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.42,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.476,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.533,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.603,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.688,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.696,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.8,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.983,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 9.036,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 9.416,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 9.436,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 9.496,
+   "tipo": "ding",
+   "intensidad": 0.55
+  },
+  {
+   "t": 9.626,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.626,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.676,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.776,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.876,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.976,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.076,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.176,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.276,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.376,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.525,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 11.293,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 12.062,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 12.831,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 12.951,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 13.201,
+   "tipo": "sello",
+   "intensidad": 0.8
+  },
+  {
+   "t": 13.221,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 13.281,
+   "tipo": "golpe",
+   "intensidad": 0.45
+  },
+  {
+   "t": 13.739,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 17.351,
+   "tipo": "ding",
+   "intensidad": 0.3
+  },
+  {
+   "t": 17.651,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 17.951,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 18.151,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 21.226,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 21.526,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 21.826,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 21.986,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 22.076,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 23.34,
+   "tipo": "boing",
+   "intensidad": 0.22
+  }
+ ],
+ "fotogramas": 718,
+ "tiempo_render_s": 87.8,
+ "tiempos_s": {
+  "preparar": 5.16,
+  "dibujar_y_codificar": 81.84
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_adivina_comic",
+ "familia": "reel_adivina",
+ "variante": "ruleta",
+ "sistema": "vivax-comic-1",
+ "limpio": true,
+ "muestras": [
+  {
+   "t": 0.0,
+   "que": "fotograma 0: pregunta y respuestas"
+  },
+  {
+   "t": 3.4,
+   "que": "respuesta A"
+  },
+  {
+   "t": 4.7667,
+   "que": "respuesta B"
+  },
+  {
+   "t": 6.7667,
+   "que": "respuesta C"
+  },
+  {
+   "t": 8.6,
+   "que": "suspense"
+  },
+  {
+   "t": 9.3333,
+   "que": "a punto"
+  },
+  {
+   "t": 9.7667,
+   "que": "¡revelación!"
+  },
+  {
+   "t": 10.7,
+   "que": "la cifra"
+  },
+  {
+   "t": 13.4667,
+   "que": "¡sello!"
+  },
+  {
+   "t": 17.5333,
+   "que": "explicación"
+  },
+  {
+   "t": 19.0667,
+   "que": "cierre"
+  },
+  {
+   "t": 21.8333,
+   "que": "¡Continuará!"
+  },
+  {
+   "t": 23.9,
+   "que": "último fotograma"
+  }
+ ],
+ "reparto_personajes": {
+  "prota": "pan",
+  "bueno": ""
+ },
+ "linea_de_tiempo": {
+  "dur": 23.9333,
+  "cortes": [
+   0.0,
+   12.831,
+   17.651
+  ],
+  "opc": [
+   {
+    "t0": 3.291,
+    "t1": 4.211
+   },
+   {
+    "t0": 4.646,
+    "t1": 6.126
+   },
+   {
+    "t0": 6.636,
+    "t1": 7.596
+   }
+  ],
+  "t_s0": 7.716,
+  "t_rev": 9.456,
+  "t_cv": 12.831,
+  "t_sello": 13.221,
+  "t_frase": 17.535,
+  "f_in": 17.651,
+  "fin_voz": 21.426,
+  "t_ono": 21.526,
+  "t_anz": 21.826,
+  "avisos": []
+ },
+ "avisos_plantilla": [
+  "fecha 2027-01-05 fuera del calendario (5-nov a 31-dic)",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: MIT-245",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #arroz #fibra #mitoorealidad #nutricion»",
+  "controles: [texto IA (pie)] TX-CNT-06: Más de una pregunta en el pie. Dos preguntas suelen ser gancho al principio y cierre al final. Sale en: «ecomendación de dietas.  ¿Cuál habías dicho tú? Mán»"
+ ]
+}

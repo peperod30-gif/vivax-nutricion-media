@@ -1,0 +1,113 @@
+{
+  "id": "n1-lx-20270107-cxexplica-1300-anisakis-vinagre-aesan",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-186"
+  ],
+  "titulo": "[CXEXPLICA] El vinagre no mata el anisakis",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Seguridad en cocina",
+      "titulo": "El vinagre no mata el {anisakis}",
+      "dice": [
+        "¡ÑAM!"
+      ],
+      "sigue": [
+        "Menú del día"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Vinagre no basta",
+      "dice": [
+        "¡OJO!"
+      ],
+      "sigue": [
+        "De primero"
+      ],
+      "voz": "aesán incluye escabeche,"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Ahumado en frío",
+      "dice": [
+        "¡EH!"
+      ],
+      "sigue": [
+        "De segundo"
+      ],
+      "voz": "ceviche y ahumado en frío entre los platos donde el ácido no basta."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Toca congelar",
+      "dice": [
+        "¡HOP!"
+      ],
+      "sigue": [
+        "De postre"
+      ],
+      "voz": "Para hacerlos en casa con seguridad toca congelar"
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "Seguridad clave",
+      "resalte": "Seguridad",
+      "frase": "Según AESAN, el vinagre no mata el anisakis: estas preparaciones requieren congelación previa.",
+      "fuente": "Información de AESAN sobre seguridad alimentaria. Ante síntomas tras comer pescado crudo, consulta.",
+      "voz": "el pescado antes o después de elaborarlo."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien hace boquerones en vinagre en casa.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "A las diez, quiz de noches en vela, gas y biotina."
+    }
+  ],
+  "pie_instagram": "El vinagre no mata el anisakis\n\nI · Vinagre no basta: boquerones, ceviche y escabeche no lo eliminan.\nII · Ahumado en frío: tampoco alcanza tratamiento suficiente solo.\nIII · Toca congelar: AESAN indica congelar antes o tras elaborar.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nSeguridad: según AESAN, el vinagre no mata el anisakis: estas preparaciones requieren congelación previa.\n\n¿Qué paso no conocías?\nMándaselo a quien hace boquerones en vinagre en casa.\nA las diez, quiz de noches en vela, gas y biotina.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#anisakis #boquerones #seguridad #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como el menú del día en una pizarra de bar, con Oli de camarero y comensales asomados a la barra; subtítulos grandes de la voz palabra a palabra. Portada: una naranja con cara se sorprende bajo el titular «El vinagre no mata el anisakis», con una sardina, una nuez y un aguacate alrededor. Seguridad en cocina. I. Vinagre no basta. Una sardina reacciona y los demás muñecos también. II. Ahumado en frío. Una naranja, que presenta el dibujo del alimento en una pegatina, reacciona y los demás muñecos también. III. Toca congelar. Una sardina reacciona y los demás muñecos también. Seguridad clave. Seguridad: según AESAN, el vinagre no mata el anisakis: estas preparaciones requieren congelación previa. Una gota de aceite levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien hace boquerones en vinagre en casa». Una ráfaga dice «¡Continuará!». A las diez, quiz de noches en vela, gas y biotina."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-07",
+    "serie": "Seguridad en cocina",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «pizarra», menú del día en la pizarra con camarero y comensales (BI); piel de dibujos de la familia reel_explica) · spec n1-cx-20270107-1300-anisakis-vinagre-aesan",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "pizarra",
+    "formato_visual_nombre": "menú del día en la pizarra con camarero y comensales (BI)",
+    "spec_id": "n1-cx-20270107-1300-anisakis-vinagre-aesan",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: AESAN. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Seguridad en cocina",
+  "pilar_plan": "ensenar"
+}

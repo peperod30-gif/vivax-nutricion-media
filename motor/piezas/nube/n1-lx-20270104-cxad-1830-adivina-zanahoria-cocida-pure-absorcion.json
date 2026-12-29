@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270104-cxad-1830-adivina-zanahoria-cocida-pure-absorcion",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1741",
+    "CUR-1744"
+  ],
+  "titulo": "[CXAD] ¿Qué porcentaje de betacaroteno salió del puré cocido?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Qué porcentaje de {betacaroteno} salió del puré cocido?",
+      "opciones": [
+        "Quince %",
+        "Cuarenta y uno %",
+        "Sesenta y cinco %"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Sesenta y cinco %",
+      "cifra": "65",
+      "texto": "absorbido del puré cocido",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Cruda y picada dio un 41 %, y cocida en puré subió al 65 %.",
+      "fuente": "Datos en ocho voluntarios con aceite. No es una regla personal de dieta.",
+      "titulo": "¿Cruda o cocida para el caroteno?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien come la zanahoria siempre cruda y entera.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, tres mitos de la cena y del agua fría."
+    }
+  ],
+  "pie_instagram": "¿Qué porcentaje de betacaroteno salió del puré cocido?\n\nLas tres respuestas: A) Quince %, B) Cuarenta y uno %, C) Sesenta y cinco %.\nLa respuesta es la C: sesenta y cinco %, 65 % absorbido del puré cocido.\nVeredicto: ¡Realidad! Cruda y picada dio un 41 %, y cocida en puré subió al 65 %.\n\nY el dato final: Romper las paredes de la zanahoria con calor y triturado liberó bastante más betacaroteno. Datos en ocho voluntarios con aceite. No es una regla personal de dieta.\n\n¿Cuál habías dicho tú?\nMándaselo a quien come la zanahoria siempre cruda y entera.\nDespués, tres mitos de la cena y del agua fría.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#zanahoria #curiosidades #vitaminaa #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el gran premio (BK), con Oli, la aceituna de Vivax, de presentadora. ¿Qué porcentaje de betacaroteno salió del puré cocido? Las tres respuestas: A, Quince %, B, Cuarenta y uno %, C, Sesenta y cinco %. La mecánica descubre la respuesta: Sesenta y cinco %. La cifra: 65 % absorbido del puré cocido. ¿Cruda o cocida para el caroteno? Sello: ¡REALIDAD! Cruda y picada dio un 41 %, y cocida en puré subió al 65 %. Cierre: Oli saluda y dice «Mándaselo a quien come la zanahoria siempre cruda y entera». Una ráfaga dice «¡Continuará!». Después, tres mitos de la cena y del agua fría."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-04",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el gran premio (BK), limpio) · spec n1-lux-20270104-1830-adivina-zanahoria-cocida-pure-absorcion",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270104-1830-adivina-zanahoria-cocida-pure-absorcion",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "carrera",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Livny O et al. (2003); Hedrén E et al. (2002). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

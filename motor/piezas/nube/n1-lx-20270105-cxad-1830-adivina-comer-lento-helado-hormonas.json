@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270105-cxad-1830-adivina-comer-lento-helado-hormonas",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1101",
+    "CUR-1103"
+  ],
+  "titulo": "[CXAD] Comer el mismo helado en 30 min vs 5 min, ¿qué subió?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Comer el mismo helado en {30 min} vs 5 min, ¿qué subió?",
+      "opciones": [
+        "La grelina",
+        "PYY y GLP-1",
+        "Nada cambió"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "PYY y GLP-1",
+      "cifra": "30",
+      "texto": "más hormonas de saciedad",
+      "unidad": "min"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "La grelina no cambió, pero PYY y GLP-1 subieron en las tres horas y media.",
+      "fuente": "Datos en diecisiete adultos con 300 ml de helado. No es una garantía personal.",
+      "titulo": "¿Por qué importa el ritmo al comer?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien se termina el plato en tres minutos.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, para qué sirve la vitamina B6."
+    }
+  ],
+  "pie_instagram": "Comer el mismo helado en 30 min vs 5 min, ¿qué subió?\n\nLas tres respuestas: A) La grelina, B) PYY y GLP-1, C) Nada cambió.\nLa respuesta es la B: pYY y GLP-1, 30 min más hormonas de saciedad.\nVeredicto: ¡Realidad! La grelina no cambió, pero PYY y GLP-1 subieron en las tres horas y media.\n\nY el dato final: Las células del intestino sueltan PYY y GLP-1 tras comer y envían la señal de freno hacia el cerebro. Datos en diecisiete adultos con 300 ml de helado. No es una garantía personal.\n\n¿Cuál habías dicho tú?\nMándaselo a quien se termina el plato en tres minutos.\nMás tarde, para qué sirve la vitamina B6.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#saciedad #digestion #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la máquina expendedora (DD), con Oli, la aceituna de Vivax, de presentadora. Comer el mismo helado en 30 min vs 5 min, ¿qué subió? Las tres respuestas: A, La grelina, B, PYY y GLP-1, C, Nada cambió. La mecánica descubre la respuesta: PYY y GLP-1. La cifra: 30 min más hormonas de saciedad. ¿Por qué importa el ritmo al comer? Sello: ¡REALIDAD! La grelina no cambió, pero PYY y GLP-1 subieron en las tres horas y media. Cierre: Oli saluda y dice «Mándaselo a quien se termina el plato en tres minutos». Una ráfaga dice «¡Continuará!». Más tarde, para qué sirve la vitamina B6."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-05",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la máquina expendedora (DD), limpio) · spec n1-lux-20270105-1830-adivina-comer-lento-helado-hormonas",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270105-1830-adivina-comer-lento-helado-hormonas",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "maquina",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Kokkinos A et al. (2010); De Silva A, Bloom SR (2012). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

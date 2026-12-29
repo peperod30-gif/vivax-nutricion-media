@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270107-cxvf-2100-noche-vela-biotina-agua",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-62",
+    "VIT-051",
+    "CUR-1802",
+    "VIT-049"
+  ],
+  "titulo": "[CXVF] Sueño, biotina y pelo: ¿cuántas aciertas?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Sueño, biotina y pelo: ¿cuántas aciertas?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Tras una noche en vela deseas más comida calórica.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "desearon más los alimentos más calóricos",
+      "dato": "resonancia"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Hay pruebas sólidas de biotina para pelo sano.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "faltan pruebas suficientes",
+      "dato": "18 casos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Beber un café no cuenta como líquido del día.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "cuentan también el zumo, la leche",
+      "dato": "National Academies"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La biotina contribuye al mantenimiento del cabello en condiciones normales.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de biotina. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la biotina?",
+      "vit": "VIT-049"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien toma biotina sin motivo claro.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Mañana arrancamos el fin de semana con ocho Reels nuevos."
+    }
+  ],
+  "pie_instagram": "Sueño, biotina y pelo: ¿cuántas aciertas?\n\nTras una noche en vela deseas más comida calórica. Verdadero: desearon más los alimentos más calóricos (resonancia).\nHay pruebas sólidas de biotina para pelo sano. Falso: faltan pruebas suficientes (18 casos).\nBeber un café no cuenta como líquido del día. Falso: cuentan también el zumo, la leche (National Academies).\n\nY para qué sirve: La biotina contribuye al mantenimiento del cabello en condiciones normales. Es una declaración autorizada en la UE para alimentos que son fuente de biotina; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien toma biotina sin motivo claro.\nMañana arrancamos el fin de semana con ocho Reels nuevos.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#sueno #biotina #cafe #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como la encuesta de historia (BM), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Sueño, biotina y pelo: ¿cuántas aciertas? I. Tras una noche en vela deseas más comida calórica. Sello: Verdadero. La prueba: desearon más los alimentos más calóricos (Noche sin dormir), resonancia. Un salero lo celebra. II. Hay pruebas sólidas de biotina para pelo sano. Sello: Falso. La prueba: faltan pruebas suficientes (Biotina y pelo), 18 casos. Una nuez se queda con la boca abierta. III. Beber un café no cuenta como líquido del día. Sello: Falso. La prueba: cuentan también el zumo, la leche (Agua y café), National Academies. Un vaso de leche se queda con la boca abierta. ¿Para qué sirve la biotina? Biotina: La biotina contribuye al mantenimiento del cabello en condiciones normales. Cierre: Oli saluda y dice «Mándaselo a quien toma biotina sin motivo claro». Una ráfaga dice «¡Continuará!». Mañana arrancamos el fin de semana con ocho Reels nuevos."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-07",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como la encuesta de historia (BM), quiz de ideas) · spec n1-lx-20270107-2100-noche-vela-biotina-agua · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270107-2100-noche-vela-biotina-agua",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "encuesta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Greer SM, Goldstein AN, Walker MP. The impact of sleep deprivation on food desire in the…; Patel DP, Swink SM, Castelo-Soccio L. A Review of the Use of Biotin for Hair Loss. Skin…; National Academies, nota de prensa del 11-feb-2004 sobre las ingestas de referencia de…. Y 1 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

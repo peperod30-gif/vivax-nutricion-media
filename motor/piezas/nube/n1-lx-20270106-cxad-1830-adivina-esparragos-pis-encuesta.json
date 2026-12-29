@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270106-cxad-1830-adivina-esparragos-pis-encuesta",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-36",
+    "CUR-34"
+  ],
+  "titulo": "[CXAD] Tras comer espárragos, ¿quiénes no aseguraron oler el pis?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Tras comer espárragos, ¿quiénes {no aseguraron} oler el pis?",
+      "opciones": [
+        "Solo un diez %",
+        "Más de la mitad",
+        "Casi ninguno"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Más de la mitad",
+      "cifra": "58",
+      "texto": "de hombres en la encuesta",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Y en el laboratorio olían la rosa normal: no era un problema de olfato.",
+      "fuente": "Datos de autodeclaración y prueba olfativa en adultos. No supone ningún problema.",
+      "titulo": "¿Un gen cambia cómo hueles el pis?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien asegura que no nota ningún olor raro.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, para qué sirve la vitamina B3 (niacina)."
+    }
+  ],
+  "pie_instagram": "Tras comer espárragos, ¿quiénes no aseguraron oler el pis?\n\nLas tres respuestas: A) Solo un diez %, B) Más de la mitad, C) Casi ninguno.\nLa respuesta es la B: más de la mitad, 58 % de hombres en la encuesta.\nVeredicto: ¡Realidad! Y en el laboratorio olían la rosa normal: no era un problema de olfato.\n\nY el dato final: En un análisis de casi siete mil personas, unos huelen el azufre del espárrago y otros no lo notan. Datos de autodeclaración y prueba olfativa en adultos. No supone ningún problema.\n\n¿Cuál habías dicho tú?\nMándaselo a quien asegura que no nota ningún olor raro.\nDespués, para qué sirve la vitamina B3 (niacina).\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#esparragos #curiosidades #olfato #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la cinta de sushi (BR), con Oli, la aceituna de Vivax, de presentadora. Tras comer espárragos, ¿quiénes no aseguraron oler el pis? Las tres respuestas: A, Solo un diez %, B, Más de la mitad, C, Casi ninguno. La mecánica descubre la respuesta: Más de la mitad. La cifra: 58 % de hombres en la encuesta. ¿Un gen cambia cómo hueles el pis? Sello: ¡REALIDAD! Y en el laboratorio olían la rosa normal: no era un problema de olfato. Cierre: Oli saluda y dice «Mándaselo a quien asegura que no nota ningún olor raro». Una ráfaga dice «¡Continuará!». Después, para qué sirve la vitamina B3 (niacina)."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-06",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la cinta de sushi (BR), limpio) · spec n1-lux-20270106-1830-adivina-esparragos-pis-encuesta",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270106-1830-adivina-esparragos-pis-encuesta",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "cinta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Markt SC et al. (2016), BMJ; Pelchat ML et al. (2011). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

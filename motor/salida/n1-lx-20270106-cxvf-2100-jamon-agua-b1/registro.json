@@ -1,0 +1,1769 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 27.54,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.98,
+ "pixel": "yuv420p",
+ "tamano_mb": 8.76,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.0,
+ "pico_dbtp": -1.8,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.467,
+ "n_cambios_visuales": 660,
+ "bucle_dif_ultimo_primero": 50.92,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "Jamón, aceite y agua: tres frases clave.",
+   "contando": false,
+   "r": [
+    75,
+    257,
+    932,
+    506
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    180,
+    504,
+    281,
+    662
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "grasa",
+   "contando": false,
+   "r": [
+    305,
+    499,
+    573,
+    659
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    597,
+    497,
+    700,
+    654
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    725,
+    494,
+    826,
+    652
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "bellota",
+   "contando": false,
+   "r": [
+    130,
+    603,
+    471,
+    764
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "es",
+   "contando": false,
+   "r": [
+    496,
+    600,
+    595,
+    758
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "sobre",
+   "contando": false,
+   "r": [
+    620,
+    595,
+    879,
+    756
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "todo",
+   "contando": false,
+   "r": [
+    102,
+    707,
+    311,
+    867
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "ácido",
+   "contando": false,
+   "r": [
+    336,
+    703,
+    579,
+    863
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "oleico.",
+   "contando": false,
+   "r": [
+    604,
+    697,
+    911,
+    858
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "Jamón, aceite y agua: tres frases clave.",
+   "contando": false,
+   "r": [
+    75,
+    257,
+    932,
+    506
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "La",
+   "contando": false,
+   "r": [
+    180,
+    504,
+    281,
+    662
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "grasa",
+   "contando": false,
+   "r": [
+    305,
+    499,
+    573,
+    659
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    597,
+    497,
+    700,
+    654
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    725,
+    494,
+    826,
+    652
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "bellota",
+   "contando": false,
+   "r": [
+    130,
+    603,
+    471,
+    764
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "es",
+   "contando": false,
+   "r": [
+    496,
+    600,
+    595,
+    758
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "sobre",
+   "contando": false,
+   "r": [
+    620,
+    595,
+    879,
+    756
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "todo",
+   "contando": false,
+   "r": [
+    102,
+    707,
+    311,
+    867
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "ácido",
+   "contando": false,
+   "r": [
+    336,
+    703,
+    579,
+    863
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "oleico.",
+   "contando": false,
+   "r": [
+    604,
+    697,
+    911,
+    858
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 3.533,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 4.9,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 4.9,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 4.9,
+   "texto": "¡VERDADERO!",
+   "contando": false,
+   "r": [
+    139,
+    516,
+    860,
+    839
+   ]
+  },
+  {
+   "t": 4.9,
+   "texto": "más de la mitad de sus ácidos grasos",
+   "contando": false,
+   "r": [
+    650,
+    307,
+    904,
+    470
+   ]
+  },
+  {
+   "t": 4.9,
+   "texto": "como el aceite",
+   "contando": false,
+   "r": [
+    692,
+    488,
+    872,
+    536
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "II",
+   "contando": false,
+   "r": [
+    118,
+    301,
+    150,
+    399
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "¿Verdadero o falso?",
+   "contando": false,
+   "r": [
+    220,
+    266,
+    742,
+    497
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "El",
+   "contando": false,
+   "r": [
+    101,
+    511,
+    177,
+    640
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "tocino",
+   "contando": false,
+   "r": [
+    197,
+    506,
+    433,
+    638
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    453,
+    504,
+    537,
+    634
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "jamón",
+   "contando": false,
+   "r": [
+    557,
+    500,
+    800,
+    632
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    821,
+    498,
+    905,
+    627
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "bellota",
+   "contando": false,
+   "r": [
+    128,
+    590,
+    406,
+    723
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "lleva",
+   "contando": false,
+   "r": [
+    427,
+    586,
+    624,
+    718
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "menos",
+   "contando": false,
+   "r": [
+    644,
+    582,
+    880,
+    714
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "saturada",
+   "contando": false,
+   "r": [
+    129,
+    672,
+    470,
+    806
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    490,
+    670,
+    618,
+    800
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "aceite.",
+   "contando": false,
+   "r": [
+    638,
+    665,
+    882,
+    797
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 8.867,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 10.267,
+   "texto": "II",
+   "contando": false,
+   "r": [
+    118,
+    301,
+    150,
+    399
+   ]
+  },
+  {
+   "t": 10.267,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 10.267,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 10.267,
+   "texto": "¡FALSO!",
+   "contando": false,
+   "r": [
+    289,
+    532,
+    711,
+    823
+   ]
+  },
+  {
+   "t": 10.267,
+   "texto": "tiene más del doble de grasa saturada",
+   "contando": false,
+   "r": [
+    649,
+    311,
+    901,
+    452
+   ]
+  },
+  {
+   "t": 10.267,
+   "texto": "en proporción",
+   "contando": false,
+   "r": [
+    690,
+    492,
+    865,
+    532
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "III",
+   "contando": false,
+   "r": [
+    110,
+    298,
+    158,
+    402
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "¿Verdadero o falso?",
+   "contando": false,
+   "r": [
+    217,
+    261,
+    742,
+    505
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "El",
+   "contando": false,
+   "r": [
+    136,
+    510,
+    211,
+    638
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "aceite",
+   "contando": false,
+   "r": [
+    231,
+    506,
+    450,
+    637
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    470,
+    504,
+    553,
+    633
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "oliva",
+   "contando": false,
+   "r": [
+    573,
+    501,
+    760,
+    631
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "no",
+   "contando": false,
+   "r": [
+    780,
+    499,
+    870,
+    627
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "vale",
+   "contando": false,
+   "r": [
+    228,
+    589,
+    386,
+    719
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "para",
+   "contando": false,
+   "r": [
+    406,
+    586,
+    579,
+    716
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "freír",
+   "contando": false,
+   "r": [
+    599,
+    583,
+    781,
+    713
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "porque",
+   "contando": false,
+   "r": [
+    202,
+    671,
+    456,
+    802
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "se",
+   "contando": false,
+   "r": [
+    476,
+    669,
+    556,
+    797
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "rompe",
+   "contando": false,
+   "r": [
+    576,
+    664,
+    809,
+    795
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "antes.",
+   "contando": false,
+   "r": [
+    394,
+    750,
+    620,
+    881
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 14.2,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 15.567,
+   "texto": "III",
+   "contando": false,
+   "r": [
+    110,
+    298,
+    158,
+    402
+   ]
+  },
+  {
+   "t": 15.567,
+   "texto": "Verdadero",
+   "contando": false,
+   "r": [
+    198,
+    902,
+    414,
+    962
+   ]
+  },
+  {
+   "t": 15.567,
+   "texto": "Falso",
+   "contando": false,
+   "r": [
+    699,
+    902,
+    813,
+    962
+   ]
+  },
+  {
+   "t": 15.567,
+   "texto": "¡FALSO!",
+   "contando": false,
+   "r": [
+    289,
+    532,
+    711,
+    823
+   ]
+  },
+  {
+   "t": 15.567,
+   "texto": "aguantaron de 24 a 27 horas",
+   "contando": false,
+   "r": [
+    643,
+    305,
+    898,
+    488
+   ]
+  },
+  {
+   "t": 15.567,
+   "texto": "frente a 15",
+   "contando": false,
+   "r": [
+    713,
+    489,
+    851,
+    534
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "¿Para",
+   "contando": false,
+   "r": [
+    160,
+    274,
+    384,
+    409
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "qué",
+   "contando": false,
+   "r": [
+    405,
+    270,
+    535,
+    404
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "sirve",
+   "contando": false,
+   "r": [
+    555,
+    266,
+    749,
+    401
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    769,
+    264,
+    848,
+    396
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "manganeso?",
+   "contando": false,
+   "r": [
+    272,
+    351,
+    740,
+    492
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "El",
+   "contando": false,
+   "r": [
+    147,
+    584,
+    204,
+    683
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "manganeso",
+   "contando": false,
+   "r": [
+    219,
+    577,
+    576,
+    682
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "contribuye",
+   "contando": false,
+   "r": [
+    591,
+    571,
+    925,
+    675
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    148,
+    673,
+    188,
+    771
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "la",
+   "contando": false,
+   "r": [
+    203,
+    671,
+    261,
+    770
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "formación",
+   "contando": false,
+   "r": [
+    276,
+    666,
+    595,
+    769
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "normal",
+   "contando": false,
+   "r": [
+    610,
+    662,
+    828,
+    763
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    150,
+    760,
+    245,
+    860
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "tejido",
+   "contando": false,
+   "r": [
+    260,
+    757,
+    436,
+    858
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "conectivo.",
+   "contando": false,
+   "r": [
+    452,
+    751,
+    776,
+    855
+   ]
+  },
+  {
+   "t": 21.667,
+   "texto": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de manganeso. No es una recomendación personal.",
+   "contando": false,
+   "r": [
+    153,
+    937,
+    910,
+    1066
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    188,
+    945,
+    401,
+    1003
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    411,
+    945,
+    436,
+    1003
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    446,
+    945,
+    552,
+    1003
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "presume",
+   "contando": false,
+   "r": [
+    168,
+    995,
+    332,
+    1053
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    342,
+    995,
+    388,
+    1053
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "grasa",
+   "contando": false,
+   "r": [
+    398,
+    995,
+    516,
+    1053
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    526,
+    995,
+    572,
+    1053
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "jamón",
+   "contando": false,
+   "r": [
+    212,
+    1045,
+    335,
+    1103
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "igual",
+   "contando": false,
+   "r": [
+    345,
+    1045,
+    450,
+    1103
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    460,
+    1045,
+    528,
+    1103
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "aceite.",
+   "contando": false,
+   "r": [
+    301,
+    1095,
+    439,
+    1153
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "Mañana",
+   "contando": false,
+   "r": [
+    131,
+    671,
+    278,
+    731
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "seguimos",
+   "contando": false,
+   "r": [
+    286,
+    665,
+    454,
+    726
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "con",
+   "contando": false,
+   "r": [
+    462,
+    662,
+    532,
+    720
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "ayuno,",
+   "contando": false,
+   "r": [
+    540,
+    658,
+    664,
+    717
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "vitaminas",
+   "contando": false,
+   "r": [
+    214,
+    717,
+    399,
+    778
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "y",
+   "contando": false,
+   "r": [
+    407,
+    716,
+    431,
+    771
+   ]
+  },
+  {
+   "t": 27.467,
+   "texto": "trucos.",
+   "contando": false,
+   "r": [
+    439,
+    710,
+    585,
+    770
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  3.533,
+  4.9,
+  8.867,
+  10.267,
+  14.2,
+  15.567,
+  21.667,
+  27.467
+ ],
+ "sonido": {
+  "lufs": -16.02,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 3.55,
+  "tiempo_reduccion_mas_1db_pct": 0.29,
+  "efectos_por_tipo": {
+   "pum": 5,
+   "tic": 9,
+   "tac": 3,
+   "teclado": 3,
+   "sello": 3,
+   "ding": 3,
+   "pop": 7,
+   "boing": 9,
+   "zas": 5,
+   "golpe": 2,
+   "whoosh": 2,
+   "plop": 2,
+   "subida": 1
+  },
+  "descartados": 0,
+  "duracion_s": 27.479,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 311,
+   "texto": "La grasa de bellota es casi todo ácido oleico. ¡Verdadero! Tocino de bellota lleva menos saturada. ¡Falso! El oliva no vale para freír en casa. ¡Falso! ¿Para qué sirve el manganeso? El manganeso contribuye a la formación normal del tejido conectivo. Mándaselo a quien presume de grasa de jamón igual que aceite.",
+   "duracion_voz_s": 25.395,
+   "lineas": [
+    {
+     "id": "a0",
+     "texto": "La grasa de bellota es casi todo ácido oleico.",
+     "t0": 0.0213,
+     "t1": 2.8913
+    },
+    {
+     "id": "v0",
+     "texto": "¡Verdadero!",
+     "t0": 3.6263,
+     "t1": 4.2263
+    },
+    {
+     "id": "a1",
+     "texto": "Tocino de bellota lleva menos saturada.",
+     "t0": 6.2063,
+     "t1": 8.3113
+    },
+    {
+     "id": "v1",
+     "texto": "¡Falso!",
+     "t0": 8.9713,
+     "t1": 9.4913
+    },
+    {
+     "id": "a2",
+     "texto": "El oliva no vale para freír en casa.",
+     "t0": 11.6163,
+     "t1": 13.6163
+    },
+    {
+     "id": "v2",
+     "texto": "¡Falso!",
+     "t0": 14.2963,
+     "t1": 14.7763
+    },
+    {
+     "id": "c",
+     "texto": "¿Para qué sirve el manganeso? El manganeso contribuye a la formación normal del tejido conectivo.",
+     "t0": 16.7963,
+     "t1": 21.6463
+    },
+    {
+     "id": "f",
+     "texto": "Mándaselo a quien presume de grasa de jamón igual que aceite.",
+     "t0": 22.2213,
+     "t1": 25.1813
+    }
+   ]
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.03,
+   "limitador_max_db": 2.05
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 0.621,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 1.566,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 2.511,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 2.961,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 3.226,
+   "tipo": "teclado",
+   "intensidad": 0.35
+  },
+  {
+   "t": 3.586,
+   "tipo": "sello",
+   "intensidad": 0.75
+  },
+  {
+   "t": 3.606,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 3.656,
+   "tipo": "ding",
+   "intensidad": 0.5
+  },
+  {
+   "t": 3.826,
+   "tipo": "pop",
+   "intensidad": 0.45
+  },
+  {
+   "t": 4.633,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 5.359,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 6.106,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 6.146,
+   "tipo": "zas",
+   "intensidad": 0.4
+  },
+  {
+   "t": 6.166,
+   "tipo": "zas",
+   "intensidad": 0.42
+  },
+  {
+   "t": 6.806,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 7.369,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 7.931,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 8.381,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 8.571,
+   "tipo": "teclado",
+   "intensidad": 0.35
+  },
+  {
+   "t": 8.931,
+   "tipo": "sello",
+   "intensidad": 0.75
+  },
+  {
+   "t": 8.951,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 9.001,
+   "tipo": "golpe",
+   "intensidad": 0.4
+  },
+  {
+   "t": 9.171,
+   "tipo": "pop",
+   "intensidad": 0.45
+  },
+  {
+   "t": 9.994,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.738,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 11.501,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 11.541,
+   "tipo": "zas",
+   "intensidad": 0.4
+  },
+  {
+   "t": 11.561,
+   "tipo": "zas",
+   "intensidad": 0.42
+  },
+  {
+   "t": 12.216,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 12.726,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 13.236,
+   "tipo": "tic",
+   "intensidad": 0.22
+  },
+  {
+   "t": 13.686,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 13.896,
+   "tipo": "teclado",
+   "intensidad": 0.35
+  },
+  {
+   "t": 14.256,
+   "tipo": "sello",
+   "intensidad": 0.75
+  },
+  {
+   "t": 14.276,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 14.326,
+   "tipo": "golpe",
+   "intensidad": 0.4
+  },
+  {
+   "t": 14.496,
+   "tipo": "pop",
+   "intensidad": 0.45
+  },
+  {
+   "t": 15.218,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 15.859,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 16.501,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 16.621,
+   "tipo": "pop",
+   "intensidad": 0.38
+  },
+  {
+   "t": 17.644,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 21.256,
+   "tipo": "boing",
+   "intensidad": 0.4
+  },
+  {
+   "t": 21.306,
+   "tipo": "ding",
+   "intensidad": 0.35
+  },
+  {
+   "t": 21.756,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 22.056,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 22.256,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 24.981,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 25.281,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 25.581,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 25.741,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 25.831,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 26.91,
+   "tipo": "boing",
+   "intensidad": 0.22
+  }
+ ],
+ "fotogramas": 825,
+ "tiempo_render_s": 114.1,
+ "tiempos_s": {
+  "preparar": 10.92,
+  "dibujar_y_codificar": 105.52
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_vf_comic",
+ "familia": "reel_quiz",
+ "variante": "rasca",
+ "sistema": "vivax-comic-1",
+ "muestras": [
+  {
+   "t": 0.0,
+   "que": "fotograma 0: gancho y ronda I"
+  },
+  {
+   "t": 2.8,
+   "que": "I · cuenta atrás"
+  },
+  {
+   "t": 3.8,
+   "que": "I · ¡sello!"
+  },
+  {
+   "t": 4.9,
+   "que": "I · la prueba"
+  },
+  {
+   "t": 6.7,
+   "que": "II · entra"
+  },
+  {
+   "t": 8.2333,
+   "que": "II · cuenta atrás"
+  },
+  {
+   "t": 9.1667,
+   "que": "II · ¡sello!"
+  },
+  {
+   "t": 10.2667,
+   "que": "II · la prueba"
+  },
+  {
+   "t": 12.1,
+   "que": "III · entra"
+  },
+  {
+   "t": 13.5333,
+   "que": "III · cuenta atrás"
+  },
+  {
+   "t": 14.4667,
+   "que": "III · ¡sello!"
+  },
+  {
+   "t": 15.5667,
+   "que": "III · la prueba"
+  },
+  {
+   "t": 17.4,
+   "que": "conclusión: entra"
+  },
+  {
+   "t": 21.6667,
+   "que": "conclusión"
+  },
+  {
+   "t": 23.1667,
+   "que": "cierre: Oli"
+  },
+  {
+   "t": 25.5667,
+   "que": "¡Continuará!"
+  },
+  {
+   "t": 27.4667,
+   "que": "último fotograma"
+  }
+ ],
+ "reparto_personajes": [
+  [
+   "salero",
+   "naranja",
+   "terron",
+   "fresa",
+   "huevo"
+  ],
+  [
+   "gota",
+   "brocoli",
+   "naranja",
+   "zanahoria",
+   "etiqueta"
+  ],
+  [
+   "pan",
+   "naranja",
+   "salero",
+   "aguacate",
+   "etiqueta"
+  ]
+ ],
+ "linea_de_tiempo": {
+  "dur": 27.5,
+  "cortes": [
+   0.0,
+   6.086,
+   11.481,
+   16.501,
+   21.756
+  ],
+  "t_ono": 25.281,
+  "t_anz": 25.581,
+  "rondas": [
+   {
+    "t_in": 0.0,
+    "t0": 0.021,
+    "buzz": 2.961,
+    "tv": 3.606,
+    "pasos": [
+     0.621,
+     1.566,
+     2.511
+    ],
+    "t_out": 5.786
+   },
+   {
+    "t_in": 6.086,
+    "t0": 6.206,
+    "buzz": 8.381,
+    "tv": 8.951,
+    "pasos": [
+     6.806,
+     7.369,
+     7.931
+    ],
+    "t_out": 11.181
+   },
+   {
+    "t_in": 11.481,
+    "t0": 11.616,
+    "buzz": 13.686,
+    "tv": 14.276,
+    "pasos": [
+     12.216,
+     12.726,
+     13.236
+    ],
+    "t_out": 17.001
+   }
+  ]
+ },
+ "avisos_plantilla": [
+  "fecha 2027-01-06 fuera del calendario (5-nov a 31-dic)",
+  "afirmaciones[0]: la voz no dice la afirmación tal cual: el barrido de renglones va por tiempo, no palabra a palabra",
+  "afirmaciones[1]: la voz no dice la afirmación tal cual: el barrido de renglones va por tiempo, no palabra a palabra",
+  "afirmaciones[2]: la voz no dice la afirmación tal cual: el barrido de renglones va por tiempo, no palabra a palabra",
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: CUR-1702, CUR-1706, MIT-181, VIT-064",
+  "controles: [texto IA (diapositivas)] TX-LEX-06: «Clave» o adjetivo de importancia (fundamental, esencial, imprescindible). Sale en: «eite y agua: tres frases clave.  más de la mitad de sus»",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #jamon #aceitedeoliva #manganeso #nutricion»",
+  "controles: [texto IA (pie)] TX-LEX-06: «Clave» o adjetivo de importancia (fundamental, esencial, imprescindible). Sale en: «eite y agua: tres frases clave.  La grasa de la bellota»"
+ ],
+ "limpio": true
+}

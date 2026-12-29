@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270104-cxvf-2100-chocolate-huevo-turron",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-267",
+    "MIT-268",
+    "MIT-302",
+    "VIT-062"
+  ],
+  "titulo": "[CXVF] Chocolate, huevo y turrón: ¿cuántas clavas?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Chocolate, huevo y turrón: ¿cuántas clavas?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "En España la ley fija un mínimo propio para chocolate negro.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no define el «chocolate negro»",
+      "dato": "RD 1055/2003"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El chocolate blanco es una denominación legal.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "es una denominación legal",
+      "dato": "20 % manteca"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "En el turrón, calidad suprema es puro marketing.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "son calidades legales del turrón",
+      "dato": "mínimo almendra"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El selenio contribuye a la función tiroidea normal.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de selenio. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el selenio?",
+      "vit": "VIT-062"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien discute por el chocolate blanco y el turrón.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Mañana, cómo la vitamina C afecta o no a los resfriados."
+    }
+  ],
+  "pie_instagram": "Chocolate, huevo y turrón: ¿cuántas clavas?\n\nEn España la ley fija un mínimo propio para chocolate negro. Falso: no define el «chocolate negro» (RD 1055/2003).\nEl chocolate blanco es una denominación legal. Verdadero: es una denominación legal (20 % manteca).\nEn el turrón, calidad suprema es puro marketing. Falso: son calidades legales del turrón (mínimo almendra).\n\nY para qué sirve: El selenio contribuye a la función tiroidea normal. Es una declaración autorizada en la UE para alimentos que son fuente de selenio; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien discute por el chocolate blanco y el turrón.\nMañana, cómo la vitamina C afecta o no a los resfriados.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#chocolate #turron #selenio #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como la encuesta de historia (BM), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Chocolate, huevo y turrón: ¿cuántas clavas? I. En España la ley fija un mínimo propio para chocolate negro. Sello: Falso. La prueba: no define el «chocolate negro» (Chocolate negro), RD 1055/2003. Un terrón de azúcar se queda con la boca abierta. II. El chocolate blanco es una denominación legal. Sello: Verdadero. La prueba: es una denominación legal (Chocolate blanco), 20 % manteca. Un vaso de leche lo celebra. III. En el turrón, calidad suprema es puro marketing. Sello: Falso. La prueba: son calidades legales del turrón (Turrón suprema), mínimo almendra. Una nuez se queda con la boca abierta. ¿Para qué sirve el selenio? Selenio: El selenio contribuye a la función tiroidea normal. Cierre: Oli saluda y dice «Mándaselo a quien discute por el chocolate blanco y el turrón». Una ráfaga dice «¡Continuará!». Mañana, cómo la vitamina C afecta o no a los resfriados."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-04",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como la encuesta de historia (BM), quiz de ideas) · spec n1-lx-20270104-2100-chocolate-huevo-turron · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270104-2100-chocolate-huevo-turron",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "encuesta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Real Decreto 1055/2003, Reglamentación técnico-sanitaria sobre los productos de cacao y…; Real Decreto 1055/2003; USDA FoodData Central, SR Legacy. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

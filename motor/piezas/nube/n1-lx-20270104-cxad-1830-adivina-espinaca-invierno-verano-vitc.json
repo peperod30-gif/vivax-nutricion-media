@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270104-cxad-1830-adivina-espinaca-invierno-verano-vitc",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-381"
+  ],
+  "titulo": "[CXAD] ¿Cuánta vitamina C trae la espinaca en invierno?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Cuánta vitamina C trae la espinaca en {invierno}?",
+      "opciones": [
+        "180 mg/kg",
+        "298 mg/kg",
+        "436 mg/kg"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "436 mg/kg",
+      "cifra": "436",
+      "texto": "frente a 180 en verano",
+      "unidad": "mg/kg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡DEPENDE!"
+      ],
+      "texto": "En verano y otoño bajó a 180 mg/kg, menos de la mitad que en invierno.",
+      "fuente": "Muestreo en un mercado concreto de EE. UU. Puede variar según cultivo y transporte.",
+      "titulo": "¿La fruta de temporada siempre lleva más?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien compra espinacas todo el año igual.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, para qué sirve el zinc en tu cuerpo."
+    }
+  ],
+  "pie_instagram": "¿Cuánta vitamina C trae la espinaca en invierno?\n\nLas tres respuestas: A) 180 mg/kg, B) 298 mg/kg, C) 436 mg/kg.\nLa respuesta es la C: 436 mg/kg, 436 mg/kg frente a 180 en verano.\nVeredicto: ¡Depende! En verano y otoño bajó a 180 mg/kg, menos de la mitad que en invierno.\n\nY el dato final: La estación cambia la vitamina C en algunas verduras como la espinaca o la naranja. Muestreo en un mercado concreto de EE. UU. Puede variar según cultivo y transporte.\n\n¿Cuál habías dicho tú?\nMándaselo a quien compra espinacas todo el año igual.\nLuego, para qué sirve el zinc en tu cuerpo.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#espinaca #temporada #vitaminac #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el plató de pulsadores (BJ), con Oli, la aceituna de Vivax, de presentadora. ¿Cuánta vitamina C trae la espinaca en invierno? Las tres respuestas: A, 180 mg/kg, B, 298 mg/kg, C, 436 mg/kg. La mecánica descubre la respuesta: 436 mg/kg. La cifra: 436 mg/kg frente a 180 en verano. ¿La fruta de temporada siempre lleva más? Sello: ¡DEPENDE! En verano y otoño bajó a 180 mg/kg, menos de la mitad que en invierno. Cierre: Oli saluda y dice «Mándaselo a quien compra espinacas todo el año igual». Una ráfaga dice «¡Continuará!». Luego, para qué sirve el zinc en tu cuerpo."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-04",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el plató de pulsadores (BJ), limpio) · spec n1-lux-20270104-1830-adivina-espinaca-invierno-verano-vitc",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270104-1830-adivina-espinaca-invierno-verano-vitc",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "plato",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "depende",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Phillips KM et al. (2018). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}
