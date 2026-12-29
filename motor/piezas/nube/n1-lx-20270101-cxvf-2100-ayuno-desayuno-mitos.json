@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270101-cxvf-2100-ayuno-desayuno-mitos",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-009",
+    "MIT-146",
+    "MIT-010",
+    "VIT-056"
+  ],
+  "titulo": "[CXVF] Ayuno y desayuno: cuántas aciertas hoy.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Ayuno y desayuno: cuántas aciertas hoy."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El ayuno intermitente siempre pierde más peso.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no significativa",
+      "dato": "doce meses"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Saltarse el desayuno frena tu metabolismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no cambió el metabolismo en reposo",
+      "dato": "seis semanas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Hay que comer cada tres horas para acelerar.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "casi no cambia el gasto energético",
+      "dato": "calorías iguales"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El magnesio ayuda a disminuir el cansancio y la fatiga.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de magnesio. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el magnesio?",
+      "vit": "VIT-056"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien pone alarma para comer cada tres horas.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, qué alimento llenó más por caloría."
+    }
+  ],
+  "pie_instagram": "Ayuno y desayuno: cuántas aciertas hoy.\n\nEl ayuno intermitente siempre pierde más peso. Falso: no significativa (doce meses).\nSaltarse el desayuno frena tu metabolismo. Falso: no cambió el metabolismo en reposo (seis semanas).\nHay que comer cada tres horas para acelerar. Falso: casi no cambia el gasto energético (calorías iguales).\n\nY para qué sirve: El magnesio ayuda a disminuir el cansancio y la fatiga. Es una declaración autorizada en la UE para alimentos que son fuente de magnesio; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien pone alarma para comer cada tres horas.\nDespués, qué alimento llenó más por caloría.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#ayuno #desayuno #magnesio #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el videojuego de plataformas (BE), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Ayuno y desayuno: cuántas aciertas hoy. I. El ayuno intermitente siempre pierde más peso. Sello: Falso. La prueba: no significativa (Ayuno vs calorías), doce meses. Una rebanada de pan se queda con la boca abierta. II. Saltarse el desayuno frena tu metabolismo. Sello: Falso. La prueba: no cambió el metabolismo en reposo (Metabolismo estable), seis semanas. Un huevo se queda con la boca abierta. III. Hay que comer cada tres horas para acelerar. Sello: Falso. La prueba: casi no cambia el gasto energético (Cada tres horas), calorías iguales. Un plátano se queda con la boca abierta. ¿Para qué sirve el magnesio? Magnesio: El magnesio ayuda a disminuir el cansancio y la fatiga. Cierre: Oli saluda y dice «Mándaselo a quien pone alarma para comer cada tres horas». Una ráfaga dice «¡Continuará!». Después, qué alimento llenó más por caloría."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-01",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el videojuego de plataformas (BE), quiz de ideas) · spec n1-lx-20270101-2100-ayuno-desayuno-mitos · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270101-2100-ayuno-desayuno-mitos",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "juego",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Liu D et al. NEJM 2022; Lowe DA et al. JAMA Intern Med 2020; Betts JA et al. Am J Clin Nutr 2014; Dhurandhar EJ et al. Am J Clin Nutr 2014; Schoenfeld BJ, Aragon AA, Krieger JW; revisión sistemática de frecuencia de comidas (2015). Y 1 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

@@ -1,0 +1,84 @@
+{
+  "id": "n1-lx-20270103-cxad-1830-adivina-agua-espana-de-comida",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1806",
+    "CUR-1803"
+  ],
+  "titulo": "[CXAD] En España, ¿qué porcentaje del agua llega de la comida?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "En España, ¿qué porcentaje del agua llega de la {comida}?",
+      "opciones": [
+        "Cinco %",
+        "Treinta y dos %",
+        "Sesenta %"
+      ],
+      "kicker": "A · B · C"
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Treinta y dos %",
+      "cifra": "32",
+      "texto": "del agua llega de comida",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El 68 % llegó por bebidas y el resto en frutas, verduras y platos.",
+      "fuente": "Encuesta española ANIBES en condiciones normales. Con calor o deporte cambia la necesidad.",
+      "titulo": "¿Solo cuenta el agua del vaso?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien sufre contando vasos de agua al día.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, tres mitos clásicos del gimnasio."
+    }
+  ],
+  "pie_instagram": "En España, ¿qué porcentaje del agua llega de la comida?\n\nLas tres respuestas: A) Cinco %, B) Treinta y dos %, C) Sesenta %.\nLa respuesta es la B: treinta y dos %, 32 % del agua llega de comida.\nVeredicto: ¡Realidad! El 68 % llegó por bebidas y el resto en frutas, verduras y platos.\n\nY el dato final: Las referencias europeas hablan de agua total: bebidas de todo tipo más humedad de los alimentos. Encuesta española ANIBES en condiciones normales. Con calor o deporte cambia la necesidad.\n\n¿Cuál habías dicho tú?\nMándaselo a quien sufre contando vasos de agua al día.\nMás tarde, tres mitos clásicos del gimnasio.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#hidratacion #agua #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora. En España, ¿qué porcentaje del agua llega de la comida? Las tres respuestas: A, Cinco %, B, Treinta y dos %, C, Sesenta %. La mecánica descubre la respuesta: Treinta y dos %. La cifra: 32 % del agua llega de comida. ¿Solo cuenta el agua del vaso? Sello: ¡REALIDAD! El 68 % llegó por bebidas y el resto en frutas, verduras y platos. Cierre: Oli saluda y dice «Mándaselo a quien sufre contando vasos de agua al día». Una ráfaga dice «¡Continuará!». Más tarde, tres mitos clásicos del gimnasio."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-03",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la ruleta (BC), limpio) · spec n1-lux-20270103-1830-adivina-agua-espana-de-comida",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270103-1830-adivina-agua-espana-de-comida",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Nissensohn M et al. (2016), ANIBES; EFSA (2010). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270101-cxad-1830-adivina-saciedad-patata-cruasan",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1141",
+    "CUR-1143"
+  ],
+  "titulo": "[CXAD] A mismas calorías, ¿qué alimento sació más?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "A mismas calorías, ¿qué alimento {sació} más?",
+      "opciones": [
+        "Pan blanco",
+        "Un cruasán",
+        "Patata cocida"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Patata cocida",
+      "cifra": "38",
+      "texto": "y la patata lideró en 2 h",
+      "unidad": "alimentos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "La patata cocida lideró la lista de treinta y ocho alimentos en dos horas.",
+      "fuente": "Índice medido con raciones de igual energía en adultos. No es una lista de alimentos prohibidos.",
+      "titulo": "¿Por qué unos llenan más que otros?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien aún le tiene miedo a la patata cocida.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, para qué sirve la vitamina K."
+    }
+  ],
+  "pie_instagram": "A mismas calorías, ¿qué alimento sació más?\n\nLas tres respuestas: A) Pan blanco, B) Un cruasán, C) Patata cocida.\nLa respuesta es la C: patata cocida, 38 alimentos y la patata lideró en 2 h.\nVeredicto: ¡Realidad! La patata cocida lideró la lista de treinta y ocho alimentos en dos horas.\n\nY el dato final: Los alimentos que más saciaron solían pesar más por ración y traer más agua, fibra o proteína. Índice medido con raciones de igual energía en adultos. No es una lista de alimentos prohibidos.\n\n¿Cuál habías dicho tú?\nMándaselo a quien aún le tiene miedo a la patata cocida.\nMás tarde, para qué sirve la vitamina K.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#saciedad #patata #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. A mismas calorías, ¿qué alimento sació más? Las tres respuestas: A, Pan blanco, B, Un cruasán, C, Patata cocida. La mecánica descubre la respuesta: Patata cocida. La cifra: 38 alimentos y la patata lideró en 2 h. ¿Por qué unos llenan más que otros? Sello: ¡REALIDAD! La patata cocida lideró la lista de treinta y ocho alimentos en dos horas. Cierre: Oli saluda y dice «Mándaselo a quien aún le tiene miedo a la patata cocida». Una ráfaga dice «¡Continuará!». Más tarde, para qué sirve la vitamina K."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-01",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20270101-1830-adivina-saciedad-patata-cruasan",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270101-1830-adivina-saciedad-patata-cruasan",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Holt SH et al. (1995), Eur J Clin Nutr. Raciones isoenergéticas de 1.000 kJ. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

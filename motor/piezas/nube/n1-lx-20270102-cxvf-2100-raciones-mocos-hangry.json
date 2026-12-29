@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270102-cxvf-2100-raciones-mocos-hangry",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1233",
+    "CUR-1781",
+    "CUR-1062",
+    "VIT-057"
+  ],
+  "titulo": "[CXVF] Raciones, leche y hambre: ¿cuántas aciertas?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Raciones, leche y hambre: ¿cuántas aciertas?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Con ojos vendados no comes más si doblan plato.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "comieron más y dieron bocados",
+      "dato": "con treinta adultos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Beber leche con catarro te llena de mocos.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no se asoció a más mocos",
+      "dato": "pesando pañuelos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El hambre cambia cómo juzgas a otra persona.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "sintieron más emociones desagradables",
+      "dato": "en laboratorio"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "El potasio contribuye al funcionamiento normal de los músculos.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de potasio. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve el potasio?",
+      "vit": "VIT-057"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien se pone de mal humor cuando tiene hambre.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Mañana seguimos con magnesio, agua y gimnasio."
+    }
+  ],
+  "pie_instagram": "Raciones, leche y hambre: ¿cuántas aciertas?\n\nCon ojos vendados no comes más si doblan plato. Falso: comieron más y dieron bocados (con treinta adultos).\nBeber leche con catarro te llena de mocos. Falso: no se asoció a más mocos (pesando pañuelos).\nEl hambre cambia cómo juzgas a otra persona. Verdadero: sintieron más emociones desagradables (en laboratorio).\n\nY para qué sirve: El potasio contribuye al funcionamiento normal de los músculos. Es una declaración autorizada en la UE para alimentos que son fuente de potasio; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien se pone de mal humor cuando tiene hambre.\nMañana seguimos con magnesio, agua y gimnasio.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#curiosidades #potasio #psicologia #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el meme de ojos (AS), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Raciones, leche y hambre: ¿cuántas aciertas? I. Con ojos vendados no comes más si doblan plato. Sello: Falso. La prueba: comieron más y dieron bocados (Ojos vendados), con treinta adultos. Una rebanada de pan se queda con la boca abierta. II. Beber leche con catarro te llena de mocos. Sello: Falso. La prueba: no se asoció a más mocos (Leche y mocos), pesando pañuelos. Un vaso de leche se queda con la boca abierta. III. El hambre cambia cómo juzgas a otra persona. Sello: Verdadero. La prueba: sintieron más emociones desagradables (Efecto hangry), en laboratorio. Un salero lo celebra. ¿Para qué sirve el potasio? Potasio: El potasio contribuye al funcionamiento normal de los músculos. Cierre: Oli saluda y dice «Mándaselo a quien se pone de mal humor cuando tiene hambre». Una ráfaga dice «¡Continuará!». Mañana seguimos con magnesio, agua y gimnasio."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el meme de ojos (AS), quiz de ideas) · spec n1-lx-20270102-2100-raciones-mocos-hangry · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270102-2100-raciones-mocos-hangry",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "meme",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Burger KS, Fisher JO, Johnson SL. Mechanisms behind the portion size effect: visibility…; Pinnock CB, Graham NM, Mylvaganam A, Douglas RM. Relationship between milk intake and…; MacCormack JK, Lindquist KA. Feeling hangry? When hunger is conceptualized as emotion.…. Y 1 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

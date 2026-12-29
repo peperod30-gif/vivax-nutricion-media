@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270102-cxad-1830-adivina-sueno-corto-grelina",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-61"
+  ],
+  "titulo": "[CXAD] Dormir poco dos noches, ¿cuánto subió la grelina?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Dormir poco dos noches, ¿cuánto {subió} la grelina?",
+      "opciones": [
+        "Casi nada",
+        "Un diez %",
+        "Un veintiocho %"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Un veintiocho %",
+      "cifra": "28",
+      "texto": "más grelina tras dormir poco",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El hambre subió un 24 % y tiró más hacia comida muy calórica.",
+      "fuente": "Datos en doce hombres jóvenes con dieta controlada. No es una promesa de pérdida de peso.",
+      "titulo": "¿Por qué dormir mal da más antojos?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien trasnocha y termina asaltando la nevera.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, tres mitos del azúcar y la miel."
+    }
+  ],
+  "pie_instagram": "Dormir poco dos noches, ¿cuánto subió la grelina?\n\nLas tres respuestas: A) Casi nada, B) Un diez %, C) Un veintiocho %.\nLa respuesta es la C: un veintiocho %, 28 % más grelina tras dormir poco.\nVeredicto: ¡Realidad! El hambre subió un 24 % y tiró más hacia comida muy calórica.\n\nY el dato final: Con sueño recortado, la grelina subió un 28 % y el apetito por hidratos densos creció claramente. Datos en doce hombres jóvenes con dieta controlada. No es una promesa de pérdida de peso.\n\n¿Cuál habías dicho tú?\nMándaselo a quien trasnocha y termina asaltando la nevera.\nLuego, tres mitos del azúcar y la miel.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#sueno #hambre #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el gran premio (BK), con Oli, la aceituna de Vivax, de presentadora. Dormir poco dos noches, ¿cuánto subió la grelina? Las tres respuestas: A, Casi nada, B, Un diez %, C, Un veintiocho %. La mecánica descubre la respuesta: Un veintiocho %. La cifra: 28 % más grelina tras dormir poco. ¿Por qué dormir mal da más antojos? Sello: ¡REALIDAD! El hambre subió un 24 % y tiró más hacia comida muy calórica. Cierre: Oli saluda y dice «Mándaselo a quien trasnocha y termina asaltando la nevera». Una ráfaga dice «¡Continuará!». Luego, tres mitos del azúcar y la miel."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el gran premio (BK), limpio) · spec n1-lux-20270102-1830-adivina-sueno-corto-grelina",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270102-1830-adivina-sueno-corto-grelina",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "carrera",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Spiegel K et al. (2004), Ann Intern Med. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

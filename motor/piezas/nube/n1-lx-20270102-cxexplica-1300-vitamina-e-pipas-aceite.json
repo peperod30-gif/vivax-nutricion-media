@@ -1,0 +1,110 @@
+{
+  "id": "n1-lx-20270102-cxexplica-1300-vitamina-e-pipas-aceite",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-010",
+    "VIT-012",
+    "VIT-009"
+  ],
+  "titulo": "[CXEXPLICA] Para qué sirve la vitamina E",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Vitaminas por dentro",
+      "titulo": "Para qué sirve la {vitamina} E",
+      "dice": [
+        "¿EH?"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Pipas en cabeza",
+      "dice": [
+        "¡TACHÁN!"
+      ],
+      "cifra": "35,2",
+      "unidad": "mg",
+      "texto": "por cada 100 g peladas",
+      "voz": "Para qué sirve la vitamina E."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Almendras y aceite",
+      "dice": [
+        "¡HALA!"
+      ],
+      "cifra": "25,6",
+      "unidad": "mg",
+      "texto": "y aceite de oliva 14,4 mg",
+      "voz": "Muchos piensan solo en aceite de oliva,"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Ojo con suplementos",
+      "dice": [
+        "¡OJO!"
+      ],
+      "voz": "pero las pipas de girasol tienen más del doble por cien gramos."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "Función autorizada",
+      "resalte": "Vitamina E",
+      "frase": "La vitamina E contribuye a la protección de las células frente al daño oxidativo.",
+      "vit": "VIT-009",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos fuente de vitamina E. No es consejo personal.",
+      "voz": "La vitamina E contribuye a la protección de las células frente al daño oxidativo. Y con suplementos,"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien no suelta la bolsa de pipas.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "A las diez, quiz de ojos vendados, leche y enfado."
+    }
+  ],
+  "pie_instagram": "Para qué sirve la vitamina E\n\nI · Pipas en cabeza: traen 35,2 mg por cada 100 g peladas.\nII · Almendras y aceite: almendras 25,6 mg y aceite de oliva 14,4 mg.\nIII · Ojo con suplementos: dosis altas a diario no tienen pruebas claras.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nY para qué sirve: La vitamina E contribuye a la protección de las células frente al daño oxidativo. Es una declaración autorizada en la UE para alimentos que son fuente de vitamina E; no es una recomendación personal.\n\n¿Qué paso no conocías?\nMándaselo a quien no suelta la bolsa de pipas.\nA las diez, quiz de ojos vendados, leche y enfado.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminae #vitaminas #pipas #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, sobre un fondo de rayos de tebeo, con los muñecos en una mesa; subtítulos grandes de la voz palabra a palabra. Portada: una nuez con cara se sorprende bajo el titular «Para qué sirve la vitamina E», con una gota de aceite, una fresa y un limón alrededor. Vitaminas por dentro. I. Pipas en cabeza. Oli, la aceituna de Vivax, que presenta el dibujo del alimento en una pegatina, reacciona y los demás muñecos también. La cifra salta en una pegatina: 35,2 mg por cada 100 g peladas. II. Almendras y aceite. Una nuez reacciona y los demás muñecos también. La cifra salta en una pegatina: 25,6 mg y aceite de oliva 14,4 mg. III. Ojo con suplementos. Una gota de aceite reacciona y los demás muñecos también. Función autorizada. Vitamina E: la vitamina E contribuye a la protección de las células frente al daño oxidativo. Una nuez levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien no suelta la bolsa de pipas». Una ráfaga dice «¡Continuará!». A las diez, quiz de ojos vendados, leche y enfado."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "Vitaminas por dentro",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «mesa», plató de rayos con mesa y público (el prototipo QB); piel de dibujos de la familia reel_explica) · spec n1-cx-20270102-1300-vitamina-e-pipas-aceite",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "mesa",
+    "formato_visual_nombre": "plató de rayos con mesa y público (el prototipo QB)",
+    "spec_id": "n1-cx-20270102-1300-vitamina-e-pipas-aceite",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: USDA FoodData Central SR Legacy; NHS Vitamins and minerals; Reglamento (UE) 432/2012. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Vitaminas por dentro",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270102-cxad-1830-adivina-microondas-vitamina-c-espinaca",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-183"
+  ],
+  "titulo": "[CXAD] Al cocinar espinacas, ¿qué retuvo más vitamina C?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Al cocinar espinacas, ¿qué retuvo {más vitamina C}?",
+      "opciones": [
+        "Hervir en agua",
+        "Microondas seco",
+        "Igual las dos"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Microondas seco",
+      "cifra": "91,10",
+      "texto": "de vit. C al microondas",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡DEPENDE!"
+      ],
+      "texto": "Hervidas retuvieron solo el 40,12 % porque el agua se lleva la vitamina C.",
+      "fuente": "Datos a 700 vatios sin agua en pruebas culinarias. No es una regla única para todo alimento.",
+      "titulo": "¿El microondas destruye los nutrientes?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien todavía le tiene manía al microondas.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, para qué sirve la vitamina E."
+    }
+  ],
+  "pie_instagram": "Al cocinar espinacas, ¿qué retuvo más vitamina C?\n\nLas tres respuestas: A) Hervir en agua, B) Microondas seco, C) Igual las dos.\nLa respuesta es la B: microondas seco, 91,10 % de vit. C al microondas.\nVeredicto: ¡Depende! Hervidas retuvieron solo el 40,12 % porque el agua se lleva la vitamina C.\n\nY el dato final: No siempre sale delante el microondas en cada verdura, pero hervir suele perder más vitaminas solubles. Datos a 700 vatios sin agua en pruebas culinarias. No es una regla única para todo alimento.\n\n¿Cuál habías dicho tú?\nMándaselo a quien todavía le tiene manía al microondas.\nLuego, para qué sirve la vitamina E.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#microondas #vitaminac #mitoorealidad #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el plató de pulsadores (BJ), con Oli, la aceituna de Vivax, de presentadora. Al cocinar espinacas, ¿qué retuvo más vitamina C? Las tres respuestas: A, Hervir en agua, B, Microondas seco, C, Igual las dos. La mecánica descubre la respuesta: Microondas seco. La cifra: 91,10 % de vit. C al microondas. ¿El microondas destruye los nutrientes? Sello: ¡DEPENDE! Hervidas retuvieron solo el 40,12 % porque el agua se lleva la vitamina C. Cierre: Oli saluda y dice «Mándaselo a quien todavía le tiene manía al microondas». Una ráfaga dice «¡Continuará!». Luego, para qué sirve la vitamina E."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el plató de pulsadores (BJ), limpio) · spec n1-lux-20270102-1830-adivina-microondas-vitamina-c-espinaca",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270102-1830-adivina-microondas-vitamina-c-espinaca",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "plato",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "depende",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Lee S et al. (2018), Food Sci Biotechnol. Espinaca al microondas sin agua: 91,10 %; hervida: 40,12 %. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270101-cxad-1830-adivina-alcohol-cocinar-evapora",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-187"
+  ],
+  "titulo": "[CXAD] Tras quince minutos guisando vino, ¿cuánto alcohol queda?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Tras quince minutos guisando vino, ¿cuánto {alcohol} queda?",
+      "opciones": [
+        "Cero %",
+        "Cinco %",
+        "Cuarenta %"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Cuarenta %",
+      "cifra": "40",
+      "texto": "de alcohol tras 15 min",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡MITO!"
+      ],
+      "texto": "Incluso flameando se queda el 75 %. Hacen falta horas para bajarlo casi todo.",
+      "fuente": "Porcentajes de retención culinaria del USDA. Si evitas el alcohol, no lo uses al cocinar.",
+      "titulo": "¿El alcohol se evapora entero al cocinar?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien cocina con vino diciendo que se evapora.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, por qué tu estómago no se digiere solo."
+    }
+  ],
+  "pie_instagram": "Tras quince minutos guisando vino, ¿cuánto alcohol queda?\n\nLas tres respuestas: A) Cero %, B) Cinco %, C) Cuarenta %.\nLa respuesta es la C: cuarenta %, 40 % de alcohol tras 15 min.\nVeredicto: ¡Mito! Incluso flameando se queda el 75 %. Hacen falta horas para bajarlo casi todo.\n\nY el dato final: Según el USDA, tras dos horas y media queda un 5 % y en un líquido caliente sin hervir, un 85 %. Porcentajes de retención culinaria del USDA. Si evitas el alcohol, no lo uses al cocinar.\n\n¿Cuál habías dicho tú?\nMándaselo a quien cocina con vino diciendo que se evapora.\nLuego, por qué tu estómago no se digiere solo.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#cocina #mitoorealidad #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la máquina expendedora (DD), con Oli, la aceituna de Vivax, de presentadora. Tras quince minutos guisando vino, ¿cuánto alcohol queda? Las tres respuestas: A, Cero %, B, Cinco %, C, Cuarenta %. La mecánica descubre la respuesta: Cuarenta %. La cifra: 40 % de alcohol tras 15 min. ¿El alcohol se evapora entero al cocinar? Sello: ¡MITO! Incluso flameando se queda el 75 %. Hacen falta horas para bajarlo casi todo. Cierre: Oli saluda y dice «Mándaselo a quien cocina con vino diciendo que se evapora». Una ráfaga dice «¡Continuará!». Luego, por qué tu estómago no se digiere solo."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-01",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la máquina expendedora (DD), limpio) · spec n1-lux-20270101-1830-adivina-alcohol-cocinar-evapora",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270101-1830-adivina-alcohol-cocinar-evapora",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "maquina",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "mito",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: USDA Table of Nutrient Retention Factors (Release 6). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

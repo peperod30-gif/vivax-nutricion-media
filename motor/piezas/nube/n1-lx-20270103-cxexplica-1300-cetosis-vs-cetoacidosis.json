@@ -1,0 +1,114 @@
+{
+  "id": "n1-lx-20270103-cxexplica-1300-cetosis-vs-cetoacidosis",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1892",
+    "MIT-011"
+  ],
+  "titulo": "[CXEXPLICA] Cetosis no es cetoacidosis",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Ciencia del ayuno",
+      "titulo": "Cetosis no es {cetoacidosis}",
+      "dice": [
+        "¡ÑAM!"
+      ],
+      "sigue": [
+        "Menú del día"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Qué son las cetonas",
+      "dice": [
+        "¡OJO!"
+      ],
+      "sigue": [
+        "De primero"
+      ],
+      "voz": "Las cetonas las fabrica el hígado desde grasas cuando falta glucosa."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Cetosis nutricional",
+      "dice": [
+        "¡EH!"
+      ],
+      "sigue": [
+        "De segundo"
+      ],
+      "voz": "En cetosis nutricional,"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Cetoacidosis",
+      "dice": [
+        "¡HOP!"
+      ],
+      "sigue": [
+        "De postre"
+      ],
+      "voz": "la sangre conserva su pH normal."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "La diferencia clave",
+      "resalte": "Seguridad",
+      "frase": "No son lo mismo: la cetoacidosis aparece en lactancia, falta de insulina o ciertos fármacos.",
+      "fuente": "Aviso: si tienes diabetes, lactancia o tomas inhibidores SGLT2, consulta antes de hacer ayuno o keto.",
+      "voz": "La cetoacidosis es una urgencia en casos concretos como déficit de insulina o ciertos fármacos."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien mezcla cetosis con cetoacidosis.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Último de la semana: pan congelado, arroz y huevos."
+    }
+  ],
+  "pie_instagram": "Cetosis no es cetoacidosis\n\nI · Qué son las cetonas: el hígado las fabrica a partir de grasa.\nII · Cetosis nutricional: cetonas moderadas y sangre con pH normal.\nIII · Cetoacidosis: cetonas altas con acidosis en casos de riesgo.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nSeguridad: no son lo mismo: la cetoacidosis aparece en lactancia, falta de insulina o ciertos fármacos.\n\n¿Qué paso no conocías?\nMándaselo a quien mezcla cetosis con cetoacidosis.\nÚltimo de la semana: pan congelado, arroz y huevos.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#cetosis #ayuno #salud #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como el menú del día en una pizarra de bar, con Oli de camarero y comensales asomados a la barra; subtítulos grandes de la voz palabra a palabra. Portada: una naranja con cara se sorprende bajo el titular «Cetosis no es cetoacidosis», con un aguacate, un vaso de leche y una manzana alrededor. Ciencia del ayuno. I. Qué son las cetonas. Un aguacate reacciona y los demás muñecos también. II. Cetosis nutricional. Un huevo reacciona y los demás muñecos también. III. Cetoacidosis. Una nuez reacciona y los demás muñecos también. La diferencia clave. Seguridad: no son lo mismo: la cetoacidosis aparece en lactancia, falta de insulina o ciertos fármacos. Un aguacate levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien mezcla cetosis con cetoacidosis». Una ráfaga dice «¡Continuará!». Último de la semana: pan congelado, arroz y huevos."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-03",
+    "serie": "Ciencia del ayuno",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «pizarra», menú del día en la pizarra con camarero y comensales (BI); piel de dibujos de la familia reel_explica) · spec n1-cx-20270103-1300-cetosis-vs-cetoacidosis",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "pizarra",
+    "formato_visual_nombre": "menú del día en la pizarra con camarero y comensales (BI)",
+    "spec_id": "n1-cx-20270103-1300-cetosis-vs-cetoacidosis",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Mitchell GA et al. (1995); revisiones clínicas sobre cetosis frente a cetoacidosis. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Ciencia del ayuno",
+  "pilar_plan": "ensenar"
+}

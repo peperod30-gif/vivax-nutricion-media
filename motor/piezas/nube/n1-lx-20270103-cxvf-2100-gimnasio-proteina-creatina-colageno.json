@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270103-cxvf-2100-gimnasio-proteina-creatina-colageno",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-321",
+    "MIT-326",
+    "MIT-323",
+    "VIT-059"
+  ],
+  "titulo": "[CXVF] Gym: proteína, creatina y colágeno.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Gym: proteína, creatina y colágeno."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Si no tomas proteína en media hora, pierdes el entreno.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no cambió la fuerza",
+      "dato": "23 trabajos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La creatina daña los riñones por sí sola.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "sin diferencias en la urea",
+      "dato": "metaanálisis 2026"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El colágeno cuida articulaciones según la UE.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no se ha establecido una relación",
+      "dato": "según EFSA"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Las proteínas contribuyen a conservar la masa muscular.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de proteínas. No es una recomendación personal.",
+      "titulo": "¿Para qué sirven las proteínas?",
+      "vit": "VIT-059"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a tu colega del gym que corre al batido.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, cuántas calorías reales absorbes de una almendra."
+    }
+  ],
+  "pie_instagram": "Gym: proteína, creatina y colágeno.\n\nSi no tomas proteína en media hora, pierdes el entreno. Falso: no cambió la fuerza (23 trabajos).\nLa creatina daña los riñones por sí sola. Falso: sin diferencias en la urea (metaanálisis 2026).\nEl colágeno cuida articulaciones según la UE. Falso: no se ha establecido una relación (según EFSA).\n\nY para qué sirve: Las proteínas contribuyen a conservar la masa muscular. Es una declaración autorizada en la UE para alimentos que son fuente de proteínas; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a tu colega del gym que corre al batido.\nDespués, cuántas calorías reales absorbes de una almendra.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#gimnasio #proteina #creatina #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Gym: proteína, creatina y colágeno. I. Si no tomas proteína en media hora, pierdes el entreno. Sello: Falso. La prueba: no cambió la fuerza (Ventana anabólica), 23 trabajos. Un huevo se queda con la boca abierta. II. La creatina daña los riñones por sí sola. Sello: Falso. La prueba: sin diferencias en la urea (Creatina y riñón), metaanálisis 2026. Oli, la aceituna de Vivax se queda con la boca abierta. III. El colágeno cuida articulaciones según la UE. Sello: Falso. La prueba: no se ha establecido una relación (Colágeno y UE), según EFSA. Una sardina se queda con la boca abierta. ¿Para qué sirven las proteínas? Proteínas: Las proteínas contribuyen a conservar la masa muscular. Cierre: Oli saluda y dice «Mándaselo a tu colega del gym que corre al batido». Una ráfaga dice «¡Continuará!». Después, cuántas calorías reales absorbes de una almendra."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-03",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como la ruleta (BC), quiz de ideas) · spec n1-lx-20270103-2100-gimnasio-proteina-creatina-colageno · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270103-2100-gimnasio-proteina-creatina-colageno",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Schoenfeld BJ, Aragon AA, Krieger JW. J Int Soc Sports Nutr 2013; Tsiaras A et al. J Ren Nutr 2026. Int Urol Nephrol 2026; EFSA Journal 2011; Reglamento 379/2012. Int J Dermatol 2021. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

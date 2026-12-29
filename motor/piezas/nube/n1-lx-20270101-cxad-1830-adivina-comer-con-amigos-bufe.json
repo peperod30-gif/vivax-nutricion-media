@@ -1,0 +1,84 @@
+{
+  "id": "n1-lx-20270101-cxad-1830-adivina-comer-con-amigos-bufe",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1163",
+    "CUR-1161"
+  ],
+  "titulo": "[CXAD] ¿Cuánto más comes en un bufé con amigos que a solas?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Cuánto {más} comes en un bufé con amigos que a solas?",
+      "opciones": [
+        "Casi igual",
+        "Dieciocho % más",
+        "El doble"
+      ],
+      "kicker": "A · B · C"
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Dieciocho % más",
+      "cifra": "18",
+      "texto": "de comida extra con amigos",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Con desconocidos no comieron más: el salto solo salió con gente cercana.",
+      "fuente": "Efecto social observado en laboratorio y diarios. No es una recomendación de comer solo.",
+      "titulo": "¿Por qué se come más acompañado?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien siempre alarga las cenas y sobremesas con amigos.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, tres mitos del ayuno y del desayuno."
+    }
+  ],
+  "pie_instagram": "¿Cuánto más comes en un bufé con amigos que a solas?\n\nLas tres respuestas: A) Casi igual, B) Dieciocho % más, C) El doble.\nLa respuesta es la B: dieciocho % más, 18 % de comida extra con amigos.\nVeredicto: ¡Realidad! Con desconocidos no comieron más: el salto solo salió con gente cercana.\n\nY el dato final: Al juntar cuarenta y dos análisis se vio que con amigos se elige y se come más que a solas. Efecto social observado en laboratorio y diarios. No es una recomendación de comer solo.\n\n¿Cuál habías dicho tú?\nMándaselo a quien siempre alarga las cenas y sobremesas con amigos.\nLuego, tres mitos del ayuno y del desayuno.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#curiosidades #psicologia #comida #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora. ¿Cuánto más comes en un bufé con amigos que a solas? Las tres respuestas: A, Casi igual, B, Dieciocho % más, C, El doble. La mecánica descubre la respuesta: Dieciocho % más. La cifra: 18 % de comida extra con amigos. ¿Por qué se come más acompañado? Sello: ¡REALIDAD! Con desconocidos no comieron más: el salto solo salió con gente cercana. Cierre: Oli saluda y dice «Mándaselo a quien siempre alarga las cenas y sobremesas con amigos». Una ráfaga dice «¡Continuará!». Luego, tres mitos del ayuno y del desayuno."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-01",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la ruleta (BC), limpio) · spec n1-lux-20270101-1830-adivina-comer-con-amigos-bufe",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270101-1830-adivina-comer-con-amigos-bufe",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Hetherington MM et al. (2006); Ruddock HK et al. (2019). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

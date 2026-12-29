@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20270102-cxvf-2100-azucar-miel-mitos",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1351",
+    "CUR-1311",
+    "CUR-1373",
+    "VIT-021"
+  ],
+  "titulo": "[CXVF] Azúcar y miel: tres frases, cuántas aciertas.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Azúcar y miel: tres frases, cuántas aciertas."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Un refresco dulce mejora siempre el ánimo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no mejoró ningún aspecto del ánimo",
+      "dato": "en 1.259 adultos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El azúcar vuelve hiperactivos a los niños.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "no afectó a la conducta",
+      "dato": "con placebo"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La miel sube el azúcar casi igual que el azúcar.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "61 frente a 65 en la escala",
+      "dato": "de la glucosa"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La tiamina contribuye al metabolismo energético normal.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de tiamina. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la vitamina B1?",
+      "vit": "VIT-021"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien sustituye el azúcar por miel creyendo que es agua.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, cuánto almidón esconde un plátano verde."
+    }
+  ],
+  "pie_instagram": "Azúcar y miel: tres frases, cuántas aciertas.\n\nUn refresco dulce mejora siempre el ánimo. Falso: no mejoró ningún aspecto del ánimo (en 1.259 adultos).\nEl azúcar vuelve hiperactivos a los niños. Falso: no afectó a la conducta (con placebo).\nLa miel sube el azúcar casi igual que el azúcar. Verdadero: 61 frente a 65 en la escala (de la glucosa).\n\nY para qué sirve: La tiamina contribuye al metabolismo energético normal. Es una declaración autorizada en la UE para alimentos que son fuente de tiamina; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien sustituye el azúcar por miel creyendo que es agua.\nDespués, cuánto almidón esconde un plátano verde.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#azucar #miel #vitaminab1 #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como concurso de televisión con pulsadores (BJ), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Azúcar y miel: tres frases, cuántas aciertas. I. Un refresco dulce mejora siempre el ánimo. Sello: Falso. La prueba: no mejoró ningún aspecto del ánimo (Ánimo y azúcar), en 1.259 adultos. Un terrón de azúcar se queda con la boca abierta. II. El azúcar vuelve hiperactivos a los niños. Sello: Falso. La prueba: no afectó a la conducta (Azúcar y niños), con placebo. Un terrón de azúcar se queda con la boca abierta. III. La miel sube el azúcar casi igual que el azúcar. Sello: Verdadero. La prueba: 61 frente a 65 en la escala (Índice glucémico), de la glucosa. Un terrón de azúcar lo celebra. ¿Para qué sirve la vitamina B1? Vitamina B1: La tiamina contribuye al metabolismo energético normal. Cierre: Oli saluda y dice «Mándaselo a quien sustituye el azúcar por miel creyendo que es agua». Una ráfaga dice «¡Continuará!». Después, cuánto almidón esconde un plátano verde."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2027-01",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como concurso de televisión con pulsadores (BJ), quiz de ideas) · spec n1-lx-20270102-2100-azucar-miel-mitos · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20270102-2100-azucar-miel-mitos",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "plato",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Mantantzis K, Schlaghecken F, Sünram-Lea SI, Maylor EA. Sugar rush or sugar crash? A…; Wolraich ML, Wilson DB, White JW. The effect of sugar on behavior or cognition in…; Atkinson FS, Foster-Powell K, Brand-Miller JC. International tables of glycemic index and…. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

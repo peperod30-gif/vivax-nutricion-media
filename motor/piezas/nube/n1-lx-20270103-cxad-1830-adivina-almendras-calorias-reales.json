@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20270103-cxad-1830-adivina-almendras-calorias-reales",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-143"
+  ],
+  "titulo": "[CXAD] De cada gramo de almendra, ¿cuántas kcal absorbe el cuerpo?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "De cada gramo de almendra, ¿cuántas kcal {absorbe} el cuerpo?",
+      "opciones": [
+        "Cuatro coma seis",
+        "Seis calorías",
+        "Nueve calorías"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Cuatro coma seis",
+      "cifra": "4,6",
+      "texto": "medidas en almendras enteras",
+      "unidad": "kcal/g"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡MITO!"
+      ],
+      "texto": "Las fórmulas calculaban 6,0 kcal/g: una sobreestimación del 32 %.",
+      "fuente": "Prueba con dieta controlada en 18 adultos. No implica barra libre de frutos secos.",
+      "titulo": "¿Se absorben todas las calorías?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien evita las almendras por la etiqueta.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, cómo multiplicar el licopeno del tomate."
+    }
+  ],
+  "pie_instagram": "De cada gramo de almendra, ¿cuántas kcal absorbe el cuerpo?\n\nLas tres respuestas: A) Cuatro coma seis, B) Seis calorías, C) Nueve calorías.\nLa respuesta es la A: cuatro coma seis, 4,6 kcal/g medidas en almendras enteras.\nVeredicto: ¡Mito! Las fórmulas calculaban 6,0 kcal/g: una sobreestimación del 32 %.\n\nY el dato final: Parte de la grasa de los frutos secos enteros queda atrapada en su fibra y no se absorbe entera. Prueba con dieta controlada en 18 adultos. No implica barra libre de frutos secos.\n\n¿Cuál habías dicho tú?\nMándaselo a quien evita las almendras por la etiqueta.\nLuego, cómo multiplicar el licopeno del tomate.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#almendras #calorias #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. De cada gramo de almendra, ¿cuántas kcal absorbe el cuerpo? Las tres respuestas: A, Cuatro coma seis, B, Seis calorías, C, Nueve calorías. La mecánica descubre la respuesta: Cuatro coma seis. La cifra: 4,6 kcal/g medidas en almendras enteras. ¿Se absorben todas las calorías? Sello: ¡MITO! Las fórmulas calculaban 6,0 kcal/g: una sobreestimación del 32 %. Cierre: Oli saluda y dice «Mándaselo a quien evita las almendras por la etiqueta». Una ráfaga dice «¡Continuará!». Luego, cómo multiplicar el licopeno del tomate."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-03",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20270103-1830-adivina-almendras-calorias-reales",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270103-1830-adivina-almendras-calorias-reales",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "mito",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuente: Novotny JA et al. (2012), Am J Clin Nutr. 129 kcal reales por 28 g frente a 168-170 calculadas. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

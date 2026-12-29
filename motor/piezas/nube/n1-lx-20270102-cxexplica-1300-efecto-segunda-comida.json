@@ -1,0 +1,115 @@
+{
+  "id": "n1-lx-20270102-cxexplica-1300-efecto-segunda-comida",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1457",
+    "CUR-1452",
+    "CUR-1458"
+  ],
+  "titulo": "[CXEXPLICA] Tu cena cambia tu desayuno",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Última hora metabólica",
+      "titulo": "Tu cena cambia tu {desayuno}",
+      "dice": [
+        "¡OH!"
+      ],
+      "sigue": [
+        "En directo"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Tiene un nombre",
+      "dice": [
+        "¡OJO!"
+      ],
+      "sigue": [
+        "Última hora"
+      ],
+      "voz": "Se llama efecto de la segunda comida."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Cebada por la noche",
+      "dice": [
+        "¡EH!"
+      ],
+      "sigue": [
+        "Última hora"
+      ],
+      "voz": "Tras cenar granos de cebada,"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "También con lentejas",
+      "dice": [
+        "¡HOP!"
+      ],
+      "sigue": [
+        "Última hora"
+      ],
+      "voz": "la glucosa del desayuno subió menos que tras pan blanco."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "La pista nocturna",
+      "resalte": "Glucosa",
+      "frase": "Cenar granos con fibra fermentable redujo la subida de glucosa del desayuno de la mañana siguiente.",
+      "fuente": "Datos en adultos sin diabetes con dietas de prueba. No sustituye consejos médicos.",
+      "voz": "Lo mismo ocurrió tomando lentejas al desayunar."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien piensa que cada comida va por libre.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, microondas contra olla hirviendo."
+    }
+  ],
+  "pie_instagram": "Tu cena cambia tu desayuno\n\nI · Tiene un nombre: se llama efecto de la segunda comida.\nII · Cebada por la noche: dejó menos glucosa tras el desayuno siguiente.\nIII · También con lentejas: en el desayuno, suavizó la comida siguiente.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nGlucosa: cenar granos con fibra fermentable redujo la subida de glucosa del desayuno de la mañana siguiente.\n\n¿Qué paso no conocías?\nMándaselo a quien piensa que cada comida va por libre.\nDespués, microondas contra olla hirviendo.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#glucosa #fibra #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como un telediario dentro de una nevera: Oli presenta con micrófono tras la mesa y el invitado sale en la tele; subtítulos grandes de la voz palabra a palabra. Portada: una naranja con cara se sorprende bajo el titular «Tu cena cambia tu desayuno», con una rebanada de pan, una nuez y un aguacate alrededor. Última hora metabólica. I. Tiene un nombre. Una rebanada de pan reacciona y los demás muñecos también. II. Cebada por la noche. Un terrón de azúcar reacciona y los demás muñecos también. III. También con lentejas. Una lenteja reacciona y los demás muñecos también. La pista nocturna. Glucosa: cenar granos con fibra fermentable redujo la subida de glucosa del desayuno de la mañana siguiente. Una rebanada de pan levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien piensa que cada comida va por libre». Una ráfaga dice «¡Continuará!». Después, microondas contra olla hirviendo."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "Última hora metabólica",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «telediario», noticias de la nevera: telediario con Oli presentadora (AV); piel de dibujos de la familia reel_explica) · spec n1-cx-20270102-1300-efecto-segunda-comida",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "telediario",
+    "formato_visual_nombre": "noticias de la nevera: telediario con Oli presentadora (AV)",
+    "spec_id": "n1-cx-20270102-1300-efecto-segunda-comida",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Brighenti F et al. (2006); Johansson EV et al. (2013); Jenkins DJ et al. (1982). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Última hora metabólica",
+  "pilar_plan": "ensenar"
+}

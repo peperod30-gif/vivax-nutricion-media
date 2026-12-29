@@ -1,0 +1,103 @@
+{
+  "id": "n1-lx-20270101-cxexplica-1300-hambre-reloj-interno-manana",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1121",
+    "CUR-1122",
+    "CUR-1124"
+  ],
+  "titulo": "[CXEXPLICA] Por qué amaneces sin hambre",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Así funciona el cuerpo",
+      "titulo": "Por qué {amaneces} sin hambre",
+      "dice": [
+        "¡HALA!"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Reloj circadiano",
+      "dice": [
+        "¡OJO!"
+      ],
+      "voz": "Tu reloj interno la baja hacia las ocho de la"
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "Sube por la tarde",
+      "dice": [
+        "¡EH!"
+      ],
+      "voz": "mañana y la sube hacia las ocho de la tarde."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "La grelina manda",
+      "dice": [
+        "¡HOP!"
+      ],
+      "voz": "La grelina sigue ese ritmo aunque comas lo mismo."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "Paradoja del ayuno",
+      "resalte": "Ritmo",
+      "frase": "Pese al ayuno nocturno, el reloj interno baja el hambre por la mañana y la sube por la tarde.",
+      "fuente": "Datos de laboratorio en adultos con sueño y comidas controlados. No es una pauta personal.",
+      "voz": "Por eso el desayuno suele costar menos."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien se fuerza a desayunar sin hambre.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, cuánto más comes en un bufé con amigos."
+    }
+  ],
+  "pie_instagram": "Por qué amaneces sin hambre\n\nI · Reloj circadiano: el hambre toca fondo hacia las ocho de la mañana.\nII · Sube por la tarde: llega al máximo hacia las ocho de la tarde.\nIII · La grelina manda: sale más alta en la tarde biológica.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nRitmo: pese al ayuno nocturno, el reloj interno baja el hambre por la mañana y la sube por la tarde.\n\n¿Qué paso no conocías?\nMándaselo a quien se fuerza a desayunar sin hambre.\nMás tarde, cuánto más comes en un bufé con amigos.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#ayuno #hambre #relojbiologico #curiosidades",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como un teatrillo de papel recortado, con telón, carteles colgados de hilos y muñecos en palitos; subtítulos grandes de la voz palabra a palabra. Portada: Oli, la aceituna de Vivax con cara se sorprende bajo el titular «Por qué amaneces sin hambre», con un huevo, una naranja y una lenteja alrededor. Así funciona el cuerpo. I. Reloj circadiano. Un huevo reacciona y los demás muñecos también. II. Sube por la tarde. Una rebanada de pan reacciona y los demás muñecos también. III. La grelina manda. Un tomate reacciona y los demás muñecos también. Paradoja del ayuno. Ritmo: pese al ayuno nocturno, el reloj interno baja el hambre por la mañana y la sube por la tarde. Un huevo levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien se fuerza a desayunar sin hambre». Una ráfaga dice «¡Continuará!». Más tarde, cuánto más comes en un bufé con amigos."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-01",
+    "serie": "Así funciona el cuerpo",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2027-01",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «teatrillo», teatrillo de papel recortado con telón (BX); piel de dibujos de la familia reel_explica) · spec n1-cx-20270101-1300-hambre-reloj-interno-manana",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "teatrillo",
+    "formato_visual_nombre": "teatrillo de papel recortado con telón (BX)",
+    "spec_id": "n1-cx-20270101-1300-hambre-reloj-interno-manana",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Scheer FAJL et al. (2013); Qian J et al. (2019). Protocolos controlados de laboratorio. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Así funciona el cuerpo",
+  "pilar_plan": "ensenar"
+}

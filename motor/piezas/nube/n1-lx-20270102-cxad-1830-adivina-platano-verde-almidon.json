@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20270102-cxad-1830-adivina-platano-verde-almidon",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1471",
+    "CUR-1475"
+  ],
+  "titulo": "[CXAD] Un plátano muy verde, ¿qué porcentaje de almidón tiene?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Un plátano muy verde, ¿qué porcentaje de {almidón} tiene?",
+      "opciones": [
+        "Tres %",
+        "Treinta y siete %",
+        "Ochenta %"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Treinta y siete %",
+      "cifra": "37",
+      "texto": "de su peso seco en verde",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Al madurar baja al 3 % porque el almidón se transforma en azúcares.",
+      "fuente": "Porcentajes sobre peso seco en laboratorio. No es una recomendación personal.",
+      "titulo": "¿Un plátano verde y uno maduro son iguales?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo compra plátanos amarillos o con motas.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, por qué tu cena afecta al desayuno."
+    }
+  ],
+  "pie_instagram": "Un plátano muy verde, ¿qué porcentaje de almidón tiene?\n\nLas tres respuestas: A) Tres %, B) Treinta y siete %, C) Ochenta %.\nLa respuesta es la B: treinta y siete %, 37 % de su peso seco en verde.\nVeredicto: ¡Realidad! Al madurar baja al 3 % porque el almidón se transforma en azúcares.\n\nY el dato final: En el verde, gran parte del almidón llega entero al colon donde las bacterias lo fermentan. Porcentajes sobre peso seco en laboratorio. No es una recomendación personal.\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo compra plátanos amarillos o con motas.\nLuego, por qué tu cena afecta al desayuno.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#platano #curiosidades #microbiota #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la cinta de sushi (BR), con Oli, la aceituna de Vivax, de presentadora. Un plátano muy verde, ¿qué porcentaje de almidón tiene? Las tres respuestas: A, Tres %, B, Treinta y siete %, C, Ochenta %. La mecánica descubre la respuesta: Treinta y siete %. La cifra: 37 % de su peso seco en verde. ¿Un plátano verde y uno maduro son iguales? Sello: ¡REALIDAD! Al madurar baja al 3 % porque el almidón se transforma en azúcares. Cierre: Oli saluda y dice «Mándaselo a quien solo compra plátanos amarillos o con motas». Una ráfaga dice «¡Continuará!». Luego, por qué tu cena afecta al desayuno."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2027-01-02",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2027-01",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la cinta de sushi (BR), limpio) · spec n1-lux-20270102-1830-adivina-platano-verde-almidon",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20270102-1830-adivina-platano-verde-almidon",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "cinta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Englyst HN, Cummings JH (1986); Xie et al. (2026). Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}
