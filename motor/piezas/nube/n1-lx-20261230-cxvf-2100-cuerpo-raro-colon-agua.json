@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20261230-cxvf-2100-cuerpo-raro-colon-agua",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1072",
+    "CUR-1073",
+    "CUR-1804",
+    "VIT-045"
+  ],
+  "titulo": "[CXVF] Tres cosas locas del cuerpo: ¿verdad o mito?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Tres cosas locas del cuerpo: ¿verdad o mito?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Inflar un globo con agua en el estómago mueve el colon.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "aumenta la actividad del colon",
+      "dato": "sin comida"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Solo hablar de comida ya puede mover el colon.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "fue el estímulo más fuerte",
+      "dato": "cinco personas"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Tu cuerpo no fabrica nada de agua por dentro.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "unos 250-350 mL al día",
+      "dato": "en sedentarios"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La vitamina B12 contribuye a la formación normal de glóbulos rojos.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de vitamina B12. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la B12?",
+      "vit": "VIT-045"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien habla de comida todo el día.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Mañana seguimos con ayuno, vitaminas y curiosidades."
+    }
+  ],
+  "pie_instagram": "Tres cosas locas del cuerpo: ¿verdad o mito?\n\nInflar un globo con agua en el estómago mueve el colon. Verdadero: aumenta la actividad del colon (sin comida).\nSolo hablar de comida ya puede mover el colon. Verdadero: fue el estímulo más fuerte (cinco personas).\nTu cuerpo no fabrica nada de agua por dentro. Falso: unos 250-350 mL al día (en sedentarios).\n\nY para qué sirve: La vitamina B12 contribuye a la formación normal de glóbulos rojos. Es una declaración autorizada en la UE para alimentos que son fuente de vitamina B12; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien habla de comida todo el día.\nMañana seguimos con ayuno, vitaminas y curiosidades.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#curiosidades #vitaminab12 #cuerpohumano #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el meme de ojos (AS), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Tres cosas locas del cuerpo: ¿verdad o mito? I. Inflar un globo con agua en el estómago mueve el colon. Sello: Verdadero. La prueba: aumenta la actividad del colon (Reflejo gastrocólico), sin comida. Un vaso de leche lo celebra. II. Solo hablar de comida ya puede mover el colon. Sello: Verdadero. La prueba: fue el estímulo más fuerte (Fase cefálica), cinco personas. Un salero lo celebra. III. Tu cuerpo no fabrica nada de agua por dentro. Sello: Falso. La prueba: unos 250-350 mL al día (Agua metabólica), en sedentarios. Una manzana se queda con la boca abierta. ¿Para qué sirve la B12? Vitamina B12: La vitamina B12 contribuye a la formación normal de glóbulos rojos. Cierre: Oli saluda y dice «Mándaselo a quien habla de comida todo el día». Una ráfaga dice «¡Continuará!». Mañana seguimos con ayuno, vitaminas y curiosidades."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-30",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2026-12",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el meme de ojos (AS), quiz de ideas) · spec n1-lx-20261230-2100-cuerpo-raro-colon-agua · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20261230-2100-cuerpo-raro-colon-agua",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "meme",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Wiley J, Tatum D, Keinath R, Chung OY. Gastroenterology, 1988; Björnsson ES et al. Am J Physiol Gastrointest Liver Physiol, 2002; Rogers J, Raimundo AH, Misiewicz JJ. Cephalic phase of colonic pressure response to food.…. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

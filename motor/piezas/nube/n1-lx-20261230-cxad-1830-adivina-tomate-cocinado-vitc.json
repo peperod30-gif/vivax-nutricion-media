@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20261230-cxad-1830-adivina-tomate-cocinado-vitc",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1592",
+    "CUR-1595"
+  ],
+  "titulo": "[CXAD] ¿Qué pasa con el tomate cocinado a 88 grados?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Qué pasa con el tomate {cocinado} a 88 grados?",
+      "opciones": [
+        "Sube la vitamina C",
+        "Baja la vit. C",
+        "No cambia nada"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Baja la vit. C",
+      "cifra": "30",
+      "texto": "de caída en vit. C (30 min)",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Al calentarlo baja la vitamina C, pero sube el licopeno que puedes extraer.",
+      "fuente": "Datos de laboratorio a 88 grados durante 30 minutos. No es una recomendación personal.",
+      "titulo": "¿Crudo o en salsa de tomate?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien solo come el tomate crudo.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego te cuento por qué la luz estropea la leche."
+    }
+  ],
+  "pie_instagram": "¿Qué pasa con el tomate cocinado a 88 grados?\n\nLas tres respuestas: A) Sube la vitamina C, B) Baja la vit. C, C) No cambia nada.\nLa respuesta es la B: baja la vit. C, 30 % de caída en vit. C (30 min).\nVeredicto: ¡Realidad! Al calentarlo baja la vitamina C, pero sube el licopeno que puedes extraer.\n\nY el dato final: Cada forma cambia lo que queda disponible: crudo conserva más vitamina C; cocinado libera más licopeno. Datos de laboratorio a 88 grados durante 30 minutos. No es una recomendación personal.\n\n¿Cuál habías dicho tú?\nMándaselo a quien solo come el tomate crudo.\nLuego te cuento por qué la luz estropea la leche.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#tomate #licopeno #vitaminac #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora. ¿Qué pasa con el tomate cocinado a 88 grados? Las tres respuestas: A, Sube la vitamina C, B, Baja la vit. C, C, No cambia nada. La mecánica descubre la respuesta: Baja la vit. C. La cifra: 30 % de caída en vit. C (30 min). ¿Crudo o en salsa de tomate? Sello: ¡REALIDAD! Al calentarlo baja la vitamina C, pero sube el licopeno que puedes extraer. Cierre: Oli saluda y dice «Mándaselo a quien solo come el tomate crudo». Una ráfaga dice «¡Continuará!». Luego te cuento por qué la luz estropea la leche."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-30",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2026-12",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el rasca (BD), limpio) · spec n1-lux-20261230-1830-adivina-tomate-cocinado-vitc",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20261230-1830-adivina-tomate-cocinado-vitc",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Dewanto V et al. (2002), J Agric Food Chem; Bramley PM (2000). Temperatura 88 °C, casi 30 % menos vitamina C a los 30 min. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

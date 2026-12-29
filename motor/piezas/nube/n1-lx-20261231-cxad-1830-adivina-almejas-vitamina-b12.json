@@ -1,0 +1,83 @@
+{
+  "id": "n1-lx-20261231-cxad-1830-adivina-almejas-vitamina-b12",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-046",
+    "VIT-048"
+  ],
+  "titulo": "[CXAD] ¿Qué alimento trae más vitamina B12 por 100 g?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Qué alimento trae {más vitamina B12} por 100 g?",
+      "opciones": [
+        "Huevo cocido",
+        "Salmón cocinado",
+        "Almejas cocidas"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Almejas cocidas",
+      "cifra": "98,9",
+      "texto": "de vitamina B12 por 100 g",
+      "unidad": "µg"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Por 100 g, las almejas llevan 98,9 µg; el salmón 2,8 µg y el huevo 1,1 µg.",
+      "fuente": "Composición por 100 g (más que una ración habitual). No es una recomendación personal.",
+      "titulo": "¿Se encuentra B12 en verduras?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien cree que solo la carne lleva vitamina B doce.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Después, mitos del congelador y el pan."
+    }
+  ],
+  "pie_instagram": "¿Qué alimento trae más vitamina B12 por 100 g?\n\nLas tres respuestas: A) Huevo cocido, B) Salmón cocinado, C) Almejas cocidas.\nLa respuesta es la C: almejas cocidas, 98,9 µg de vitamina B12 por 100 g.\nVeredicto: ¡Realidad! Por 100 g, las almejas llevan 98,9 µg; el salmón 2,8 µg y el huevo 1,1 µg.\n\nY el dato final: No hay B12 natural en frutas, verduras ni cereales: en dietas veganas conviene vigilar su aporte. Composición por 100 g (más que una ración habitual). No es una recomendación personal.\n\n¿Cuál habías dicho tú?\nMándaselo a quien cree que solo la carne lleva vitamina B doce.\nDespués, mitos del congelador y el pan.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#vitaminab12 #almejas #curiosidades #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el gran premio (BK), con Oli, la aceituna de Vivax, de presentadora. ¿Qué alimento trae más vitamina B12 por 100 g? Las tres respuestas: A, Huevo cocido, B, Salmón cocinado, C, Almejas cocidas. La mecánica descubre la respuesta: Almejas cocidas. La cifra: 98,9 µg de vitamina B12 por 100 g. ¿Se encuentra B12 en verduras? Sello: ¡REALIDAD! Por 100 g, las almejas llevan 98,9 µg; el salmón 2,8 µg y el huevo 1,1 µg. Cierre: Oli saluda y dice «Mándaselo a quien cree que solo la carne lleva vitamina B doce». Una ráfaga dice «¡Continuará!». Después, mitos del congelador y el pan."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-31",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2026-12",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el gran premio (BK), limpio) · spec n1-lux-20261231-1830-adivina-almejas-vitamina-b12",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20261231-1830-adivina-almejas-vitamina-b12",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "carrera",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: USDA FoodData Central SR Legacy; NHS Vitamins and minerals. La cifra 98,9 µg equivale a 3.956 % del VRN de 2,5 µg. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

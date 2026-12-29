@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20261231-cxvf-2100-congelador-pan-mitos",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "MIT-388",
+    "CUR-92",
+    "MIT-389",
+    "VIT-017"
+  ],
+  "titulo": "[CXVF] Congelador y pan: tres frases, cuántas aciertas.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Congelador y pan: tres frases, cuántas aciertas."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Congelar los alimentos mata todas las bacterias.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "detiene su crecimiento",
+      "dato": "según AESAN"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El pan en la nevera se pone duro antes.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "se endureció más deprisa",
+      "dato": "en diez días"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "No puedes recongelar si antes cocinas bien.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "cocinen a más de 70 °C",
+      "dato": "dos minutos"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La vitamina C contribuye al funcionamiento normal del sistema inmunitario.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de vitamina C. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la vitamina C?",
+      "vit": "VIT-017"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien mete la barra en la nevera.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, cuántos sensores tienes para oler."
+    }
+  ],
+  "pie_instagram": "Congelador y pan: tres frases, cuántas aciertas.\n\nCongelar los alimentos mata todas las bacterias. Falso: detiene su crecimiento (según AESAN).\nEl pan en la nevera se pone duro antes. Verdadero: se endureció más deprisa (en diez días).\nNo puedes recongelar si antes cocinas bien. Falso: cocinen a más de 70 °C (dos minutos).\n\nY para qué sirve: La vitamina C contribuye al funcionamiento normal del sistema inmunitario. Es una declaración autorizada en la UE para alimentos que son fuente de vitamina C; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien mete la barra en la nevera.\nMás tarde, cuántos sensores tienes para oler.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#congelador #pan #vitaminac #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Congelador y pan: tres frases, cuántas aciertas. I. Congelar los alimentos mata todas las bacterias. Sello: Falso. La prueba: detiene su crecimiento (Frío y bacterias), según AESAN. Una sardina se queda con la boca abierta. II. El pan en la nevera se pone duro antes. Sello: Verdadero. La prueba: se endureció más deprisa (Pan en la nevera), en diez días. Una rebanada de pan lo celebra. III. No puedes recongelar si antes cocinas bien. Sello: Falso. La prueba: cocinen a más de 70 °C (Volver a congelar), dos minutos. Oli, la aceituna de Vivax se queda con la boca abierta. ¿Para qué sirve la vitamina C? Vitamina C: La vitamina C contribuye al funcionamiento normal del sistema inmunitario. Cierre: Oli saluda y dice «Mándaselo a quien mete la barra en la nevera». Una ráfaga dice «¡Continuará!». Más tarde, cuántos sensores tienes para oler."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-31",
+    "serie": "El quiz del día",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2026-12",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como la ruleta (BC), quiz de ideas) · spec n1-lx-20261231-2100-congelador-pan-mitos · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20261231-2100-congelador-pan-mitos",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: AESAN (2021); Alpers T et al. Foods 2021; Aguirre JF et al. Starch/Stärke 2011; Ronda F, Roos YH. J Cereal Sci 2011. Y 1 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz del día",
+  "pilar_plan": null
+}

@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20261230-cxvf-2100-tres-mitos-cuerpo",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1601",
+    "CUR-52",
+    "CUR-74",
+    "VIT-005"
+  ],
+  "titulo": "[CXVF] Tres mitos del cuerpo: cuántas aciertas hoy.",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Tres mitos del cuerpo: cuántas aciertas hoy."
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "El sol tras la ventana da vitamina D.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "El cristal absorbe toda la radiación UVB",
+      "dato": "según la fotobiología"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "En ayunas el estómago se limpia solo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "limpieza mecánica y química del estómago",
+      "dato": "cada 90-120 min"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Leche entera calma el picor más que desnatada.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "bajó el picor de la guindilla igual",
+      "dato": "en laboratorio"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La vitamina D contribuye al funcionamiento normal del sistema inmunitario.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de vitamina D. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve?",
+      "vit": "VIT-005"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien toma el sol tras el cristal.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, más curiosidades con datos."
+    }
+  ],
+  "pie_instagram": "Tres mitos del cuerpo: cuántas aciertas hoy.\n\nEl sol tras la ventana da vitamina D. Falso: El cristal absorbe toda la radiación UVB (según la fotobiología).\nEn ayunas el estómago se limpia solo. Verdadero: limpieza mecánica y química del estómago (cada 90-120 min).\nLeche entera calma el picor más que desnatada. Falso: bajó el picor de la guindilla igual (en laboratorio).\n\nY para qué sirve: La vitamina D contribuye al funcionamiento normal del sistema inmunitario. Es una declaración autorizada en la UE para alimentos que son fuente de vitamina D; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien toma el sol tras el cristal.\nMás tarde, más curiosidades con datos.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#curiosidades #vitaminad #ayuno #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como concurso de televisión con pulsadores (BJ), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Tres mitos del cuerpo: cuántas aciertas hoy. I. El sol tras la ventana da vitamina D. Sello: Falso. La prueba: El cristal absorbe toda la radiación UVB (Sol tras el cristal), según la fotobiología. Un huevo se queda con la boca abierta. II. En ayunas el estómago se limpia solo. Sello: Verdadero. La prueba: limpieza mecánica y química del estómago (Ayunas y estómago), cada 90-120 min. Una sardina lo celebra. III. Leche entera calma el picor más que desnatada. Sello: Falso. La prueba: bajó el picor de la guindilla igual (Picante y leche), en laboratorio. Un vaso de leche se queda con la boca abierta. ¿Para qué sirve? Vitamina D: La vitamina D contribuye al funcionamiento normal del sistema inmunitario. Cierre: Oli saluda y dice «Mándaselo a quien toma el sol tras el cristal». Una ráfaga dice «¡Continuará!». Más tarde, más curiosidades con datos."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-30",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2026-12",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como concurso de televisión con pulsadores (BJ), quiz de ideas) · spec n1-lx-20261230-2100-tres-mitos-cuerpo · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20261230-2100-tres-mitos-cuerpo",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "plato",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Wacker M, Holick MF. Sunlight and Vitamin D: A global perspective for health.…; NIH Office of Dietary Supplements, Vitamin D: Fact Sheet for Health Professionals; Takahashi T. Mechanism of interdigestive migrating motor complex. J Neurogastroenterol…. Y 2 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}

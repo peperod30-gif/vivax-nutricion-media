@@ -1,0 +1,119 @@
+{
+  "id": "n1-lx-20261231-cxexplica-1300-ayuno-cerebro-cetonas",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxexplica",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1891",
+    "CUR-1892",
+    "CUR-1895",
+    "CUR-1894"
+  ],
+  "titulo": "[CXEXPLICA] Qué come tu cerebro en ayuno",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "kicker": "Ciencia del ayuno",
+      "titulo": "Qué come tu {cerebro} en ayuno",
+      "dice": [
+        "¡ÑAM!"
+      ],
+      "sigue": [
+        "Menú del día"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "I",
+      "titulo": "Primeras horas",
+      "dice": [
+        "¡OJO!"
+      ],
+      "sigue": [
+        "De primero"
+      ],
+      "voz": "Al principio casi solo usa glucosa."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "II",
+      "titulo": "El hígado fabrica cetonas",
+      "dice": [
+        "¡EH!"
+      ],
+      "sigue": [
+        "De segundo"
+      ],
+      "voz": "Luego el hígado fabrica cetonas a partir de grasas."
+    },
+    {
+      "plantilla": "f_vs",
+      "kicker": "III",
+      "titulo": "Sigue usando glucosa",
+      "dice": [
+        "¡TACHÁN!"
+      ],
+      "cifra": "86",
+      "unidad": "g",
+      "texto": "al día",
+      "sigue": [
+        "De postre"
+      ],
+      "voz": "Pero nunca deja la glucosa: hígado y riñón producen unos ochenta y seis gramos al día."
+    },
+    {
+      "plantilla": "f_ranking",
+      "titulo": "Matiz importante",
+      "resalte": "Ayuno",
+      "frase": "Incluso tras semanas de ayuno vigilado, el cerebro sigue consumiendo algo de glucosa junto a las cetonas.",
+      "fuente": "Datos de ayunos prolongados bajo vigilancia médica en personas con obesidad. No intentes ayunos largos por tu cuenta.",
+      "voz": "Son datos de ayuno vigilado, no un consejo."
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien pregunta cómo funciona el ayuno.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Luego, qué alimento barre en vitamina B doce."
+    }
+  ],
+  "pie_instagram": "Qué come tu cerebro en ayuno\n\nI · Primeras horas: casi solo tira de glucosa como combustible.\nII · El hígado fabrica cetonas: las saca de ácidos grasos para el cerebro.\nIII · Sigue usando glucosa: hígado y riñón fabrican unos 86 g al día.\n\nEs divulgación resumida de normas y datos publicados, con sus fuentes en el primer comentario; no es una recomendación personal ni una pauta de comer o evitar nada.\n\nAyuno: incluso tras semanas de ayuno vigilado, el cerebro sigue consumiendo algo de glucosa junto a las cetonas.\n\n¿Qué paso no conocías?\nMándaselo a quien pregunta cómo funciona el ayuno.\nLuego, qué alimento barre en vitamina B doce.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#ayuno #cerebro #cetonas #nutricion",
+  "alt": [
+    "Reel de dibujos animados en blanco, negro y verde oliva, como el menú del día en una pizarra de bar, con Oli de camarero y comensales asomados a la barra; subtítulos grandes de la voz palabra a palabra. Portada: una naranja con cara se sorprende bajo el titular «Qué come tu cerebro en ayuno», con una rebanada de pan, un tomate y una zanahoria alrededor. Ciencia del ayuno. I. Primeras horas. Una rebanada de pan reacciona y los demás muñecos también. II. El hígado fabrica cetonas. Un aguacate reacciona y los demás muñecos también. III. Sigue usando glucosa. Un huevo reacciona y los demás muñecos también. La cifra salta en una pegatina: 86 g al día. Matiz importante. Ayuno: incluso tras semanas de ayuno vigilado, el cerebro sigue consumiendo algo de glucosa junto a las cetonas. Una rebanada de pan levanta el pulgar. Cierre: Oli saluda y dice «Mándaselo a quien pregunta cómo funciona el ayuno». Una ráfaga dice «¡Continuará!». Luego, qué alimento barre en vitamina B doce."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-31",
+    "serie": "Ciencia del ayuno",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_explica_comic",
+    "formato": "CXEXPLICA",
+    "lote": "lux-2026-12",
+    "hora": "13:00",
+    "nota": "plantilla reel_explica_comic (Vivax Cómic: formato «pizarra», menú del día en la pizarra con camarero y comensales (BI); piel de dibujos de la familia reel_explica) · spec n1-cx-20261231-1300-ayuno-cerebro-cetonas",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "plantilla_registro": "reel_explica_comic",
+    "familia": "reel_explica",
+    "mecanica": "reel_explica",
+    "variante": "a",
+    "formato_visual": "pizarra",
+    "formato_visual_nombre": "menú del día en la pizarra con camarero y comensales (BI)",
+    "spec_id": "n1-cx-20261231-1300-ayuno-cerebro-cetonas",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "pilar_plan": "ensenar",
+    "frente": "publico",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Owen OE et al. (1967, 1969), J Clin Invest; Mitchell GA et al. (1995). Estudio clínico en personas con obesidad bajo vigilancia médica. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Ciencia del ayuno",
+  "pilar_plan": "ensenar"
+}

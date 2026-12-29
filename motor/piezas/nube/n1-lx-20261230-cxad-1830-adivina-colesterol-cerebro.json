@@ -1,0 +1,84 @@
+{
+  "id": "n1-lx-20261230-cxad-1830-adivina-colesterol-cerebro",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1393",
+    "CUR-1392"
+  ],
+  "titulo": "[CXAD] ¿Qué porcentaje de tu colesterol vive en el cerebro?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Qué porcentaje de tu {colesterol} vive en el cerebro?",
+      "opciones": [
+        "Un dos %",
+        "Un diez %",
+        "Un 23 %"
+      ],
+      "kicker": "A · B · C"
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "Un 23 %",
+      "cifra": "23",
+      "texto": "del colesterol del cuerpo",
+      "unidad": "%"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "El cerebro pesa solo el 2,1 % del cuerpo, pero guarda el 23 % del colesterol.",
+      "fuente": "Dato anatómico humano. No es una recomendación personal sobre colesterol ni analíticas.",
+      "titulo": "¿El colesterol del cerebro viene del plato?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien cree que todo colesterol sobra.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Más tarde, otro dato del cuerpo que sorprende."
+    }
+  ],
+  "pie_instagram": "¿Qué porcentaje de tu colesterol vive en el cerebro?\n\nLas tres respuestas: A) Un dos %, B) Un diez %, C) Un 23 %.\nLa respuesta es la C: un 23 %, 23 % del colesterol del cuerpo.\nVeredicto: ¡Realidad! El cerebro pesa solo el 2,1 % del cuerpo, pero guarda el 23 % del colesterol.\n\nY el dato final: No se detecta que el colesterol de la sangre cruce al cerebro: fabrica el suyo propio para la mielina. Dato anatómico humano. No es una recomendación personal sobre colesterol ni analíticas.\n\n¿Cuál habías dicho tú?\nMándaselo a quien cree que todo colesterol sobra.\nMás tarde, otro dato del cuerpo que sorprende.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#curiosidades #cerebro #colesterol #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como la ruleta (BC), con Oli, la aceituna de Vivax, de presentadora. ¿Qué porcentaje de tu colesterol vive en el cerebro? Las tres respuestas: A, Un dos %, B, Un diez %, C, Un 23 %. La mecánica descubre la respuesta: Un 23 %. La cifra: 23 % del colesterol del cuerpo. ¿El colesterol del cerebro viene del plato? Sello: ¡REALIDAD! El cerebro pesa solo el 2,1 % del cuerpo, pero guarda el 23 % del colesterol. Cierre: Oli saluda y dice «Mándaselo a quien cree que todo colesterol sobra». Una ráfaga dice «¡Continuará!». Más tarde, otro dato del cuerpo que sorprende."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-30",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2026-12",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como la ruleta (BC), limpio) · spec n1-lux-20261230-1830-adivina-colesterol-cerebro",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20261230-1830-adivina-colesterol-cerebro",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "ruleta",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Dietschy JM, Turley SD (2004), J Lipid Res; Dietschy JM (2009). Lenguaje de la pantalla: porcentajes redondeados según el banco. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

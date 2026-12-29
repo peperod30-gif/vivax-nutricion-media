@@ -1,0 +1,1650 @@
+{
+ "esquema": "slides-1",
+ "version": "fx",
+ "duracion_s": 21.94,
+ "ancho": 1080,
+ "alto": 1920,
+ "codec": "h264",
+ "fps": 29.97,
+ "pixel": "yuv420p",
+ "tamano_mb": 7.07,
+ "tiene_audio": true,
+ "audio_codec": "aac",
+ "audio_en_silencio": false,
+ "lufs": -16.1,
+ "pico_dbtp": -2.0,
+ "listas_de_edicion": [],
+ "moov_antes_de_mdat": true,
+ "hueco_max_s": 0.367,
+ "n_cambios_visuales": 483,
+ "bucle_dif_ultimo_primero": 47.15,
+ "zona_segura": [
+  60,
+  250,
+  950,
+  1500
+ ],
+ "textos_vistos": [
+  {
+   "t": 0.0,
+   "texto": "¿Qué",
+   "contando": false,
+   "r": [
+    120,
+    270,
+    282,
+    394
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "porcentaje",
+   "contando": false,
+   "r": [
+    300,
+    260,
+    692,
+    390
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    710,
+    258,
+    790,
+    380
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "tu",
+   "contando": false,
+   "r": [
+    809,
+    256,
+    886,
+    377
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "colesterol",
+   "contando": false,
+   "r": [
+    138,
+    354,
+    525,
+    465
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "vive",
+   "contando": false,
+   "r": [
+    546,
+    341,
+    685,
+    464
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    703,
+    339,
+    783,
+    460
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    802,
+    336,
+    874,
+    458
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "cerebro?",
+   "contando": false,
+   "r": [
+    347,
+    423,
+    666,
+    550
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    131,
+    591,
+    163,
+    680
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Un dos %",
+   "contando": false,
+   "r": [
+    211,
+    586,
+    484,
+    685
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Un diez %",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    497,
+    809
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "Un 23 %",
+   "contando": false,
+   "r": [
+    212,
+    846,
+    449,
+    942
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1434
+   ]
+  },
+  {
+   "t": 0.0,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "¿Qué",
+   "contando": false,
+   "r": [
+    120,
+    270,
+    282,
+    394
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "porcentaje",
+   "contando": false,
+   "r": [
+    300,
+    260,
+    692,
+    390
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "de",
+   "contando": false,
+   "r": [
+    710,
+    258,
+    790,
+    380
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "tu",
+   "contando": false,
+   "r": [
+    809,
+    256,
+    886,
+    377
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "colesterol",
+   "contando": false,
+   "r": [
+    138,
+    354,
+    525,
+    465
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "vive",
+   "contando": false,
+   "r": [
+    546,
+    341,
+    685,
+    464
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "en",
+   "contando": false,
+   "r": [
+    703,
+    339,
+    783,
+    460
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    802,
+    336,
+    874,
+    458
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "cerebro?",
+   "contando": false,
+   "r": [
+    347,
+    423,
+    666,
+    550
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    131,
+    591,
+    163,
+    680
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "Un dos %",
+   "contando": false,
+   "r": [
+    211,
+    586,
+    484,
+    685
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    131,
+    709,
+    163,
+    797
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "Un diez %",
+   "contando": false,
+   "r": [
+    211,
+    711,
+    497,
+    809
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "Un 23 %",
+   "contando": false,
+   "r": [
+    212,
+    846,
+    449,
+    942
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    560,
+    1182
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    752,
+    1434
+   ]
+  },
+  {
+   "t": 6.933,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    132,
+    848,
+    162,
+    936
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "Un 23 %",
+   "contando": false,
+   "r": [
+    212,
+    846,
+    449,
+    942
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "A",
+   "contando": false,
+   "r": [
+    632,
+    1342,
+    753,
+    1434
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "B",
+   "contando": false,
+   "r": [
+    328,
+    1342,
+    448,
+    1434
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "C",
+   "contando": false,
+   "r": [
+    520,
+    1066,
+    559,
+    1182
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "23",
+   "contando": false,
+   "r": [
+    606,
+    263,
+    754,
+    476
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "%",
+   "contando": false,
+   "r": [
+    749,
+    355,
+    800,
+    433
+   ]
+  },
+  {
+   "t": 10.033,
+   "texto": "del colesterol del cuerpo",
+   "contando": false,
+   "r": [
+    569,
+    470,
+    863,
+    568
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "¿El colesterol del cerebro viene del plato?",
+   "contando": false,
+   "r": [
+    93,
+    265,
+    918,
+    471
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "El",
+   "contando": false,
+   "r": [
+    147,
+    839,
+    198,
+    928
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "cerebro",
+   "contando": false,
+   "r": [
+    212,
+    835,
+    428,
+    927
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "pesa",
+   "contando": false,
+   "r": [
+    441,
+    832,
+    575,
+    923
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "solo",
+   "contando": false,
+   "r": [
+    588,
+    830,
+    705,
+    920
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    718,
+    829,
+    769,
+    918
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "2,1 %",
+   "contando": false,
+   "r": [
+    783,
+    826,
+    927,
+    917
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    149,
+    917,
+    233,
+    1007
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "cuerpo,",
+   "contando": false,
+   "r": [
+    247,
+    913,
+    457,
+    1005
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "pero",
+   "contando": false,
+   "r": [
+    470,
+    911,
+    596,
+    1001
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "guarda",
+   "contando": false,
+   "r": [
+    610,
+    907,
+    804,
+    999
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "el",
+   "contando": false,
+   "r": [
+    817,
+    906,
+    868,
+    995
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "23 %",
+   "contando": false,
+   "r": [
+    150,
+    995,
+    289,
+    1085
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    303,
+    993,
+    387,
+    1083
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "colesterol.",
+   "contando": false,
+   "r": [
+    401,
+    988,
+    696,
+    1081
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "Dato anatómico humano. No es una recomendación personal sobre colesterol ni analíticas.",
+   "contando": false,
+   "r": [
+    153,
+    1153,
+    905,
+    1239
+   ]
+  },
+  {
+   "t": 16.033,
+   "texto": "¡REALIDAD!",
+   "contando": false,
+   "r": [
+    293,
+    484,
+    787,
+    726
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    150,
+    955,
+    408,
+    1025
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    420,
+    955,
+    450,
+    1025
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    462,
+    955,
+    590,
+    1025
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "cree",
+   "contando": false,
+   "r": [
+    205,
+    1015,
+    314,
+    1085
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    327,
+    1015,
+    409,
+    1085
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "todo",
+   "contando": false,
+   "r": [
+    421,
+    1015,
+    535,
+    1085
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "colesterol",
+   "contando": false,
+   "r": [
+    148,
+    1075,
+    422,
+    1145
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "sobra.",
+   "contando": false,
+   "r": [
+    435,
+    1075,
+    592,
+    1145
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "Más",
+   "contando": false,
+   "r": [
+    164,
+    673,
+    235,
+    730
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "tarde,",
+   "contando": false,
+   "r": [
+    243,
+    668,
+    364,
+    727
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "otro",
+   "contando": false,
+   "r": [
+    371,
+    665,
+    463,
+    723
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "dato",
+   "contando": false,
+   "r": [
+    470,
+    661,
+    559,
+    719
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    566,
+    659,
+    632,
+    716
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "cuerpo",
+   "contando": false,
+   "r": [
+    187,
+    720,
+    320,
+    779
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    327,
+    717,
+    394,
+    774
+   ]
+  },
+  {
+   "t": 20.867,
+   "texto": "sorprende.",
+   "contando": false,
+   "r": [
+    398,
+    705,
+    615,
+    769
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "Mándaselo",
+   "contando": false,
+   "r": [
+    150,
+    955,
+    408,
+    1025
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "a",
+   "contando": false,
+   "r": [
+    420,
+    955,
+    450,
+    1025
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "quien",
+   "contando": false,
+   "r": [
+    462,
+    955,
+    590,
+    1025
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "cree",
+   "contando": false,
+   "r": [
+    205,
+    1015,
+    314,
+    1085
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    327,
+    1015,
+    409,
+    1085
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "todo",
+   "contando": false,
+   "r": [
+    421,
+    1015,
+    535,
+    1085
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "colesterol",
+   "contando": false,
+   "r": [
+    148,
+    1075,
+    422,
+    1145
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "sobra.",
+   "contando": false,
+   "r": [
+    435,
+    1075,
+    592,
+    1145
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "¡Continuará!",
+   "contando": false,
+   "r": [
+    172,
+    306,
+    834,
+    545
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "Más",
+   "contando": false,
+   "r": [
+    164,
+    673,
+    235,
+    730
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "tarde,",
+   "contando": false,
+   "r": [
+    243,
+    668,
+    364,
+    727
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "otro",
+   "contando": false,
+   "r": [
+    371,
+    665,
+    463,
+    723
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "dato",
+   "contando": false,
+   "r": [
+    470,
+    661,
+    559,
+    719
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "del",
+   "contando": false,
+   "r": [
+    566,
+    659,
+    632,
+    716
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "cuerpo",
+   "contando": false,
+   "r": [
+    187,
+    720,
+    320,
+    779
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "que",
+   "contando": false,
+   "r": [
+    327,
+    717,
+    394,
+    774
+   ]
+  },
+  {
+   "t": 21.867,
+   "texto": "sorprende.",
+   "contando": false,
+   "r": [
+    401,
+    709,
+    612,
+    772
+   ]
+  }
+ ],
+ "comprobar_s": [
+  0.0,
+  6.933,
+  10.033,
+  16.033,
+  20.867,
+  21.867
+ ],
+ "sonido": {
+  "lufs": -16.01,
+  "pico_dbtp": -2.05,
+  "recortes": 0,
+  "reduccion_max_db": 3.23,
+  "tiempo_reduccion_mas_1db_pct": 0.25,
+  "efectos_por_tipo": {
+   "pum": 4,
+   "boing": 9,
+   "pop": 6,
+   "subida": 2,
+   "tic": 32,
+   "tac": 1,
+   "ding": 4,
+   "golpe": 2,
+   "contador": 7,
+   "zas": 1,
+   "sello": 1,
+   "whoosh": 2,
+   "plop": 2
+  },
+  "descartados": 0,
+  "duracion_s": 21.879,
+  "cama": false,
+  "sala": true,
+  "desfase_con_el_video_s": -0.0,
+  "voz": {
+   "motor": "elevenlabs",
+   "de_prueba": false,
+   "voz": "7QQzpAyzlKTVrRzQJmTE",
+   "voz_nombre": "Dani - Hurried, Dynamic and Engaging",
+   "modelo": "eleven_v4",
+   "caracteres": 284,
+   "texto": "¿Qué porcentaje de tu colesterol vive en el cerebro? ¿Un dos por ciento? ¿Un diez por ciento? ¿Un veintitrés por ciento? ¡Un veintitrés por ciento! ¡Realidad! El cerebro pesa solo el dos coma uno por ciento, pero guarda el veintitrés. Mándaselo a quien cree que todo colesterol sobra.",
+   "duracion_voz_s": 19.61,
+   "lineas": [
+    {
+     "id": "g",
+     "texto": "¿Qué porcentaje de tu colesterol vive en el cerebro?",
+     "t0": 0.0983,
+     "t1": 2.4713
+    },
+    {
+     "id": "o0",
+     "texto": "¿Un dos por ciento?",
+     "t0": 3.0313,
+     "t1": 3.9913
+    },
+    {
+     "id": "o1",
+     "texto": "¿Un diez por ciento?",
+     "t0": 4.4163,
+     "t1": 5.2563
+    },
+    {
+     "id": "o2",
+     "texto": "¿Un veintitrés por ciento?",
+     "t0": 5.6713,
+     "t1": 6.9513
+    },
+    {
+     "id": "r",
+     "texto": "¡Un veintitrés por ciento!",
+     "t0": 8.8213,
+     "t1": 10.2613
+    },
+    {
+     "id": "v",
+     "texto": "¡Realidad!",
+     "t0": 11.3063,
+     "t1": 11.9463
+    },
+    {
+     "id": "e",
+     "texto": "El cerebro pesa solo el dos coma uno por ciento, pero guarda el veintitrés.",
+     "t0": 12.3463,
+     "t1": 16.2463
+    },
+    {
+     "id": "f",
+     "texto": "Mándaselo a quien cree que todo colesterol sobra.",
+     "t0": 17.0713,
+     "t1": 19.4713
+    }
+   ]
+  },
+  "mezcla": {
+   "efectos_db": -7,
+   "ducking": 0.5,
+   "lufs_wav": -16.02,
+   "limitador_max_db": 1.87
+  }
+ },
+ "efectos": [
+  {
+   "t": 0.1,
+   "tipo": "pum",
+   "intensidad": 0.55
+  },
+  {
+   "t": 2.551,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 3.031,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 3.724,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 4.416,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 5.043,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 5.671,
+   "tipo": "pop",
+   "intensidad": 0.3
+  },
+  {
+   "t": 6.246,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 7.071,
+   "tipo": "subida",
+   "intensidad": 0.25
+  },
+  {
+   "t": 7.085,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.112,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.126,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.154,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.168,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.196,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.223,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.237,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.265,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.292,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.32,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.348,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.371,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.375,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.403,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.431,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.472,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.5,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.541,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.583,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.624,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.666,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.711,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 7.721,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.776,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.832,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.901,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 7.998,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.051,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.108,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.302,
+   "tipo": "tic",
+   "intensidad": 0.16
+  },
+  {
+   "t": 8.391,
+   "tipo": "tic",
+   "intensidad": 0.2
+  },
+  {
+   "t": 8.741,
+   "tipo": "tac",
+   "intensidad": 0.6
+  },
+  {
+   "t": 8.761,
+   "tipo": "pum",
+   "intensidad": 0.8
+  },
+  {
+   "t": 8.821,
+   "tipo": "ding",
+   "intensidad": 0.55
+  },
+  {
+   "t": 8.951,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 8.951,
+   "tipo": "golpe",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.001,
+   "tipo": "pop",
+   "intensidad": 0.5
+  },
+  {
+   "t": 9.101,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.201,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.301,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.401,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.501,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.601,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 9.681,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 9.701,
+   "tipo": "contador",
+   "intensidad": 0.18
+  },
+  {
+   "t": 10.281,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 10.881,
+   "tipo": "zas",
+   "intensidad": 0.45
+  },
+  {
+   "t": 11.001,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 11.266,
+   "tipo": "sello",
+   "intensidad": 0.8
+  },
+  {
+   "t": 11.286,
+   "tipo": "pum",
+   "intensidad": 0.7
+  },
+  {
+   "t": 11.346,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 11.866,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 16.026,
+   "tipo": "ding",
+   "intensidad": 0.3
+  },
+  {
+   "t": 16.091,
+   "tipo": "boing",
+   "intensidad": 0.22
+  },
+  {
+   "t": 16.606,
+   "tipo": "whoosh",
+   "intensidad": 0.45
+  },
+  {
+   "t": 16.906,
+   "tipo": "pop",
+   "intensidad": 0.35
+  },
+  {
+   "t": 17.106,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 19.271,
+   "tipo": "subida",
+   "intensidad": 0.35
+  },
+  {
+   "t": 19.571,
+   "tipo": "pum",
+   "intensidad": 0.85
+  },
+  {
+   "t": 19.871,
+   "tipo": "whoosh",
+   "intensidad": 0.35
+  },
+  {
+   "t": 20.031,
+   "tipo": "plop",
+   "intensidad": 0.4
+  },
+  {
+   "t": 20.121,
+   "tipo": "ding",
+   "intensidad": 0.45
+  },
+  {
+   "t": 21.3,
+   "tipo": "boing",
+   "intensidad": 0.22
+  }
+ ],
+ "fotogramas": 657,
+ "tiempo_render_s": 101.0,
+ "tiempos_s": {
+  "preparar": 3.76,
+  "dibujar_y_codificar": 88.48
+ },
+ "voz_de_prueba": false,
+ "plantilla": "reel_adivina_comic",
+ "familia": "reel_adivina",
+ "variante": "ruleta",
+ "sistema": "vivax-comic-1",
+ "limpio": true,
+ "muestras": [
+  {
+   "t": 0.0,
+   "que": "fotograma 0: pregunta y respuestas"
+  },
+  {
+   "t": 3.1667,
+   "que": "respuesta A"
+  },
+  {
+   "t": 4.5333,
+   "que": "respuesta B"
+  },
+  {
+   "t": 5.8,
+   "que": "respuesta C"
+  },
+  {
+   "t": 7.9333,
+   "que": "suspense"
+  },
+  {
+   "t": 8.6667,
+   "que": "a punto"
+  },
+  {
+   "t": 9.0667,
+   "que": "¡revelación!"
+  },
+  {
+   "t": 10.0333,
+   "que": "la cifra"
+  },
+  {
+   "t": 11.5333,
+   "que": "¡sello!"
+  },
+  {
+   "t": 16.0333,
+   "que": "explicación"
+  },
+  {
+   "t": 18.0,
+   "que": "cierre"
+  },
+  {
+   "t": 19.8667,
+   "que": "¡Continuará!"
+  },
+  {
+   "t": 21.8667,
+   "que": "último fotograma"
+  }
+ ],
+ "reparto_personajes": {
+  "prota": "nuez",
+  "bueno": ""
+ },
+ "linea_de_tiempo": {
+  "dur": 21.9,
+  "cortes": [
+   0.0,
+   10.881,
+   16.606
+  ],
+  "opc": [
+   {
+    "t0": 3.031,
+    "t1": 3.991
+   },
+   {
+    "t0": 4.416,
+    "t1": 5.256
+   },
+   {
+    "t0": 5.671,
+    "t1": 6.951
+   }
+  ],
+  "t_s0": 7.071,
+  "t_rev": 8.781,
+  "t_cv": 10.881,
+  "t_sello": 11.286,
+  "t_frase": 16.026,
+  "f_in": 16.606,
+  "fin_voz": 19.471,
+  "t_ono": 19.571,
+  "t_anz": 19.871,
+  "avisos": []
+ },
+ "avisos_plantilla": [
+  "controles: [validación] sin validar por dietista-nutricionista colegiado: CUR-1393, CUR-1392",
+  "controles: [salud] menciona «colesterol» en alt, hoja 1, hoja 2, hoja 3, hoja 4, pie: solo vale como límite o riesgo, nunca como promesa",
+  "controles: [texto IA (pie)] TX-HSH-02: Bloque de hashtags en una línea aparte. En el corpus de IA es el cierre de casi todos los pies. Sale en: «etista-nutricionista. ℹ️  #curiosidades #cerebro #colesterol #nutricion»",
+  "controles: [texto IA (pie)] TX-CNT-06: Más de una pregunta en el pie. Dos preguntas suelen ser gancho al principio y cierre al final. Sale en: «lesterol ni analíticas.  ¿Cuál habías dicho tú? Mán»"
+ ]
+}

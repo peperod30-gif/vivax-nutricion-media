@@ -1,0 +1,82 @@
+{
+  "id": "n1-lx-20261231-cxad-1830-adivina-biotina-altera-analisis",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxad",
+  "pilar": "ensenar",
+  "hechos": [
+    "VIT-052"
+  ],
+  "titulo": "[CXAD] ¿Cuántos análisis alteró la biotina en suplemento?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "¿Cuántos análisis {alteró} la biotina en suplemento?",
+      "opciones": [
+        "Ninguna de 23",
+        "Tres de 23",
+        "9 de 23 pruebas"
+      ]
+    },
+    {
+      "plantilla": "f_vs",
+      "respuesta": "9 de 23 pruebas",
+      "cifra": "9",
+      "texto": "pruebas que usan biotina",
+      "unidad": "de 23"
+    },
+    {
+      "plantilla": "f_ranking",
+      "dice": [
+        "¡REALIDAD!"
+      ],
+      "texto": "Tras siete días con diez miligramos, salieron resultados falsos en pruebas hormonales.",
+      "fuente": "Prueba preliminar en 6 adultos con 10 mg al día (dosis de suplemento). Consulta con tu médico antes de cambiar nada.",
+      "titulo": "¿La biotina engaña al laboratorio?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien toma biotina para el pelo.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Esta noche, quiz de zanahoria, pan y palomitas."
+    }
+  ],
+  "pie_instagram": "¿Cuántos análisis alteró la biotina en suplemento?\n\nLas tres respuestas: A) Ninguna de 23, B) Tres de 23, C) 9 de 23 pruebas.\nLa respuesta es la C: 9 de 23 pruebas, 9 de 23 pruebas que usan biotina.\nVeredicto: ¡Realidad! Tras siete días con diez miligramos, salieron resultados falsos en pruebas hormonales.\n\nY el dato final: Esos suplementos usan dosis muy altas frente a la dieta: avisa siempre antes de un análisis de sangre. Prueba preliminar en 6 adultos con 10 mg al día (dosis de suplemento). Consulta con tu médico antes de cambiar nada.\n\n¿Cuál habías dicho tú?\nMándaselo a quien toma biotina para el pelo.\nEsta noche, quiz de zanahoria, pan y palomitas.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#biotina #analisis #vitaminas #curiosidades",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el formato Adivina como el plató de pulsadores (BJ), con Oli, la aceituna de Vivax, de presentadora. ¿Cuántos análisis alteró la biotina en suplemento? Las tres respuestas: A, Ninguna de 23, B, Tres de 23, C, 9 de 23 pruebas. La mecánica descubre la respuesta: 9 de 23 pruebas. La cifra: 9 de 23 pruebas que usan biotina. ¿La biotina engaña al laboratorio? Sello: ¡REALIDAD! Tras siete días con diez miligramos, salieron resultados falsos en pruebas hormonales. Cierre: Oli saluda y dice «Mándaselo a quien toma biotina para el pelo». Una ráfaga dice «¡Continuará!». Esta noche, quiz de zanahoria, pan y palomitas."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-31",
+    "serie": "Mito o realidad",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_adivina_comic",
+    "formato": "CXAD",
+    "lote": "lux-2026-12",
+    "hora": "18:30",
+    "nota": "plantilla reel_adivina_comic (Vivax Cómic: Adivina como el plató de pulsadores (BJ), limpio) · spec n1-lux-20261231-1830-adivina-biotina-altera-analisis",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": "ensenar",
+    "spec_id": "n1-lux-20261231-1830-adivina-biotina-altera-analisis",
+    "plantilla_registro": "reel_adivina_comic",
+    "familia": "reel_adivina",
+    "mecanica": "reel_adivina",
+    "variante": "plato",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "veredicto": "realidad",
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Li D et al., JAMA (2017). Interferencia en 9 de 23 ensayos que usan biotina (39 %) con 10 mg/día durante 7 días. Voz sintética (IA).",
+  "ia": true,
+  "serie": "Mito o realidad",
+  "pilar_plan": "ensenar"
+}

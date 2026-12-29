@@ -1,0 +1,109 @@
+{
+  "id": "n1-lx-20261231-cxvf-2100-zanahoria-saliva-palomitas",
+  "cuenta": "n1",
+  "formato": "video",
+  "direccion": "g",
+  "estilo": "viral",
+  "diseno": "luxury",
+  "molde": "lux-cxvf",
+  "pilar": "ensenar",
+  "hechos": [
+    "CUR-1261",
+    "CUR-1742",
+    "CUR-1575",
+    "VIT-001"
+  ],
+  "titulo": "[CXVF] Zanahoria, pan y palomitas: ¿cuántas aciertas?",
+  "hojas": [
+    {
+      "plantilla": "f_vs",
+      "titulo": "Zanahoria, pan y palomitas: ¿cuántas aciertas?"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "I",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La digestión del pan arranca en la boca.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "entre el 40 y el 50 % de las proteínas",
+      "dato": "corta el almidón"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "II",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "La zanahoria entera libera todo su caroteno.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡FALSO!",
+      "cifra": "basta para reducir cuánto se libera",
+      "dato": "no la rompe el ácido"
+    },
+    {
+      "plantilla": "f_ranking",
+      "kicker": "III",
+      "resalte": "¿Verdadero o falso?",
+      "texto": "Las palomitas suenan por presión de vapor.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": "¡VERDADERO!",
+      "cifra": "hace presión como en una olla exprés",
+      "dato": "sale el vapor"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "La vitamina A contribuye al mantenimiento de la visión en condiciones normales.",
+      "fuente": "Declaración autorizada por la UE (Reglamento 432/2012) para alimentos que son fuente de vitamina A. No es una recomendación personal.",
+      "titulo": "¿Para qué sirve la vitamina A?",
+      "vit": "VIT-001"
+    },
+    {
+      "plantilla": "f_ranking",
+      "frase": "Mándaselo a quien cena palomitas esta noche.",
+      "dice": [
+        "¡Continuará!"
+      ],
+      "texto": "Último Reel del año: por qué las legumbres dan gases."
+    }
+  ],
+  "pie_instagram": "Zanahoria, pan y palomitas: ¿cuántas aciertas?\n\nLa digestión del pan arranca en la boca. Verdadero: entre el 40 y el 50 % de las proteínas (corta el almidón).\nLa zanahoria entera libera todo su caroteno. Falso: basta para reducir cuánto se libera (no la rompe el ácido).\nLas palomitas suenan por presión de vapor. Verdadero: hace presión como en una olla exprés (sale el vapor).\n\nY para qué sirve: La vitamina A contribuye al mantenimiento de la visión en condiciones normales. Es una declaración autorizada en la UE para alimentos que son fuente de vitamina A; no es una recomendación personal.\n\n¿Cuántas has acertado?\nMándaselo a quien cena palomitas esta noche.\nÚltimo Reel del año: por qué las legumbres dan gases.\n\nVoz generada con IA 🎙️\nDivulgación: no es consejo personal ni sustituye a tu médico o dietista-nutricionista. ℹ️\n\n#curiosidades #vitaminaa #nochevieja #nutricion",
+  "alt": [
+    "Reel de dibujos animados limpio en blanco, negro y verde oliva: el quiz de verdadero o falso como el rasca (BD), con Oli, la aceituna de Vivax, de presentadora y el alimento de cada ronda, que reacciona a la respuesta; la afirmación y el sello van en letra muy grande. Zanahoria, pan y palomitas: ¿cuántas aciertas? I. La digestión del pan arranca en la boca. Sello: Verdadero. La prueba: entre el 40 y el 50 % de las proteínas (Amilasa salival), corta el almidón. Una rebanada de pan lo celebra. II. La zanahoria entera libera todo su caroteno. Sello: Falso. La prueba: basta para reducir cuánto se libera (Zanahoria intacta), no la rompe el ácido. Una zanahoria se queda con la boca abierta. III. Las palomitas suenan por presión de vapor. Sello: Verdadero. La prueba: hace presión como en una olla exprés (Olla exprés de maíz), sale el vapor. Una nuez lo celebra. ¿Para qué sirve la vitamina A? Vitamina A: La vitamina A contribuye al mantenimiento de la visión en condiciones normales. Cierre: Oli saluda y dice «Mándaselo a quien cena palomitas esta noche». Una ráfaga dice «¡Continuará!». Último Reel del año: por qué las legumbres dan gases."
+  ],
+  "esquema": "slides-1",
+  "version_reel": "fx",
+  "produccion": {
+    "autoaprobar": true,
+    "fecha": "2026-12-31",
+    "serie": "El quiz de la noche",
+    "sistema": "vivax-luxury-1",
+    "plantilla": "reel_vf_comic",
+    "formato": "CXVF",
+    "lote": "lux-2026-12",
+    "hora": "21:00",
+    "nota": "plantilla reel_vf_comic (Vivax Cómic: el quiz de la noche como el rasca (BD), quiz de ideas) · spec n1-lx-20261231-2100-zanahoria-saliva-palomitas · modo limpio (7-nov)",
+    "voz": "ElevenLabs, Dani (datos/eleven_config.json)",
+    "pilar_plan": null,
+    "spec_id": "n1-lx-20261231-2100-zanahoria-saliva-palomitas",
+    "plantilla_registro": "reel_vf_comic",
+    "familia": "reel_quiz",
+    "mecanica": "verdadero_falso",
+    "variante": "rasca",
+    "piel": "comic",
+    "sistema_dibujo": "vivax-comic-1",
+    "limpio": true,
+    "voz_de_prueba": false
+  },
+  "comentario": "Fuentes: Mandel AL, Peyrot des Gachons C, Plank KL, Alarcon S, Breslin PA. Individual differences…; Tydeman EA, Parker ML, Faulks RM, et al. Effect of carrot microstructure on carotene…; Virot E, Ponomarenko A. Popcorn: critical temperature, jump and sound. J R Soc Interface…. Y 1 más. Voz sintética (IA).",
+  "ia": true,
+  "serie": "El quiz de la noche",
+  "pilar_plan": null
+}
